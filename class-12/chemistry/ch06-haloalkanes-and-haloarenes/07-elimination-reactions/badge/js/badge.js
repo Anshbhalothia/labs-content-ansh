@@ -1,1 +1,0 @@
-BADGE.create({title:"ELIMINATION",chapter:6,topic:7,backLines:['HALOALKANES · HALOARENES'],formula:"β-H + X leave → C=C",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.line([[C-75,C+30],[C,C-35],[C+75,C+30]],p.line,8);H.text('C=C',C,C-6,23,p.white);ctx.restore()}});

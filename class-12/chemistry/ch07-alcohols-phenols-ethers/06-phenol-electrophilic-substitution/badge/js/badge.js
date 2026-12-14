@@ -1,1 +1,0 @@
-BADGE.create({title:"PHENOL REACTIONS",chapter:7,topic:6,backLines:['ALCOHOLS · PHENOLS · ETHERS'],formula:"Ar–OH · o/p activation",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.line([[C-68,C+38],[C,C-35],[C+68,C+38]],p.line,8);H.text('o/p',C,C+3,21,p.white);ctx.restore()}});

@@ -1,1 +1,0 @@
-BADGE.create({title:"PAIR OF LINEAR EQUATIONS IN TWO VARIABLES",chapter:3,topic:1,class:10,subject:"Maths",backLines:["Pair of linear equations in two variables"],formula:"LINEAR · CLASS 10",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;H.line([[C-160,C+130],[C+155,C-135]],p.pos,13);H.line([[C-160,C-135],[C+155,C+130]],p.neg,13);H.sphere(C,C,28,0);}});

@@ -1,1 +1,0 @@
-BADGE.create({title:'FUEL CELL',chapter:2,topic:9,backLines:['HYDROGEN · OXYGEN · WATER'],formula:'2H₂ + O₂ → 2H₂O',particles:'mixed',emblem:function(ctx,p,H){var C=H.C,y=C-15;ctx.save();H.sphere(C-70,y,26,1);H.sphere(C+70,y,26,-1);H.line([[C-38,y],[C-15,y],[C,y+25],[C+15,y],[C+38,y]],p.line,9);H.text('H₂O',C,y+75,22,p.white);H.text('e⁻',C,y-58,22,p.white);ctx.restore()}});

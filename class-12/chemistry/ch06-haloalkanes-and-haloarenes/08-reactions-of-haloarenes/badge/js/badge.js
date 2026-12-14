@@ -1,1 +1,0 @@
-BADGE.create({title:"HALOARENE REACTIONS",chapter:6,topic:8,backLines:['HALOALKANES · HALOARENES'],formula:"Ar–X · o/p director",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.line([[C-58,C-45],[C+58,C-45],[C+80,C+15],[C,C+55],[C-80,C+15],[C-58,C-45]],p.line,7);H.text('Cl',C-58,C-60,16,p.white);ctx.restore()}});

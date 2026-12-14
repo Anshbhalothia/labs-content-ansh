@@ -1,1 +1,0 @@
-BADGE.create({title:"REFRACTIVE INDEX",chapter:9,topic:7,class:10,subject:"Physics",backLines:["Refractive index"],formula:"n₁ sin θ₁ = n₂ sin θ₂",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;H.line([[C-190,C],[C+190,C]],p.line,12);H.arrow(C-170,C-160,C,C-8,p.pos,12);H.arrow(C,C-8,C+165,C+115,p.neg,12);H.line([[C,C-175],[C,C+175]],p.white,8);}});

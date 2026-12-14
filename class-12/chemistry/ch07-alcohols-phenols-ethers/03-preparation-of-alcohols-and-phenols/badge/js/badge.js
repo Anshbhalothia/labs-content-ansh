@@ -1,1 +1,0 @@
-BADGE.create({title:"PREPARATION ROUTES",chapter:7,topic:3,backLines:['ALCOHOLS · PHENOLS · ETHERS'],formula:"substrate → alcohol / phenol",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.line([[C-68,C+25],[C+68,C+25]],p.line,8);H.text('ROH',C,C-25,21,p.white);H.text('route',C,C+55,16,p.white);ctx.restore()}});

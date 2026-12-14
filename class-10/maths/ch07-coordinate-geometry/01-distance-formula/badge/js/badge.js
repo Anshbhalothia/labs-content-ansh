@@ -1,1 +1,0 @@
-BADGE.create({title:"DISTANCE FORMULA",chapter:7,topic:1,class:10,subject:"Maths",backLines:["Distance formula"],formula:"d = √(Δx²+Δy²)",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;H.line([[C-165,C],[C+165,C]],p.white,8);H.line([[C,C-155],[C,C+155]],p.white,8);H.line([[C,C],[C+115,C-95]],p.line,12);H.sphere(C+115,C-95,29,1);}});

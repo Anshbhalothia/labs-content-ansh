@@ -1,1 +1,0 @@
-BADGE.create({title:"CRITERIA FOR SIMILARITY — AAA, SSS, SAS",chapter:6,topic:4,class:10,subject:"Maths",backLines:["Criteria for similarity — AAA, SSS, SAS"],formula:"TRIANGLE · CLASS 10",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;H.line([[C-150,C+130],[C+150,C+130]],p.line,9);H.arrow(C-130,C+100,C+100,C-115,p.pos,12);H.sphere(C+100,C-115,28,-1);}});

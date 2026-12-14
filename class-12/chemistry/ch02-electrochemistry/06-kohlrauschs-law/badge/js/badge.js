@@ -1,1 +1,0 @@
-BADGE.create({title:'KOHLRAUSCH LAW',chapter:2,topic:6,backLines:['INDEPENDENT ION MIGRATION'],formula:'Λ°m = Σνᵢλ°ᵢ',particles:'mixed',emblem:function(ctx,p,H){var C=H.C,y=C+10;ctx.save();H.sphere(C-72,y-28,23,1);H.sphere(C,y-28,23,-1);H.sphere(C+72,y-28,23,-1);H.line([[C-48,y+32],[C+48,y+32]],p.line,8);H.text('Σ ions',C,y+73,21,p.white);ctx.restore()}});

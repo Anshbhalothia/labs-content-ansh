@@ -1,1 +1,0 @@
-BADGE.create({title:"CHAINS, BRANCHES AND RINGS",chapter:4,topic:4,class:10,subject:"Chemistry",backLines:["Chains, branches and rings"],formula:"CARBON · CLASS 10",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;for(var i=0;i<4;i++){var x=C-150+i*100;H.sphere(x,C+(i%2?35:-20),42,i%2?1:-1);if(i<3)H.line([[x+42,C+(i%2?35:-20)],[x+58,C+((i+1)%2?35:-20)]],p.line,12);}}});

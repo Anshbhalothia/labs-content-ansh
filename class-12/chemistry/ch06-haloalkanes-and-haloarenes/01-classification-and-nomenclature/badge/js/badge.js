@@ -1,1 +1,0 @@
-BADGE.create({title:"HALO COMPOUND MAP",chapter:6,topic:1,backLines:['HALOALKANES · HALOARENES'],formula:"R–X · Ar–X",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.line([[C-75,C+30],[C+75,C+30]],p.line,8);H.text('R–X',C,C-8,26,p.white);ctx.restore()}});

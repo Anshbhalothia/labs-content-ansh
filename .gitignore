@@ -1,7 +1,0 @@
-
-# Tests (kept out of the repo)
-tests/
-*.test.js
-*.spec.js
-test-results/
-coverage/

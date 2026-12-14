@@ -1,1 +1,0 @@
-BADGE.create({title:"SUM OF THE FIRST N TERMS OF AN AP",chapter:5,topic:3,class:10,subject:"Maths",backLines:["Sum of the first n terms of an AP"],formula:"aₙ = a + (n−1)d",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;for(var i=0;i<5;i++){var x=C-160+i*80,y=C+95-i*55;H.sphere(x,y,26,0);H.line([[x,y-25],[x,y-62]],p.line,12);}}});

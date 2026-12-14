@@ -1,1 +1,0 @@
-BADGE.create({title:"D ORBITALS",chapter:4,topic:2,backLines:['D AND F BLOCK · CLASS 12'],formula:"(n−1)dⁿ nsᵐ",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.line([[C-60,C+30],[C-60,C-30],[C+60,C-30],[C+60,C+30]],p.line,7);H.text('↑↓',C,C+3,25,p.white);H.text('3d',C,C-60,18,p.white);ctx.restore()}});

@@ -1,1 +1,0 @@
-BADGE.create({title:'CORROSION',chapter:2,topic:10,backLines:['ELECTROCHEMICAL RUSTING'],formula:'Fe → Fe²⁺ + 2e⁻',particles:'mixed',emblem:function(ctx,p,H){var C=H.C,y=C-8;ctx.save();H.line([[C-100,y+42],[C+100,y+42]],p.text,16);H.sphere(C-45,y-25,24,1);H.sphere(C+38,y-25,24,-1);H.line([[C-20,y-25],[C+10,y-25]],p.line,8);H.text('O₂ + H₂O',C,y+86,20,p.white);ctx.restore()}});

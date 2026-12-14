@@ -1,1 +1,0 @@
-BADGE.create({title:"LANTHANOID CONTRACTION",chapter:4,topic:5,backLines:['D AND F BLOCK · CLASS 12'],formula:"Ln³⁺ radius ↓",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.line([[C-80,C-35],[C+80,C+35]],p.line,7);H.text('La',C-58,C-48,18,p.white);H.text('Lu',C+55,C+47,18,p.white);ctx.restore()}});

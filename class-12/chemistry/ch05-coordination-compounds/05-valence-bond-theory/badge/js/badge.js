@@ -1,1 +1,0 @@
-BADGE.create({title:"VALENCE BOND THEORY",chapter:5,topic:5,backLines:['COORDINATION COMPOUNDS · CLASS 12'],formula:"hybrid orbitals · magnetic behavior",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.line([[C-65,C-30],[C+65,C-30],[C+65,C+30],[C-65,C+30],[C-65,C-30]],p.line,7);H.text('VBT',C,C,22,p.white);ctx.restore()}});

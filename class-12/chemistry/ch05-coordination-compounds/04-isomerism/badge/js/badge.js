@@ -1,1 +1,0 @@
-BADGE.create({title:"ISOMERISM",chapter:5,topic:4,backLines:['COORDINATION COMPOUNDS · CLASS 12'],formula:"same formula · different arrangement",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.sphere(C-50,C,20,1);H.sphere(C+50,C,20,-1);H.text('≠',C,C-55,27,p.white);ctx.restore()}});

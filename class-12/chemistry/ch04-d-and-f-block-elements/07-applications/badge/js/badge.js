@@ -1,1 +1,0 @@
-BADGE.create({title:"ELEMENT APPLICATIONS",chapter:4,topic:7,backLines:['D AND F BLOCK · CLASS 12'],formula:"structure → property → use",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.line([[C-72,C+35],[C,C-35],[C+72,C+35]],p.line,8);H.text('use',C,C+7,22,p.white);ctx.restore()}});

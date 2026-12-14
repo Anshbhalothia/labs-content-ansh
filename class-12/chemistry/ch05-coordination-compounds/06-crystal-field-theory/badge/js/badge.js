@@ -1,1 +1,0 @@
-BADGE.create({title:"CRYSTAL FIELD",chapter:5,topic:6,backLines:['COORDINATION COMPOUNDS · CLASS 12'],formula:"Δₒ vs pairing energy",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.line([[C-70,C+30],[C-70,C-30],[C+70,C-30]],p.line,7);H.text('Δₒ',C,C+4,25,p.white);ctx.restore()}});

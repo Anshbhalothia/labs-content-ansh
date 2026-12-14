@@ -1,1 +1,0 @@
-BADGE.create({title:"ORDER VS MOLECULARITY",chapter:3,topic:4,backLines:['CHEMICAL KINETICS · CLASS 12'],formula:"experiment ≠ mechanism",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.sphere(C-54,C,24,1);H.sphere(C-4,C,24,-1);H.sphere(C+48,C,24,1);H.text('≠',C,C-65,28,p.white);ctx.restore()}});

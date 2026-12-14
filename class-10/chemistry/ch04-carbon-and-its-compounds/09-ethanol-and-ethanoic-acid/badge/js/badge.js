@@ -1,1 +1,0 @@
-BADGE.create({title:"ETHANOL AND ETHANOIC ACID",chapter:4,topic:9,class:10,subject:"Chemistry",backLines:["Ethanol and ethanoic acid"],formula:"ORGANIC · CLASS 10",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;for(var i=0;i<3;i++){var x=C-150+i*150;H.sphere(x,C+(i%2?35:-20),42,i%2?1:-1);if(i<2)H.line([[x+42,C+(i%2?35:-20)],[x+108,C+((i+1)%2?35:-20)]],p.line,12);}}});

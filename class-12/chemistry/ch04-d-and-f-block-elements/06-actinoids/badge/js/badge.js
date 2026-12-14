@@ -1,1 +1,0 @@
-BADGE.create({title:"ACTINOID SERIES",chapter:4,topic:6,backLines:['D AND F BLOCK · CLASS 12'],formula:"5f filling · radioactive",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.sphere(C-45,C,24,1);H.sphere(C,C-25,19,-1);H.sphere(C+48,C+20,22,1);H.text('5f',C,C+62,20,p.white);ctx.restore()}});

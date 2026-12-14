@@ -1,1 +1,0 @@
-BADGE.create({title:"HALF-LIFE",chapter:3,topic:6,backLines:['CHEMICAL KINETICS · CLASS 12'],formula:"t½",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.sphere(C-65,C+30,20,1);H.sphere(C,C,20,-1);H.sphere(C+65,C-30,20,1);H.text('½',C,C-65,28,p.white);ctx.restore()}});

@@ -1,1 +1,0 @@
-BADGE.create({title:"REACTION RATE",chapter:3,topic:1,backLines:['CHEMICAL KINETICS · CLASS 12'],formula:"v = ΔC / Δt",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.line([[C-92,C+32],[C+92,C+32]],p.line,8);H.sphere(C-55,C,22,1);H.sphere(C+55,C,22,-1);H.text('ΔC / Δt',C,C-58,22,p.white);ctx.restore()}});

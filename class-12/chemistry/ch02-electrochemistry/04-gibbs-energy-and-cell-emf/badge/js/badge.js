@@ -1,1 +1,0 @@
-BADGE.create({title:'GIBBS ENERGY',chapter:2,topic:4,backLines:['CELL EMF · SPONTANEITY'],formula:'ΔG° = −nFE°',particles:'mixed',emblem:function(ctx,p,H){var C=H.C,y=C-25;ctx.save();H.line([[C-105,y],[C+105,y]],p.line,10);H.line([[C,y-78],[C,y+78]],p.text,7);H.sphere(C+65,y,21,1);H.text('E > 0',C,y+105,23,p.white);ctx.restore()}});

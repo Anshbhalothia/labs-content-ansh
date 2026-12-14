@@ -1,1 +1,0 @@
-BADGE.create({title:"PHYSICAL PROPERTIES",chapter:6,topic:4,backLines:['HALOALKANES · HALOARENES'],formula:"mass + dispersion → boiling point",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.line([[C-70,C+30],[C+70,C+30]],p.line,8);H.text('bp',C,C-12,26,p.white);ctx.restore()}});

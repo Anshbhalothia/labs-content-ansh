@@ -1,1 +1,0 @@
-BADGE.create({title:"TRANSITION TRENDS",chapter:4,topic:3,backLines:['D AND F BLOCK · CLASS 12'],formula:"dⁿ · variable properties",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.line([[C-82,C+40],[C-82,C-40],[C+82,C+40]],p.line,8);H.text('dⁿ',C,C-5,26,p.white);H.sphere(C+50,C+28,12,1);ctx.restore()}});

@@ -1,1 +1,0 @@
-BADGE.create({title:"PSEUDO FIRST ORDER",chapter:3,topic:7,backLines:['CHEMICAL KINETICS · CLASS 12'],formula:"k′ = k[H₂O]",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.sphere(C-50,C,21,1);H.sphere(C+48,C,25,-1);H.text('H₂O excess',C,C-58,19,p.white);ctx.restore()}});

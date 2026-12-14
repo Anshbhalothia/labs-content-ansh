@@ -1,1 +1,0 @@
-BADGE.create({title:"OXIDISING COMPOUNDS",chapter:4,topic:4,backLines:['D AND F BLOCK · CLASS 12'],formula:"MnO₄⁻ · Cr₂O₇²⁻",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.sphere(C-55,C+18,22,1);H.sphere(C+55,C+18,22,-1);H.text('MnO₄⁻',C,C-40,21,p.white);ctx.restore()}});

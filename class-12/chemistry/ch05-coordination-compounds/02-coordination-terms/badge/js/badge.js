@@ -1,1 +1,0 @@
-BADGE.create({title:"COORDINATION TERMS",chapter:5,topic:2,backLines:['COORDINATION COMPOUNDS · CLASS 12'],formula:"ligands around a metal",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.sphere(C,C,25,1);H.sphere(C-60,C-25,16,-1);H.sphere(C+60,C-25,16,-1);H.text('M',C,C,20,p.white);ctx.restore()}});

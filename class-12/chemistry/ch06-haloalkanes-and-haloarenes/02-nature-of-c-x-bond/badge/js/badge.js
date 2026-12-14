@@ -1,1 +1,0 @@
-BADGE.create({title:"C–X BOND",chapter:6,topic:2,backLines:['HALOALKANES · HALOARENES'],formula:"Cδ⁺ — Xδ⁻",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.line([[C-70,C],[C+70,C]],p.line,9);H.text('δ⁺',C-70,C-32,18,p.white);H.text('δ⁻',C+70,C-32,18,p.white);ctx.restore()}});

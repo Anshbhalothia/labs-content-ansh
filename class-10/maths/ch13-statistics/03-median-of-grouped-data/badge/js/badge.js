@@ -1,1 +1,0 @@
-BADGE.create({title:"MEDIAN OF GROUPED DATA",chapter:13,topic:3,class:10,subject:"Maths",backLines:["Median of grouped data"],formula:"STATISTICS · CLASS 10",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;H.line([[C-150,C+130],[C+150,C+130]],p.line,9);H.arrow(C-130,C+100,C+100,C-115,p.pos,12);H.sphere(C+100,C-115,28,-1);}});

@@ -1,1 +1,0 @@
-BADGE.create({title:'TYPES OF SOLUTIONS',chapter:1,topic:1,backLines:['CLASSIFY HOMOGENEOUS MIXTURES'],formula:'9 solute / solvent states',particles:'mixed',emblem:function(ctx,p,H){var C=H.C,y=C-35;ctx.save();[[-50,-40],[0,-40],[50,-40],[-50,20],[0,20],[50,20]].forEach(function(q,i){H.sphere(C+q[0],y+q[1],18,i%2?-1:1)});H.text('A + B',C,y+78,20,p.text);ctx.restore()}});

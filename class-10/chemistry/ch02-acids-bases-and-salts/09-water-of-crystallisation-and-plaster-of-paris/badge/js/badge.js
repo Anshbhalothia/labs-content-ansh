@@ -1,1 +1,0 @@
-BADGE.create({title:"WATER OF CRYSTALLISATION AND PLASTER OF PARIS",chapter:2,topic:9,class:10,subject:"Chemistry",backLines:["Water of crystallisation and plaster of Paris"],formula:"CRYSTAL · CLASS 10",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;H.line([[C-150,C+130],[C+150,C+130]],p.line,9);H.arrow(C-130,C+100,C+100,C-115,p.pos,12);H.sphere(C+100,C-115,28,-1);}});
