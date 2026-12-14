@@ -1,1 +1,0 @@
-BADGE.create({title:"WERNER THEORY",chapter:5,topic:1,backLines:['COORDINATION COMPOUNDS · CLASS 12'],formula:"primary ≠ secondary valence",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.line([[C-80,C+38],[C+80,C+38]],p.line,8);H.sphere(C,C-15,24,1);H.text('Werner',C,C+55,17,p.white);ctx.restore()}});

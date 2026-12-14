@@ -1,1 +1,0 @@
-BADGE.create({title:"HCF AND LCM BY PRIME FACTORISATION",chapter:1,topic:2,class:10,subject:"Maths",backLines:["HCF and LCM by prime factorisation"],formula:"NUMBER · CLASS 10",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;H.line([[C-150,C+130],[C+150,C+130]],p.line,9);H.arrow(C-130,C+100,C+100,C-115,p.pos,12);H.sphere(C+100,C-115,28,-1);}});

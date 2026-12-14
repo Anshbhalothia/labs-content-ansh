@@ -1,1 +1,0 @@
-BADGE.create({title:"COMPLEX NAMING",chapter:5,topic:3,backLines:['COORDINATION COMPOUNDS · CLASS 12'],formula:"ligands first · metal last",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.text('[MLₙ]',C,C,28,p.white);H.line([[C-75,C+40],[C+75,C+40]],p.line,7);ctx.restore()}});

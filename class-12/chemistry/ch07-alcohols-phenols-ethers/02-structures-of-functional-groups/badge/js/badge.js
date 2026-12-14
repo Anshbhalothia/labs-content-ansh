@@ -1,1 +1,0 @@
-BADGE.create({title:"OXYGEN GROUP STRUCTURES",chapter:7,topic:2,backLines:['ALCOHOLS · PHENOLS · ETHERS'],formula:"C–O · Ar–O · C–O–C",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.sphere(C,C,24,1);H.text('O',C,C,18,p.white);H.line([[C-65,C],[C+65,C]],p.line,8);ctx.restore()}});

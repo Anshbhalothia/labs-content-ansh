@@ -1,1 +1,0 @@
-BADGE.create({title:"TRIGONOMETRIC RATIOS",chapter:8,topic:1,class:10,subject:"Maths",backLines:["Trigonometric ratios"],formula:"sin²θ + cos²θ = 1",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;H.line([[C-150,C+130],[C+150,C+130],[C+150,C-130],[C-150,C+130]],p.line,12);H.arrow(C-105,C+112,C-15,C+22,p.pos,9);H.text('θ',C-95,C+88,55,p.white,true);}});

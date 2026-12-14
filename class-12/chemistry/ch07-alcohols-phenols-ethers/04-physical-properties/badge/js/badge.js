@@ -1,1 +1,0 @@
-BADGE.create({title:"HYDROGEN BONDING",chapter:7,topic:4,backLines:['ALCOHOLS · PHENOLS · ETHERS'],formula:"intermolecular forces → boiling point",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.line([[C-70,C+30],[C+70,C+30]],p.line,8);H.text('H-bond',C,C-10,20,p.white);ctx.restore()}});

@@ -1,1 +1,0 @@
-BADGE.create({title:"ARRHENIUS",chapter:3,topic:8,backLines:['CHEMICAL KINETICS · CLASS 12'],formula:"k = Ae⁻ᴱᵃ/ᴿᵀ",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.line([[C-82,C+50],[C-82,C-50],[C+82,C+50]],p.line,8);H.text('ln k',C,C-12,23,p.white);H.text('1/T',C+50,C+46,16,p.white);ctx.restore()}});

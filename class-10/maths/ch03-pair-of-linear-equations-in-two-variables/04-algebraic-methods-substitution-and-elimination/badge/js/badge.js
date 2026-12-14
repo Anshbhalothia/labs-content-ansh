@@ -1,1 +1,0 @@
-BADGE.create({title:"ALGEBRAIC METHODS — SUBSTITUTION AND ELIMINATION",chapter:3,topic:4,class:10,subject:"Maths",backLines:["Algebraic methods — substitution and elimination"],formula:"LINEAR · CLASS 10",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;H.line([[C-160,C+130],[C+155,C-135]],p.pos,13);H.line([[C-160,C-135],[C+155,C+130]],p.neg,13);H.sphere(C,C,28,0);}});

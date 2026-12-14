@@ -1,1 +1,0 @@
-BADGE.create({title:"THE REACTIVITY SERIES",chapter:3,topic:3,class:10,subject:"Chemistry",backLines:["The reactivity series"],formula:"REACTIVITY · CLASS 10",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;for(var i=0;i<5;i++){var x=C-160+i*80,y=C+100-i*48;H.sphere(x,y,32,i<3?1:-1);if(i<4)H.arrow(x+30,y-24,x+52,y-38,p.line,8);}}});

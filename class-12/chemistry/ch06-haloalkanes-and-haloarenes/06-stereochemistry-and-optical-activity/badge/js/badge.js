@@ -1,1 +1,0 @@
-BADGE.create({title:"OPTICAL ACTIVITY",chapter:6,topic:6,backLines:['HALOALKANES · HALOARENES'],formula:"ee = %R − %S",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.sphere(C,C,26,1);H.line([[C-65,C+42],[C+65,C-42]],p.line,7);H.text('R ↔ S',C,C+62,18,p.white);ctx.restore()}});

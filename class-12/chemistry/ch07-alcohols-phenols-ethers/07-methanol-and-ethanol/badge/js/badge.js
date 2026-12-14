@@ -1,1 +1,0 @@
-BADGE.create({title:"METHANOL AND ETHANOL",chapter:7,topic:7,backLines:['ALCOHOLS · PHENOLS · ETHERS'],formula:"CH₃OH · C₂H₅OH",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.text('CH₃OH',C-45,C,16,p.white);H.text('C₂H₅OH',C+47,C,16,p.white);ctx.restore()}});

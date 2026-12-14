@@ -1,1 +1,0 @@
-BADGE.create({title:"COORDINATION IN USE",chapter:5,topic:8,backLines:['COORDINATION COMPOUNDS · CLASS 12'],formula:"complex properties → useful functions",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.line([[C-68,C+35],[C,C-35],[C+68,C+35]],p.line,8);H.text('use',C,C+3,21,p.white);ctx.restore()}});

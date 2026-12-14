@@ -1,1 +1,0 @@
-BADGE.create({title:"VOLUME OF A COMBINATION OF SOLIDS",chapter:12,topic:2,class:10,subject:"Maths",backLines:["Volume of a combination of solids"],formula:"SOLID · CLASS 10",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;H.line([[C-150,C+130],[C+150,C+130]],p.line,9);H.arrow(C-130,C+100,C+100,C-115,p.pos,12);H.sphere(C+100,C-115,28,-1);}});

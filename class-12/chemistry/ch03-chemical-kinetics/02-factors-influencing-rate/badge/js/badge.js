@@ -1,1 +1,0 @@
-BADGE.create({title:"RATE FACTORS",chapter:3,topic:2,backLines:['CHEMICAL KINETICS · CLASS 12'],formula:"rate ∝ collisions",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.sphere(C-55,C,27,1);H.sphere(C,C-28,27,-1);H.sphere(C+55,C,27,1);H.text('T ↑',C,C+65,21,p.white);ctx.restore()}});

@@ -1,1 +1,0 @@
-BADGE.create({title:"SN1 VS SN2",chapter:6,topic:5,backLines:['HALOALKANES · HALOARENES'],formula:"one step vs carbocation",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.sphere(C-55,C,19,1);H.sphere(C+55,C,19,-1);H.text('SN1 / SN2',C,C-45,19,p.white);ctx.restore()}});

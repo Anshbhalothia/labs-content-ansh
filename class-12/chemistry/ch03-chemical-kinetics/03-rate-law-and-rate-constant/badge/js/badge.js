@@ -1,1 +1,0 @@
-BADGE.create({title:"RATE LAW",chapter:3,topic:3,backLines:['CHEMICAL KINETICS · CLASS 12'],formula:"rate = k[A]ⁿ",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.line([[C-85,C+45],[C-85,C-45],[C+85,C-45]],p.line,8);H.text('k[A]ⁿ',C,C-5,24,p.white);H.sphere(C+38,C+42,12,1);ctx.restore()}});

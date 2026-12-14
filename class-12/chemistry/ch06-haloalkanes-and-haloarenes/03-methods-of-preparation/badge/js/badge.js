@@ -1,1 +1,0 @@
-BADGE.create({title:"PREPARATION ROUTES",chapter:6,topic:3,backLines:['HALOALKANES · HALOARENES'],formula:"substrate → haloalkane",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.line([[C-70,C+25],[C+70,C+25]],p.line,8);H.text('R–X',C,C-30,20,p.white);H.text('reagent',C,C+56,16,p.white);ctx.restore()}});

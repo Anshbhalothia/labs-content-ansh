@@ -1,1 +1,0 @@
-BADGE.create({title:"INTEGRATED RATE LAW",chapter:3,topic:5,backLines:['CHEMICAL KINETICS · CLASS 12'],formula:"[A]ₜ vs time",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.line([[C-85,C+45],[C-85,C-45],[C+85,C+45]],p.line,8);H.text('[A]ₜ',C,C-8,23,p.white);H.sphere(C+30,C+28,13,1);ctx.restore()}});

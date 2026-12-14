@@ -1,1 +1,0 @@
-BADGE.create({title:"D AND F BLOCK MAP",chapter:4,topic:1,backLines:['D AND F BLOCK · CLASS 12'],formula:"(n−1)d filling",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.line([[C-80,C+35],[C+80,C+35]],p.line,8);H.text('d',C-35,C,34,p.white);H.text('f',C+35,C,30,p.white);ctx.restore()}});

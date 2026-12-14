@@ -1,1 +1,0 @@
-BADGE.create({title:'AMINE REACTIONS',chapter:9,topic:5,backLines:['BASICITY AND REACTIVITY'],formula:'RNH₂ → products',particles:'mixed',emblem:function(ctx,p,H){var C=H.C;H.sphere(C-95,C-15,58,-1);H.text('N',C-95,C-15,32,p.white);H.arrow(C-25,C-15,C+55,C-15,p.line,12);H.sphere(C+105,C-15,52,1);H.text('R',C+105,C-15,30,p.white);H.text('base · nucleophile',C,C+115,24,p.line)}});

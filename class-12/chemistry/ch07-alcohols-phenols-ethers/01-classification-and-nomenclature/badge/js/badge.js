@@ -1,1 +1,0 @@
-BADGE.create({title:"OXYGEN FUNCTIONAL GROUPS",chapter:7,topic:1,backLines:['ALCOHOLS · PHENOLS · ETHERS'],formula:"R–OH · Ar–OH · R–O–R′",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.line([[C-75,C+30],[C+75,C+30]],p.line,8);H.text('R–OH',C,C-8,25,p.white);ctx.restore()}});

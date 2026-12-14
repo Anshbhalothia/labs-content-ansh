@@ -1,1 +1,0 @@
-BADGE.create({title:'AMINE SYNTHESIS',chapter:9,topic:3,backLines:['TWO PREPARATION ROUTES'],formula:'RNO₂ → RNH₂',particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.text('NO₂',C-100,C-15,34,p.pos);H.arrow(C-45,C-15,C+45,C-15,p.line,12);H.text('NH₂',C+100,C-15,34,p.white);H.line([[C-100,C+60],[C-50,C+25],[C+50,C+25],[C+100,C+60]],p.neg,10);ctx.restore()}});

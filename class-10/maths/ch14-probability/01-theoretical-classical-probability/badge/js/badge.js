@@ -1,1 +1,0 @@
-BADGE.create({title:"THEORETICAL (CLASSICAL) PROBABILITY",chapter:14,topic:1,class:10,subject:"Maths",backLines:["Theoretical (classical) probability"],formula:"P(E) = n(E)/n(S)",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;H.line([[C-150,C+130],[C+150,C+130]],p.line,9);H.arrow(C-130,C+100,C+100,C-115,p.pos,12);H.sphere(C+100,C-115,28,-1);}});

@@ -1,1 +1,0 @@
-BADGE.create({title:"ALCOHOL REACTIONS",chapter:7,topic:5,backLines:['ALCOHOLS · PHENOLS · ETHERS'],formula:"R–OH · acidity → products",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.sphere(C-56,C,20,1);H.sphere(C+56,C,20,-1);H.text('R–OH',C,C-48,21,p.white);ctx.restore()}});

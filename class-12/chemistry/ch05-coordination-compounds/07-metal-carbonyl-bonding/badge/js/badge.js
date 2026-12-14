@@ -1,1 +1,0 @@
-BADGE.create({title:"METAL CARBONYLS",chapter:5,topic:7,backLines:['COORDINATION COMPOUNDS · CLASS 12'],formula:"CO → M and M → CO",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.line([[C-75,C-15],[C+75,C-15]],p.line,8);H.text('CO → M',C,C-48,18,p.white);H.text('M → CO',C,C+40,18,p.white);ctx.restore()}});

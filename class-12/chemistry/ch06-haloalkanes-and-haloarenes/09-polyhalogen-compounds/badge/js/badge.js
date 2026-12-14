@@ -1,1 +1,0 @@
-BADGE.create({title:"POLYHALOGEN COMPOUNDS",chapter:6,topic:9,backLines:['HALOALKANES · HALOARENES'],formula:"use ↔ persistence / hazard",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.sphere(C-60,C,20,1);H.sphere(C,C-25,20,-1);H.sphere(C+60,C,20,1);H.text('impact',C,C+54,17,p.white);ctx.restore()}});

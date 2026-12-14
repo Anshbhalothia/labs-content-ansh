@@ -1,1 +1,0 @@
-BADGE.create({title:"COLLISION THEORY",chapter:3,topic:9,backLines:['CHEMICAL KINETICS · CLASS 12'],formula:"effective collisions",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.sphere(C-62,C,17,1);H.sphere(C-20,C-20,14,-1);H.sphere(C+28,C+5,20,1);H.text('Eₐ',C,C+56,20,p.white);ctx.restore()}});

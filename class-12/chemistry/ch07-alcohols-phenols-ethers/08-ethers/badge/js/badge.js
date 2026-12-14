@@ -1,1 +1,0 @@
-BADGE.create({title:"ETHER CHEMISTRY",chapter:7,topic:8,backLines:['ALCOHOLS · PHENOLS · ETHERS'],formula:"R–O–R′",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.line([[C-65,C],[C,C],[C+65,C]],p.line,8);H.text('O',C,C-22,18,p.white);ctx.restore()}});

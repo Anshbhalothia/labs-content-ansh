@@ -1,1 +1,0 @@
-BADGE.create({title:'VITAMINS',chapter:10,topic:4,backLines:['SOLUBILITY AND STABILITY'],formula:'A · D · E · K  /  B · C',particles:'mixed',emblem:function(ctx,p,H){var C=H.C;ctx.save();H.sphere(C,C-10,105,0);for(var i=0;i<6;i++){var a=i*Math.PI/3;H.sphere(C+Math.cos(a)*155,C-10+Math.sin(a)*155,24,i%2?1:-1)}H.text('VIT',C,C-5,34,p.white);ctx.restore()}});
