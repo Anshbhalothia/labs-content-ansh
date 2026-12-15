@@ -1,0 +1,27 @@
+﻿{
+  "slug": "electric-current-and-circuit-c10",
+  "title": "Electric current and circuit",
+  "description": "Explore charge flow in a closed circuit, current measurement, and series and parallel connections.",
+  "subject": "Physics",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 11,
+    "chapter": "Electricity",
+    "topicNo": 1,
+    "topic": "Electric current and circuit"
+  },
+  "simulation": { "folder": "simulation", "entry": "index.html" },
+  "badge": {
+    "name": "Electric Current Explorer",
+    "description": "Explain electric current and identify correct circuit connections.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Relate charge passing a point to electric current",
+    "Compare current in series and parallel circuits",
+    "Identify how an ammeter and voltmeter are connected"
+  ],
+  "dataNote": "Current is calculated from I = Q/t. The model uses ideal circuit relationships and illustrative component values; it does not represent instrument measurements."
+}
