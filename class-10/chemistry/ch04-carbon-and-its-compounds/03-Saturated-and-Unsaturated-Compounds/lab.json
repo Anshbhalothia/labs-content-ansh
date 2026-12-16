@@ -1,0 +1,33 @@
+{
+  "slug": "saturated-and-unsaturated-compounds-c10",
+  "title": "Saturated and Unsaturated Compounds",
+  "description": "Explore the differences between saturated and unsaturated carbon compounds. Understand how saturated hydrocarbons contain only single covalent bonds, while unsaturated hydrocarbons contain at least one double or triple bond. Discover the structures and properties of alkanes, alkenes and alkynes through interactive molecular models.",
+  "subject": "Chemistry",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 4,
+    "chapter": "Carbon and its Compounds",
+    "topicNo": 3,
+    "topic": "Saturated and Unsaturated Compounds"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Saturated and Unsaturated Compounds Explorer",
+    "description": "Discover the differences between saturated and unsaturated hydrocarbons by exploring single, double and triple covalent bonds in carbon compounds.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore saturated hydrocarbons and understand how carbon atoms connect through single covalent bonds",
+    "Understand unsaturated hydrocarbons containing double and triple covalent bonds",
+    "Build and explore the molecular structures of methane, ethane, ethene and ethyne using interactive 3D atoms",
+    "Compare alkanes, alkenes and alkynes based on their bonding patterns and molecular structures",
+    "Experiment with single, double and triple bonds while maintaining carbon's valency of four",
+    "Identify saturated and unsaturated compounds by examining their molecular structures",
+    "Understand the difference between saturated and unsaturated hydrocarbons through interactive molecular models"
+  ]
+}
