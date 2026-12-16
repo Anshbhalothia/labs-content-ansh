@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#002147">
+  <title>Versatile Nature of Carbon: Catenation and Tetravalency · Class 10 Chemistry</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .hero{background:linear-gradient(125deg,#002147,#104578);color:#fff;padding:18px clamp(16px,4vw,38px);border-bottom:4px solid #ffc20e}.eyebrow{margin:0;color:#ffd957;font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.hero h1{font-size:clamp(1.35rem,3vw,2rem);line-height:1.18;margin:6px 0}.hero p:last-child{max-width:850px;margin:0;color:#dce7f4}.tabs{display:flex;gap:8px;padding:12px clamp(12px,3vw,30px);overflow:auto;background:#fff;border-bottom:1px solid #dce4ee}.tabs button{flex:1 0 max-content;min-height:46px;padding:9px 18px;background:#fff;border:1px solid #dce4ee;border-radius:12px;color:#002147;font:700 14px system-ui;cursor:pointer}.tabs button[aria-selected=true]{background:#002147;color:#fff}.lab{max-width:1240px;margin:auto;padding:clamp(12px,2.5vw,26px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr);gap:16px}.lab[hidden]{display:none}.visual,.card{background:#fff;border:1px solid #dce4ee;border-radius:16px;box-shadow:0 6px 24px #0021470b}.visual{min-height:360px;padding:14px;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 42%,#fff 5%,#eef3f9 100%)}canvas{width:100%;height:100%;min-height:330px}.panel{display:flex;flex-direction:column;gap:12px}.card{padding:16px}.card h2{margin:0 0 9px;color:#002147;font-size:1.05rem}.card p{margin:0;color:#63758b}.readings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}.reading{padding:10px;border:1px solid #e4ebf3;background:#f7f9fc;border-radius:11px}.reading span{display:block;color:#63758b;font-size:.76rem}.reading b{display:block;color:#002147;font-size:1rem;overflow-wrap:anywhere}.equation{margin-top:10px;background:#edf3fa;color:#002147;border-radius:10px;padding:11px;text-align:center;font-weight:800}.control{margin-top:10px}.control-head{display:flex;justify-content:space-between;font-weight:700}.control output{color:#dc143c}input[type=range],select{width:100%;min-height:38px;accent-color:#dc143c}.choices{display:grid;gap:7px;margin-top:10px}.choices label{padding:8px;border:1px solid #dce4ee;border-radius:9px}.btn{margin-top:10px;border:1px solid #dce4ee;border-radius:9px;padding:9px 14px;background:#002147;color:#fff;font-weight:700;cursor:pointer}.feedback{min-height:1.5em;margin-top:9px!important;color:#002147!important;font-weight:700}.insight{border-left:4px solid #ffc20e}.molecule-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.molecule-list button{border:1px solid #dce4ee;border-radius:9px;background:#fff;color:#002147;padding:8px 10px;font-weight:700;cursor:pointer}.molecule-list button[aria-pressed=true]{background:#002147;color:#fff}@media(max-width:780px){.lab{grid-template-columns:1fr}.panel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.panel .wide{grid-column:1/-1}}@media(max-width:520px){.panel{display:flex}.visual{min-height:310px;padding:8px}.tabs button{white-space:normal;padding:8px 10px}}
+  </style>
+</head>
+<body>
+<header class="hero"><p class="eyebrow">Class 10 · Chemistry · Chapter 4: Carbon and its Compounds</p><h1>Versatile Nature of Carbon: Catenation and Tetravalency</h1><p>Find out how four bonds per atom, and the ability to link with itself, let carbon form so many compounds.</p></header>
+<nav class="tabs" role="tablist" aria-label="Lab activities"><button role="tab" aria-selected="true" aria-controls="valency" data-page="valency">1 · Tetravalency</button><button role="tab" aria-selected="false" aria-controls="chain" data-page="chain">2 · Catenation</button><button role="tab" aria-selected="false" aria-controls="build" data-page="build">3 · Build a skeleton</button></nav>
+<main>
+<section class="lab" id="valency" role="tabpanel">
+<div class="visual"><canvas aria-label="3D model showing carbon forming four covalent bonds"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Choose a compound</h2><p>Carbon has four valence electrons, so it forms four covalent bonds.</p><div class="molecule-list"><button data-compound="ch4" aria-pressed="true">Methane · CH₄</button><button data-compound="ccl4" aria-pressed="false">Carbon tetrachloride · CCl₄</button><button data-compound="ch3cl" aria-pressed="false">Chloromethane · CH₃Cl</button><button data-compound="co2" aria-pressed="false">Carbon dioxide · CO₂</button></div></section>
+<section class="card"><h2>Count the bonds</h2><div class="readings"><div class="reading"><span>Atoms joined to carbon</span><b id="partners">—</b></div><div class="reading"><span>Bond types</span><b id="kinds">—</b></div><div class="reading"><span>Carbon bonds used</span><b id="used">—</b></div><div class="reading"><span>Shape</span><b id="shape">—</b></div></div></section>
+<section class="card insight wide"><h2>What to notice</h2><p id="valencyNote"></p></section>
+</aside>
+</section>
+<section class="lab" id="chain" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D model of carbon chains, branched chains and rings"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Grow the carbon skeleton</h2><div class="molecule-list"><button data-shape="straight" aria-pressed="true">Straight chain</button><button data-shape="branched" aria-pressed="false">Branched chain</button><button data-shape="ring" aria-pressed="false">Ring</button></div><div class="control"><div class="control-head"><label for="length">Carbon atoms</label><output id="lengthOut">4</output></div><input id="length" type="range" min="1" max="8" value="4"></div><div class="equation" id="chainFormula"></div></section>
+<section class="card"><h2>Readings</h2><div class="readings"><div class="reading"><span>C–C bonds</span><b id="cc">—</b></div><div class="reading"><span>C–H bonds</span><b id="ch">—</b></div></div></section>
+<section class="card insight wide"><h2>Catenation</h2><p id="chainNote"></p></section>
+</aside>
+</section>
+<section class="lab" id="build" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D carbon skeleton builder"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Build it yourself</h2><p>Tap a carbon to select it, then add a neighbour. Hydrogen fills every bond left over.</p><button class="btn" id="add">Add carbon</button> <button class="btn" id="undo">Undo</button> <button class="btn" id="clear">Start again</button><div class="equation" id="buildFormula"></div></section>
+<section class="card"><h2>Challenge</h2><div class="control"><select id="challenge" aria-label="Challenge"><option value="butane">Straight chain of 4 carbons</option><option value="isobutane">Branched chain of 4 carbons</option><option value="neo">One carbon joined to 4 carbons</option></select></div><button class="btn" id="check">Check structure</button><p class="feedback" id="feedback" aria-live="polite">Build the structure, then check it.</p></section>
+<section class="card insight wide"><h2>Why so many compounds?</h2><p>Catenation lets carbon link to carbon, and tetravalency leaves room for branches and other atoms. Together they allow an enormous variety of compounds.</p></section>
+</aside>
+</section>
+</main>
+<script src="js/common.js"></script><script src="js/main.js"></script><script src="js/sim.js"></script>
+</body>
+</html>
