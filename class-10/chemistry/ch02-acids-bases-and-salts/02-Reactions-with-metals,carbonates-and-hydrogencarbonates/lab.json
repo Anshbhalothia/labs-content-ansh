@@ -1,0 +1,30 @@
+
+{
+  "slug": "reactions-of-acids-with-metals-carbonates-and-metal-hydrogen-carbonates-c10",
+  "title": "Reactions of Acids with Metals, Carbonates and Metal Hydrogen Carbonates",
+  "description": "Explore how dilute hydrochloric acid (HCl) and sulphuric acid (H2SO4) react with metals, metal carbonates and metal hydrogen carbonates. Observe hydrogen gas and carbon dioxide formation, understand salt production, view balanced chemical equations, and investigate gas evolution through interactive experiments.",
+  "subject": "Chemistry",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 2,
+    "chapter": "Acids, Bases and Salts",
+    "topicNo": 2,
+    "topic": "Reactions of Acids with Metals, Carbonates and Metal Hydrogen Carbonates"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Reactions of Acids Explorer",
+    "description": "Demonstrate your understanding of acid reactions with metals, carbonates and metal hydrogen carbonates.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Investigate the reaction of dilute HCl and H2SO4 with zinc and other metals, observe hydrogen gas evolution, and study the corresponding salt formation through balanced chemical equations.",
+    "React acids with sodium carbonate and sodium hydrogen carbonate, observe carbon dioxide gas bubbles, perform the limewater test, and compare the reaction products.",
+    "Compare the reactions of metal carbonates and metal hydrogen carbonates with acids, investigate how reactant quantities affect gas production, and identify the limiting reactant using mole ratios."
+  ]
+}
