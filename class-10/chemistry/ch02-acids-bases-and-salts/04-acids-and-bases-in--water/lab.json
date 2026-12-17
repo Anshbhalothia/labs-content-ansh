@@ -1,0 +1,30 @@
+
+{
+  "slug": "acids-and-bases-in-water-c10",
+  "title": "Acids and Bases in Water",
+  "description": "Explore how acids and bases behave in aqueous solutions through interactive molecular experiments. Understand the formation of hydronium ions (H3O+) when acids dissolve in water and hydroxide ions (OH-) when bases dissolve in water. Investigate why acids show acidic properties only in the presence of water, compare the electrical conductivity of acidic, basic and neutral solutions, and understand the dilution of acids and bases.",
+  "subject": "Chemistry",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 2,
+    "chapter": "Acids, Bases and Salts",
+    "topicNo": 4,
+    "topic": "Acids and Bases in Water"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Acids and Bases in Water Explorer",
+    "description": "Demonstrate your understanding of ion formation, aqueous solutions, electrical conductivity and dilution of acids and bases.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Dissolve hydrogen chloride (HCl) in water and observe the formation of hydronium ions (H3O+). Compare the behaviour of acids in aqueous and non-aqueous conditions.",
+    "Investigate how bases dissociate in water to produce hydroxide ions (OH-). Visualise ion movement and compare acidic, basic and neutral solutions through their pH values.",
+    "Explore electrical conductivity in acidic and basic aqueous solutions by observing the movement of ions. Investigate how dilution changes ion concentration and solution properties."
+  ]
+}

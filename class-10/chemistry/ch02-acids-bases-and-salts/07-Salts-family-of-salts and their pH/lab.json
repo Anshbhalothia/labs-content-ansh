@@ -1,0 +1,30 @@
+
+{
+  "slug": "salts-family-of-salts-and-their-ph-c10",
+  "title": "Salts - Family of Salts and Their pH",
+  "description": "Explore the family of salts, their formation from different acids and bases, and their acidic, basic or neutral nature in aqueous solutions. Understand how salts with common ions form families, classify salts based on their parent acids and bases, and investigate their pH using universal indicators. Study important examples such as sodium chloride, ammonium chloride, sodium carbonate and copper sulphate, and discover how the chemical nature of salts affects their behaviour in water.",
+  "subject": "Chemistry",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 2,
+    "chapter": "Acids, Bases and Salts",
+    "topicNo": 7,
+    "topic": "Salts - Family of Salts and Their pH"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Family of Salts and Their pH Explorer",
+    "description": "Demonstrate your understanding of salt families, their formation, chemical properties and pH classification.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore how salts are formed by the reaction of acids and bases. Compare families of salts containing common ions and classify examples such as chlorides, sulphates, nitrates and carbonates.",
+    "Investigate the pH of different salt solutions using universal indicators. Compare acidic salts such as ammonium chloride, neutral salts such as sodium chloride, and basic salts such as sodium carbonate.",
+    "Experiment with different salt solutions, observe indicator colour changes, identify their acidic, basic or neutral nature, and understand how the strengths of parent acids and bases influence salt pH."
+  ]
+}
