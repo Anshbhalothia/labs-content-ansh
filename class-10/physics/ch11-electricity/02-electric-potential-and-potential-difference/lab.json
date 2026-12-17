@@ -1,0 +1,30 @@
+{
+  "slug": "electric-potential-and-potential-difference-c10",
+  "title": "Electric Potential and Potential Difference",
+  "description": "Explore electric potential, understand potential difference between two points in a circuit, and relate work done to electric charge.",
+  "subject": "Physics",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 11,
+    "chapter": "Electricity",
+    "topicNo": 2,
+    "topic": "Electric Potential and Potential Difference"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Electric Potential Explorer",
+    "description": "Understand electric potential and explain potential difference using work done per unit charge.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand electric potential at a point in an electric circuit",
+    "Relate work done and electric charge to potential difference",
+    "Compare the electric potential at two points in a circuit"
+  ],
+  "dataNote": "Potential difference is calculated from V = W/Q, where W is the work done in joules and Q is the charge in coulombs. The model uses ideal circuit relationships and illustrative values; it does not represent real instrument measurements."
+}

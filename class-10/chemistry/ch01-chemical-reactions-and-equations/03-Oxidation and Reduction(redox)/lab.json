@@ -1,0 +1,32 @@
+
+{
+  "slug": "oxidation-and-reduction-redox-c10",
+  "title": "Oxidation and Reduction (Redox)",
+  "description": "Explore redox reactions through electron transfer, oxidation states, oxidising and reducing agents, and balanced half-equations. Compare reactant and product atoms in interactive 3D molecular views.",
+  "subject": "Chemistry",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 1,
+    "chapter": "Chemical Reactions and Equations",
+    "topicNo": 3,
+    "topic": "Oxidation and Reduction (Redox)"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Oxidation and Reduction Explorer",
+    "description": "Demonstrate your understanding of oxidation, reduction, electron transfer, oxidation states, and oxidising and reducing agents.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Identify oxidation and reduction as increases or decreases in oxidation state",
+    "Identify electron loss and gain using balanced oxidation and reduction half-equations",
+    "Distinguish oxidising agents from reducing agents in representative redox reactions",
+    "Balance coefficients and compare reactant-side and product-side atom counts in 3D",
+    "Practice oxidation states and electron transfer through questions and feedback"
+  ]
+}

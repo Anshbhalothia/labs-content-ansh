@@ -1,0 +1,34 @@
+{
+  "slug": "effects-of-oxidation-in-everyday-life-corrosion-rancidity-c10",
+  "title": "Effects of Oxidation in Everyday Life — Corrosion and Rancidity",
+  "description": "Explore the effects of oxidation in everyday life through interactive 3D simulations of corrosion and rancidity. Investigate how metals react with oxygen and moisture to form corrosion, understand rusting of iron, and examine how oxidation affects fats and oils in food, causing rancidity. Discover prevention methods such as painting, galvanisation, alloying, airtight storage, refrigeration, and antioxidants.",
+  "subject": "Chemistry",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 1,
+    "chapter": "Chemical Reactions and Equations",
+    "topicNo": 4,
+    "topic": "Effects of Oxidation in Everyday Life"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Oxidation in Everyday Life Explorer",
+    "description": "Demonstrate your understanding of corrosion, rusting, rancidity, their causes, and methods of prevention through interactive scientific experiments.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore corrosion through interactive 3D models showing how metals react with oxygen, moisture, and other environmental factors",
+    "Investigate rusting of iron and understand the role of oxygen and water in the formation of hydrated iron(III) oxide",
+    "Compare different conditions affecting rusting, including dry air, water, and exposure to both air and moisture",
+    "Identify methods of preventing corrosion, including painting, oiling, greasing, galvanisation, and alloying",
+    "Explore rancidity through molecular models showing how oxidation affects fats and oils in food",
+    "Compare fresh and rancid food samples and understand the changes in smell and taste caused by oxidation",
+    "Investigate methods of preventing rancidity, including airtight packaging, refrigeration, and adding antioxidants",
+    "Practice real-life questions about corrosion and rancidity through interactive quizzes, experiments, and instant feedback"
+  ]
+}

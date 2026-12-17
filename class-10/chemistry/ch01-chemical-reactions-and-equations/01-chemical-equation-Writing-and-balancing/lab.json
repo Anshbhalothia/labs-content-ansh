@@ -1,0 +1,32 @@
+
+{
+  "slug": "writing-and-balancing-chemical-equations-c10",
+  "title": "Writing and Balancing Chemical Equations",
+  "description": "Learn to write chemical equations from word equations, identify reactants and products, construct skeletal equations using chemical symbols and formulae, and balance equations using coefficients according to the law of conservation of mass. Explore molecular representations, atom counting, and step-by-step equation balancing.",
+  "subject": "Chemistry",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 1,
+    "chapter": "Chemical Reactions and Equations",
+    "topicNo": 1,
+    "topic": "Writing and Balancing Chemical Equations"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Writing and Balancing Chemical Equations Explorer",
+    "description": "Demonstrate your understanding of writing skeletal chemical equations, identifying reactants and products, and balancing chemical equations using the law of conservation of mass.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Convert word equations into skeletal chemical equations by identifying reactants, products, chemical symbols, and molecular formulae",
+    "Balance chemical equations by adjusting coefficients and observe how the number of atoms changes on both sides of the equation",
+    "Explore 3D molecular representations to understand how atoms rearrange during chemical reactions without being created or destroyed",
+    "Compare reactant-side and product-side atom counts using a live atom counter and verify the law of conservation of mass",
+    "Practice balancing chemical equations step by step and identify common mistakes, including changing chemical subscripts instead of coefficients"
+  ]
+}

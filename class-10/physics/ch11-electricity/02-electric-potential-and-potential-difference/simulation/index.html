@@ -1,0 +1,591 @@
+﻿
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#002147">
+
+<title>Electric Potential and Potential Difference · Class 10 Physics</title>
+
+<style>
+:root{
+  --navy:#002147;
+  --blue:#1f74d6;
+  --red:#dc143c;
+  --gold:#ffc20e;
+  --ink:#182c46;
+  --muted:#63758b;
+  --line:#dce4ee;
+  --bg:#f1f5f9;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+
+/* HEADER */
+
+.hero{
+  background:linear-gradient(125deg,#002147,#104578);
+  color:white;
+  padding:18px clamp(16px,4vw,38px);
+  border-bottom:4px solid var(--gold);
+}
+
+.eyebrow{
+  margin:0;
+  color:#ffd957;
+  font-size:.75rem;
+  font-weight:800;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+}
+
+.hero h1{
+  font-size:clamp(1.35rem,3vw,2rem);
+  line-height:1.18;
+  margin:6px 0;
+}
+
+.hero p:last-child{
+  max-width:850px;
+  margin:0;
+  color:#dce7f4;
+}
+
+/* MAIN LAYOUT */
+
+main{
+  max-width:1440px;
+  padding:clamp(12px,2.5vw,26px);
+  margin:auto;
+}
+
+.lab{
+  display:grid;
+  grid-template-columns:minmax(0,1.4fr) minmax(290px,.8fr);
+  gap:16px;
+}
+
+/* 3D VISUALIZATION */
+
+.visual{
+  position:relative;
+  height:clamp(340px,58vh,650px);
+  min-height:340px;
+  overflow:hidden;
+  background:#111827;
+  border:1px solid var(--line);
+  border-radius:16px;
+  box-shadow:0 6px 24px #0021470b;
+}
+
+.visual canvas{
+  display:block;
+  width:100%;
+  height:100%;
+  min-height:inherit;
+  touch-action:none;
+}
+
+/* CAMERA CONTROLS */
+
+.view-tools{
+  position:absolute;
+  right:12px;
+  bottom:12px;
+  z-index:2;
+  display:flex;
+  gap:6px;
+}
+
+.view-tools button{
+  min-width:40px;
+  height:38px;
+  border:1px solid var(--line);
+  border-radius:9px;
+  background:#fffffff2;
+  color:var(--navy);
+  font:700 18px system-ui;
+  cursor:pointer;
+}
+
+.view-tools button:last-child{
+  font-size:12px;
+  padding:0 10px;
+}
+
+/* RIGHT PANEL */
+
+.panel{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+
+.card{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:16px;
+  box-shadow:0 6px 24px #0021470b;
+  padding:18px;
+}
+
+.card h2{
+  margin:0 0 9px;
+  color:var(--navy);
+  font-size:1.05rem;
+}
+
+.card p{
+  margin:0;
+  color:var(--muted);
+}
+
+/* SLIDERS */
+
+.control{
+  margin-top:12px;
+}
+
+.control-head{
+  display:flex;
+  justify-content:space-between;
+  font-weight:700;
+}
+
+.control output{
+  color:var(--red);
+  font-weight:800;
+}
+
+input[type=range]{
+  width:100%;
+  height:32px;
+  accent-color:var(--red);
+  cursor:pointer;
+}
+
+/* CALCULATIONS */
+
+.equation{
+  margin-top:10px;
+  padding:11px;
+  background:#edf3fa;
+  color:var(--navy);
+  border-radius:10px;
+  text-align:center;
+  font-weight:800;
+}
+
+/* READINGS */
+
+.readings{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:8px;
+}
+
+.reading{
+  padding:10px;
+  border:1px solid #e4ebf3;
+  background:#f7f9fc;
+  border-radius:10px;
+}
+
+.reading span{
+  display:block;
+  color:var(--muted);
+  font-size:.76rem;
+}
+
+.reading b{
+  display:block;
+  color:var(--navy);
+  font-size:1.03rem;
+}
+
+/* LEARNING SECTION */
+
+.insight{
+  border-left:4px solid var(--gold);
+}
+
+.model-note{
+  margin-top:10px;
+  padding:10px 12px;
+  background:#f7f9fc;
+  border-radius:10px;
+  color:var(--navy);
+}
+
+.model-note ul{
+  margin:5px 0 0;
+  padding-left:20px;
+}
+
+.model-note li{
+  margin:3px 0;
+}
+
+/* BUTTONS */
+
+.btn{
+  min-height:44px;
+  padding:9px 16px;
+  border:1px solid var(--line);
+  border-radius:10px;
+  background:#fff;
+  color:var(--navy);
+  font:700 14px system-ui;
+  cursor:pointer;
+}
+
+.btn.primary{
+  background:var(--navy);
+  color:white;
+}
+
+.action{
+  display:flex;
+  gap:8px;
+  margin:10px 0;
+}
+
+.feedback{
+  min-height:1.5em;
+  font-weight:700;
+  color:var(--navy)!important;
+}
+
+/* TABLE */
+
+.table-wrap{
+  overflow:auto;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+  font-size:.86rem;
+}
+
+th,td{
+  text-align:left;
+  padding:7px;
+  border-bottom:1px solid var(--line);
+  white-space:nowrap;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:820px){
+
+  .lab{
+    grid-template-columns:1fr;
+  }
+
+  .visual{
+    height:clamp(380px,52vh,520px);
+    min-height:380px;
+  }
+
+  .panel{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    align-items:start;
+  }
+
+  .wide{
+    grid-column:1/-1;
+  }
+}
+
+@media(max-width:520px){
+
+  .panel{
+    display:flex;
+  }
+
+  .visual{
+    height:330px;
+    min-height:330px;
+  }
+
+  .hero{
+    padding:14px 16px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="hero">
+
+  <p class="eyebrow">
+    Class 10 · Physics · Chapter 11: Electricity · Volume 02
+  </p>
+
+  <h1>Electric Potential and Potential Difference</h1>
+
+  <p>
+    Explore how potential difference transfers energy to electric charges,
+    calculate V = W/Q, and understand the working of an electric circuit.
+  </p>
+
+</header>
+
+
+<main>
+
+<section class="lab">
+
+  <!-- 3D ELECTRIC CIRCUIT -->
+
+  <div class="visual">
+
+    <canvas
+      id="model"
+      aria-label="Interactive 3D electric circuit showing battery, lamp, voltmeter and moving charges. Drag to orbit; use controls to zoom."
+    ></canvas>
+
+    <div class="view-tools" aria-label="3D view controls">
+
+      <button
+        type="button"
+        data-view="in"
+        aria-label="Zoom in"
+      >+</button>
+
+      <button
+        type="button"
+        data-view="out"
+        aria-label="Zoom out"
+      >−</button>
+
+      <button
+        type="button"
+        data-view="reset"
+      >Reset view</button>
+
+    </div>
+
+  </div>
+
+
+  <!-- RIGHT INFORMATION PANEL -->
+
+  <aside class="panel">
+
+    <!-- WORK AND CHARGE -->
+
+    <section class="card">
+
+      <h2>Work and Charge</h2>
+
+      <div class="control">
+
+        <div class="control-head">
+
+          <label for="w">Work done (W)</label>
+
+          <output id="wOut">36 J</output>
+
+        </div>
+
+        <input
+          id="w"
+          type="range"
+          min="0"
+          max="120"
+          value="36"
+        >
+
+      </div>
+
+
+      <div class="control">
+
+        <div class="control-head">
+
+          <label for="q">Charge moved (Q)</label>
+
+          <output id="qOut">6 C</output>
+
+        </div>
+
+        <input
+          id="q"
+          type="range"
+          min="1"
+          max="20"
+          value="6"
+        >
+
+      </div>
+
+
+      <div class="equation" id="formula">
+        V = W/Q = 36 J / 6 C = 6 V
+      </div>
+
+    </section>
+
+
+    <!-- POTENTIAL DIFFERENCE -->
+
+    <section class="card">
+
+      <h2>Potential Difference</h2>
+
+      <div class="readings">
+
+        <div class="reading">
+
+          <span>
+            Potential difference (V<sub>A</sub> − V<sub>B</sub>)
+          </span>
+
+          <b id="vRead">6 V</b>
+
+        </div>
+
+
+        <div class="reading">
+
+          <span>Work done</span>
+
+          <b id="wRead">36 J</b>
+
+        </div>
+
+
+        <div class="reading">
+
+          <span>Charge</span>
+
+          <b id="qRead">6 C</b>
+
+        </div>
+
+
+        <div class="reading">
+
+          <span>Work per coulomb</span>
+
+          <b id="eRead">6 J/C</b>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- OBSERVATIONS -->
+
+    <section class="card insight wide">
+
+      <h2>What to Notice</h2>
+
+      <p id="notice" aria-live="polite">
+        Each coulomb transfers 6 J of energy between A and B.
+      </p>
+
+
+      <div class="model-note">
+
+        <strong>Key Ideas</strong>
+
+        <ul>
+
+          <li>
+            Electric potential at a point is the work done to bring a
+            unit positive charge from infinity to that point.
+          </li>
+
+          <li>
+            Potential difference is the work done to move a unit charge
+            from one point to another: V = W/Q.
+          </li>
+
+          <li>
+            1 volt = 1 joule per coulomb (1 V = 1 J C⁻¹).
+          </li>
+
+          <li>
+            A voltmeter is always connected in parallel across the
+            two points.
+          </li>
+
+        </ul>
+
+      </div>
+
+    </section>
+
+
+    <!-- QUIZ -->
+
+    <section class="card wide">
+
+      <h2>Check Yourself</h2>
+
+      <p>
+        How much work is done in moving a charge of 2 C across
+        two points having a potential difference of 12 V?
+      </p>
+
+      <div class="action">
+
+        <button
+          class="btn primary"
+          id="show"
+          aria-expanded="false"
+        >
+          Show Answer
+        </button>
+
+      </div>
+
+      <p
+        class="feedback"
+        id="answer"
+        hidden
+      >
+        W = V × Q = 12 V × 2 C = 24 J
+      </p>
+
+    </section>
+
+  </aside>
+
+</section>
+
+</main>
+
+
+<!-- THREE.JS LIBRARIES -->
+
+<script src="js/three.min.js"></script>
+
+<script src="js/OrbitControls.js"></script>
+
+<!-- ELECTRIC CIRCUIT SIMULATION -->
+
+<script src="js/lab.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+
+{
+  "slug": "versatile-nature-of-carbon-catenation-tetravalency-c10",
+  "title": "Versatile Nature of Carbon: Catenation and Tetravalency",
+  "description": "Explore the versatile nature of carbon through its unique ability to form four covalent bonds (tetravalency) and link with other carbon atoms to form long chains, branched chains and rings (catenation). Discover how these properties allow carbon to form millions of compounds.",
+  "subject": "Chemistry",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 4,
+    "chapter": "Carbon and its Compounds",
+    "topicNo": 2,
+    "topic": "Versatile Nature of Carbon: Catenation and Tetravalency"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Carbon's Versatility Explorer",
+    "description": "Discover how carbon forms four covalent bonds and connects with other carbon atoms to create straight chains, branched chains and ring structures.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore carbon's tetravalency by connecting one carbon atom with four other atoms through covalent bonds",
+    "Understand catenation by joining carbon atoms to create straight-chain, branched-chain and cyclic structures",
+    "Build different carbon structures using interactive 3D atoms and covalent bonds",
+    "Experiment with single, double and triple bonds between carbon atoms",
+    "Complete molecular structures while maintaining carbon's valency of four",
+    "Compare different carbon arrangements and understand why carbon forms a vast number of compounds"
+  ]
+}

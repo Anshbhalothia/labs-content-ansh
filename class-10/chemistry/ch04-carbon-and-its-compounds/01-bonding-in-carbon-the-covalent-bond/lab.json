@@ -1,0 +1,26 @@
+{
+  "slug": "bonding-in-carbon-the-covalent-bond-c10",
+  "title": "Bonding in Carbon: The Covalent Bond",
+  "description": "Explore how carbon shares electrons to form covalent bonds. Compare methane, ethane, ethene and ethyne, and build simple molecules by completing carbon's four bonds.",
+  "subject": "Chemistry",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 4,
+    "chapter": "Carbon and its Compounds",
+    "topicNo": 1,
+    "topic": "Bonding in carbon: the covalent bond"
+  },
+  "simulation": { "folder": "simulation", "entry": "index.html" },
+  "badge": {
+    "name": "Covalent Bond Explorer",
+    "description": "Show how shared electron pairs make stable covalent bonds in carbon compounds.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Model how carbon shares its four valence electrons to form methane",
+    "Compare single, double and triple covalent bonds in common carbon compounds",
+    "Complete simple molecular structures while checking carbon's valency and hydrogen's valency"
+  ]
+}
