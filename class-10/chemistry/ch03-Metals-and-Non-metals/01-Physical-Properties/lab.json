@@ -1,0 +1,35 @@
+
+{
+  "slug": "physical-properties-of-metals-and-non-metals-c10",
+  "title": "Physical Properties of Metals and Non-Metals",
+  "description": "Explore and compare the physical properties of metals and non-metals through interactive experiments and visual demonstrations. Investigate lustre, hardness, malleability, ductility, sonority, conductivity and physical state. Examine real-world examples, discover exceptions to general properties and understand how these characteristics help distinguish metals from non-metals.",
+  "subject": "Chemistry",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 3,
+    "chapter": "Metals and Non-Metals",
+    "topicNo": 1,
+    "topic": "Physical Properties"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Physical Properties of Metals and Non-Metals",
+    "description": "Compare the physical properties of metals and non-metals, including lustre, hardness, malleability, ductility, sonority and conductivity.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Lustre: Explore the shiny appearance of metals such as iron, copper, aluminium and gold. Compare their surfaces with non-metals such as sulphur and carbon.",
+    "Hardness: Investigate the relative hardness of different metals and non-metals. Compare iron, copper, sodium and sulphur, and understand that hardness varies among substances.",
+    "Malleability: Simulate hammering metals into thin sheets. Observe how aluminium and gold can be shaped into sheets without breaking. Compare their behaviour with brittle non-metals.",
+    "Ductility: Explore how metals such as copper and aluminium can be drawn into thin wires. Understand why this property makes metals useful in electrical wiring.",
+    "Sonority: Investigate how metals produce a ringing sound when struck. Compare metallic objects with non-metallic materials and understand the meaning of sonorous substances.",
+    "Electrical and thermal conductivity: Compare the ability of metals and non-metals to conduct electricity and heat. Explore copper and aluminium as conductors and sulphur as a poor conductor. Examine graphite as an important exception among non-metals.",
+    "Physical state and exceptions: Examine the physical states of metals and non-metals at room temperature. Explore mercury as a liquid metal, bromine as a liquid non-metal, and sodium and potassium as soft metals.",
+    "Properties comparison lab: Perform an interactive comparison of metals and non-metals using lustre, hardness, malleability, ductility, sonority and conductivity. Identify general trends and exceptions through experimental observations."
+  ]
+}
