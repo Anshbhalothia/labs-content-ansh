@@ -1,0 +1,35 @@
+
+{
+  "slug": "chemical-properties-of-metals-reactions-with-oxygen-water-acids-and-salt-solutions-c10",
+  "title": "Chemical Properties of Metals – Reactions with Oxygen, Water, Acids and Salt Solutions",
+  "description": "Explore the chemical behaviour of metals through interactive reaction experiments. Investigate how metals react with oxygen, water, dilute acids and salt solutions. Observe the formation of metal oxides, hydroxides, hydrogen gas and displacement reactions. Understand the reactivity of metals, compare reaction intensities and learn how the reactivity series predicts chemical behaviour.",
+  "subject": "Chemistry",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 3,
+    "chapter": "Metals and Non-Metals",
+    "topicNo": 2,
+    "topic": "Chemical Properties of Metals"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Chemical Properties of Metals",
+    "description": "Understand metal reactions with oxygen, water, acids and salt solutions through chemical equations, reaction observations and the reactivity series.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Reaction with oxygen: Investigate how metals react with oxygen to form metal oxides. Simulate burning magnesium ribbon and observe the formation of white magnesium oxide. Explore the reaction: 2Mg + O2 → 2MgO. Understand the nature of metal oxides and their generally basic character.",
+    "Reaction with water: Compare the reactions of potassium, sodium, calcium, magnesium and iron with water under controlled virtual conditions. Observe the formation of metal hydroxides or oxides and hydrogen gas. Explore reactions such as 2Na + 2H2O → 2NaOH + H2 and Ca + 2H2O → Ca(OH)2 + H2.",
+    "Reaction with dilute acids: Investigate how metals react with dilute hydrochloric acid and dilute sulphuric acid to form salts and hydrogen gas. Explore reactions such as Zn + 2HCl → ZnCl2 + H2 and Mg + H2SO4 → MgSO4 + H2. Compare the relative reactivity of different metals.",
+    "Hydrogen gas identification: Observe the formation of hydrogen bubbles during metal-acid reactions. Understand the pop test as the standard identification test for hydrogen gas through a safe, teacher-guided virtual demonstration.",
+    "Reaction with salt solutions: Explore displacement reactions in which a more reactive metal displaces a less reactive metal from its salt solution. Investigate the reaction of iron with copper sulphate solution: Fe + CuSO4 → FeSO4 + Cu. Observe the colour change from blue to green and the deposition of copper.",
+    "Reactivity series: Arrange metals such as potassium, sodium, calcium, magnesium, aluminium, zinc, iron, lead, copper, silver and gold according to their reactivity. Use the series to predict reactions with water, dilute acids and salt solutions.",
+    "Reaction comparison laboratory: Compare the chemical behaviour of selected metals across oxygen, water, dilute acids and salt solutions. Record observations, identify products, balance chemical equations and predict whether a reaction will occur.",
+    "Chemical reaction challenge: Complete interactive challenges by selecting metals and reactants, predicting products, balancing equations and identifying displacement reactions using the reactivity series."
+  ]
+}

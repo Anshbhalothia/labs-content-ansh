@@ -1,0 +1,33 @@
+
+{
+  "slug": "chemicals-from-common-salt-sodium-hydroxide-bleaching-powder-baking-soda-washing-soda-c10",
+  "title": "Chemicals from Common Salt - Sodium Hydroxide, Bleaching Powder, Baking Soda and Washing Soda",
+  "description": "Explore four important chemicals associated with common salt through interactive chemical preparation, reactions, properties and applications. Understand the chlor-alkali process for manufacturing sodium hydroxide, the preparation of bleaching powder, the production and uses of baking soda, and the formation of washing soda with water of crystallisation. Visualise balanced chemical equations, reactants, products and industrial applications.",
+  "subject": "Chemistry",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 2,
+    "chapter": "Acids, Bases and Salts",
+    "topicNo": 8,
+    "topic": "Chemicals from Common Salt - Sodium Hydroxide, Bleaching Powder, Baking Soda and Washing Soda"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Chemicals from Common Salt",
+    "description": "Understand the preparation, chemical reactions, properties and uses of sodium hydroxide, bleaching powder, baking soda and washing soda.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Chlor-alkali process: Simulate electrolysis of aqueous sodium chloride (brine). Identify chlorine gas at the anode, hydrogen gas at the cathode and sodium hydroxide in the solution. Explore the balanced equation: 2NaCl(aq) + 2H2O(l) -> 2NaOH(aq) + Cl2(g) + H2(g).",
+    "Bleaching powder: Visualise its preparation by passing chlorine over dry slaked lime. Explore the reaction: Ca(OH)2 + Cl2 -> CaOCl2 + H2O. Investigate its uses in disinfecting drinking water and bleaching textiles and paper.",
+    "Baking soda: Explore sodium hydrogen carbonate (NaHCO3), its preparation using sodium chloride-related processes, and its reaction with acids. Visualise the reaction: NaHCO3 + HCl -> NaCl + H2O + CO2. Investigate its use in baking, antacids and fire extinguishers.",
+    "Heating baking soda: Observe thermal decomposition and carbon dioxide release. Explore the balanced equation: 2NaHCO3 -> Na2CO3 + H2O + CO2.",
+    "Washing soda: Understand the formation of sodium carbonate from heating baking soda, followed by crystallisation with water. Explore: Na2CO3 + 10H2O -> Na2CO3·10H2O. Identify water of crystallisation and its role in the crystal structure.",
+    "Chemical applications: Compare the properties and everyday uses of all four compounds, including cleaning, water treatment, bleaching, baking and industrial manufacturing."
+  ]
+}

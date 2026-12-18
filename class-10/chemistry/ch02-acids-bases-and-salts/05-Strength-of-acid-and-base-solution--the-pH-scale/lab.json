@@ -1,0 +1,30 @@
+
+{
+  "slug": "strength-of-acid-and-base-solutions-ph-scale-c10",
+  "title": "Strength of Acid and Base Solutions - The pH Scale",
+  "description": "Explore the strength of acidic and basic solutions using the pH scale from 0 to 14. Understand how hydronium ion (H3O+) concentration determines acidity and hydroxide ion (OH-) concentration relates to basicity. Investigate universal indicator colour changes, compare acidic, neutral and alkaline solutions, and examine how dilution affects pH. Test everyday substances and discover the importance of pH in digestion, agriculture and the environment.",
+  "subject": "Chemistry",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 2,
+    "chapter": "Acids, Bases and Salts",
+    "topicNo": 5,
+    "topic": "Strength of Acid and Base Solutions - The pH Scale"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "pH Scale Explorer",
+    "description": "Demonstrate your understanding of acid and base strength, pH values, indicator colours and the importance of pH in everyday life.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore the pH scale from 0 to 14 using an interactive universal indicator. Identify acidic solutions (pH below 7), neutral solutions (pH 7) and basic solutions (pH above 7), and compare their indicator colours.",
+    "Investigate how hydronium ion concentration affects pH. Compare solutions with different H3O+ concentrations and understand how a tenfold change in concentration changes pH by one unit.",
+    "Test the pH of everyday substances such as lemon juice, vinegar, pure water, baking soda solution and soap solution. Explore the importance of pH in digestion, tooth decay, soil treatment and aquatic ecosystems."
+  ]
+}

@@ -1,0 +1,30 @@
+
+{
+  "slug": "neutralisation-c10",
+  "title": "Neutralisation",
+  "description": "Explore the neutralisation reaction between acids and bases through interactive experiments. Mix dilute hydrochloric acid (HCl) with sodium hydroxide (NaOH), observe the formation of salt and water, track pH changes using universal indicator, and understand how neutralisation occurs through hydrogen and hydroxide ions. Investigate everyday applications of neutralisation, including treating acidic soil, indigestion and insect stings.",
+  "subject": "Chemistry",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 2,
+    "chapter": "Acids, Bases and Salts",
+    "topicNo": 3,
+    "topic": "Neutralisation"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Neutralisation Explorer",
+    "description": "Demonstrate your understanding of neutralisation reactions between acids and bases.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Perform an interactive neutralisation experiment by mixing dilute HCl and NaOH, observe salt and water formation, and explore balanced chemical equations.",
+    "Track pH changes during acid-base neutralisation using universal indicator and identify acidic, neutral and alkaline solutions.",
+    "Explore real-life applications of neutralisation, including correcting acidic soil using lime, treating excess stomach acid with antacids, and understanding the neutralisation of insect stings."
+  ]
+}

@@ -1,0 +1,33 @@
+
+{
+  "slug": "water-of-crystallisation-and-plaster-of-paris-c10",
+  "title": "Water of Crystallisation and Plaster of Paris",
+  "description": "Explore water of crystallisation and the chemistry of gypsum and Plaster of Paris through interactive crystal structures, heating reactions and hydration processes. Understand how water molecules become part of a salt's crystal structure, observe the colour change of hydrated copper sulphate on heating, and investigate the preparation, setting reaction, properties and applications of Plaster of Paris.",
+  "subject": "Chemistry",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 2,
+    "chapter": "Acids, Bases and Salts",
+    "topicNo": 9,
+    "topic": "Water of Crystallisation and Plaster of Paris"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Water of Crystallisation and Plaster of Paris",
+    "description": "Understand water of crystallisation, hydrated salts, gypsum, dehydration and the preparation and setting of Plaster of Paris.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Water of crystallisation: Explore how a fixed number of water molecules become part of the crystal structure of hydrated salts. Examine examples such as copper sulphate pentahydrate (CuSO4·5H2O) and washing soda (Na2CO3·10H2O).",
+    "Heating hydrated copper sulphate: Simulate heating blue copper sulphate crystals and observe their conversion into white anhydrous copper sulphate. Explore the reaction: CuSO4·5H2O -> CuSO4 + 5H2O. Observe the blue colour returning when water is added.",
+    "Gypsum: Investigate the composition and crystal structure of gypsum (CaSO4·2H2O) and understand its role as the raw material for preparing Plaster of Paris.",
+    "Preparation of Plaster of Paris: Simulate controlled heating of gypsum at approximately 373 K to produce calcium sulphate hemihydrate. Explore the reaction: CaSO4·2H2O -> CaSO4·½H2O + 1½H2O.",
+    "Setting of Plaster of Paris: Observe how Plaster of Paris reacts with water and hardens into gypsum. Explore the reaction: 2(CaSO4·½H2O) + 3H2O -> 2(CaSO4·2H2O).",
+    "Applications of Plaster of Paris: Investigate its use in medical casts, statues, decorative materials, moulds and architectural designs. Understand why controlled water addition is important during setting."
+  ]
+}
