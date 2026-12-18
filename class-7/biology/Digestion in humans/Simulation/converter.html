@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>GLB to organs_data.js Converter</title>
+  <style>
+    body { margin: 0; font: 14px/1.4 system-ui, sans-serif; display: grid; grid-template-columns: 1fr 360px; height: 100vh; background: #0f2340; color: #fff; }
+    #view { position: relative; }
+    aside { background: #fff; color: #182c46; padding: 16px; overflow: auto; display: flex; flex-direction: column; gap: 8px; }
+    label { display: flex; justify-content: space-between; font-weight: 600; font-size: 13px; }
+    input[type=range] { width: 100%; }
+    select, input[type=text], button { padding: 8px; border-radius: 8px; border: 1px solid #cbd5e1; font: inherit; }
+    button { background: #002147; color: #fff; font-weight: 700; cursor: pointer; }
+    textarea { width: 100%; height: 130px; font: 11px monospace; }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.159.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.159.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="view"></div>
+  <aside>
+    <h3 style="margin:0">Sketchfab GLB → ANAT</h3>
+    <input type="file" id="file" accept=".glb,.gltf">
+    <label>Mesh part <select id="meshSel"></select></label>
+    <label>Key name in ANAT <input type="text" id="keyName" value="digestive"></label>
+    <label>Scale <span id="vS">0.70</span></label><input id="s" type="range" min="0.05" max="1.5" step="0.005" value="0.70">
+    <label>Pos X <span id="vX">0.00</span></label><input id="x" type="range" min="-0.3" max="0.3" step="0.002" value="0.00">
+    <label>Pos Y <span id="vY">1.11</span></label><input id="y" type="range" min="0.5" max="1.6" step="0.002" value="1.11">
+    <label>Pos Z <span id="vZ">0.015</span></label><input id="z" type="range" min="-0.2" max="0.2" step="0.002" value="0.015">
+    <label>Rot X (deg) <span id="vRX">0</span></label><input id="rx" type="range" min="-180" max="180" step="1" value="0">
+    <label>Rot Y (deg) <span id="vRY">0</span></label><input id="ry" type="range" min="-180" max="180" step="1" value="0">
+    <label>Rot Z (deg) <span id="vRZ">0</span></label><input id="rz" type="range" min="-180" max="180" step="1" value="0">
+    <button id="exportBtn">Generate & Copy ANAT JSON</button>
+    <textarea id="out" readonly placeholder="Generated window.ANAT entry will appear here..."></textarea>
+  </aside>
+
+  <script src="js/person3d.js"></script>
+  <script type="module">
+    import * as THREE from 'three';
+    import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+    import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+
+    const view = document.getElementById('view');
+    const renderer = new THREE.WebGLRenderer({ antialias: true });
+    renderer.setSize(view.clientWidth, view.clientHeight);
+    view.appendChild(renderer.domElement);
+
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x163254);
+    const camera = new THREE.PerspectiveCamera(35, view.clientWidth / view.clientHeight, 0.01, 20);
+    camera.position.set(0, 1.1, 1.4);
+
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.target.set(0, 1.05, 0);
+    controls.update();
+
+    scene.add(new THREE.HemisphereLight(0xffffff, 0x475569, 1.2));
+    const dir = new THREE.DirectionalLight(0xffffff, 1.0);
+    dir.position.set(1.5, 2.5, 2);
+    scene.add(dir);
+
+    const person = window.Person3D(THREE, { shirt: 0x9fb8d8, pants: 0x9fb8d8 });
+    person.traverse(o => {
+      if (o.isMesh) {
+        o.material = o.material.clone();
+        o.material.transparent = true;
+        o.material.opacity = 0.16;
+        o.material.depthWrite = false;
+      }
+    });
+    scene.add(person);
+
+    let meshes = [];
+    const holder = new THREE.Group();
+    person.add(holder);
+
+    const $ = id => document.getElementById(id);
+    function updateTransform() {
+      const s = +$('s').value, x = +$('x').value, y = +$('y').value, z = +$('z').value;
+      const rx = +$('rx').value, ry = +$('ry').value, rz = +$('rz').value;
+      $('vS').textContent = s; $('vX').textContent = x; $('vY').textContent = y; $('vZ').textContent = z;
+      $('vRX').textContent = rx; $('vRY').textContent = ry; $('vRZ').textContent = rz;
+      holder.scale.setScalar(s);
+      holder.position.set(x, y, z);
+      holder.rotation.set(
+        THREE.MathUtils.degToRad(rx),
+        THREE.MathUtils.degToRad(ry),
+        THREE.MathUtils.degToRad(rz)
+      );
+    }
+    ['s', 'x', 'y', 'z', 'rx', 'ry', 'rz'].forEach(id => $(id).addEventListener('input', updateTransform));
+    updateTransform();
+
+    $('file').addEventListener('change', e => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const url = URL.createObjectURL(file);
+      new GLTFLoader().load(url, gltf => {
+        holder.clear();
+        meshes = [];
+        $('meshSel').innerHTML = '';
+
+        // Fix: scale first, then subtract scaled center so model sits dead-center at (0,0,0)
+        gltf.scene.updateMatrixWorld(true);
+        const box = new THREE.Box3().setFromObject(gltf.scene);
+        const center = box.getCenter(new THREE.Vector3());
+        const maxDim = Math.max(...box.getSize(new THREE.Vector3()).toArray()) || 1;
+        const normScale = 1 / maxDim;
+
+        gltf.scene.scale.setScalar(normScale);
+        gltf.scene.position.copy(center).multiplyScalar(-normScale);
+        holder.add(gltf.scene);
+
+        gltf.scene.traverse(c => {
+          if (c.isMesh) {
+            const idx = meshes.length;
+            meshes.push(c);
+            const opt = document.createElement('option');
+            opt.value = idx;
+            opt.textContent = c.name || `Mesh_${idx}`;
+            $('meshSel').appendChild(opt);
+          }
+        });
+      });
+    });
+
+    function toB64(buf) {
+      const u = new Uint8Array(buf);
+      let s = '';
+      for (let i = 0; i < u.length; i += 0x8000) s += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000));
+      return btoa(s);
+    }
+
+    $('exportBtn').addEventListener('click', () => {
+      const mesh = meshes[+$('meshSel').value];
+      if (!mesh) return;
+      person.updateMatrixWorld(true);
+
+      const geo = mesh.geometry.clone();
+      geo.applyMatrix4(mesh.matrixWorld);
+      const pos = geo.attributes.position;
+      const zUp = new Float32Array(pos.count * 3);
+      const min = [Infinity, Infinity, Infinity], max = [-Infinity, -Infinity, -Infinity];
+
+      for (let i = 0; i < pos.count; i++) {
+        const ax = pos.getX(i) / 0.93;
+        const ay = -pos.getZ(i) / 0.93;
+        const az = pos.getY(i) / 0.93;
+        zUp[i * 3] = ax; zUp[i * 3 + 1] = ay; zUp[i * 3 + 2] = az;
+        if (ax < min[0]) min[0] = ax; if (ax > max[0]) max[0] = ax;
+        if (ay < min[1]) min[1] = ay; if (ay > max[1]) max[1] = ay;
+        if (az < min[2]) min[2] = az; if (az > max[2]) max[2] = az;
+      }
+
+      const q = new Int16Array(zUp.length);
+      for (let i = 0; i < zUp.length; i++) {
+        const c = i % 3;
+        const span = max[c] - min[c] || 1;
+        q[i] = Math.round(((zUp[i] - min[c]) / span) * 65534 - 32767);
+      }
+
+      const idxArr = geo.index ? geo.index.array : Uint32Array.from({ length: pos.count }, (_, i) => i);
+      const w = pos.count > 65535 ? 4 : 2;
+      const typedIdx = w === 4 ? new Uint32Array(idxArr) : new Uint16Array(idxArr);
+
+      const entry = {
+        b: [min.map(n => +n.toFixed(5)), max.map(n => +n.toFixed(5))],
+        p: toB64(q.buffer),
+        i: toB64(typedIdx.buffer),
+        w
+      };
+      const code = `window.ANAT[${JSON.stringify($('keyName').value.trim())}] = ${JSON.stringify(entry)};`;
+      $('out').value = code;
+      navigator.clipboard?.writeText(code);
+    });
+
+    (function animate() {
+      requestAnimationFrame(animate);
+      renderer.render(scene, camera);
+    })();
+  </script>
+</body>
+</html>
