@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Magnetic and Non-Magnetic Materials | Class 6 Physics</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="26" height="26">
+        <path d="M8 7 v10 a8 8 0 0 0 16 0 V7" fill="none" stroke="#FFC20E" stroke-width="5" stroke-linecap="butt"/>
+        <rect x="5.5" y="5" width="5" height="5.5" rx="1" fill="#DC143C"/>
+        <rect x="21.5" y="5" width="5" height="5.5" rx="1" fill="#1f74d6"/>
+        <circle cx="16" cy="6" r="2" fill="#fff"/>
+      </svg>
+    </div>
+    <div class="titles">
+      <p class="eyebrow">Class 6 · Physics · Ch 4 Exploring Magnets</p>
+      <h1>Magnetic and Non-Magnetic Materials</h1>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Activities">
+    <button role="tab" data-tab="sort" aria-selected="true"><span class="num">4.1</span>Let us explore: Predict &amp; Test</button>
+  </nav>
+
+  <main>
+    <!-- Activity 4.1: Predict magnetic vs non-magnetic and test with a bar magnet -->
+    <section class="act" id="act-sort" role="tabpanel">
+      <div class="stage">
+        <canvas id="c-sort" aria-label="Test stand holding an everyday object with a sliding bar magnet and on-canvas Magnetic and Non-magnetic prediction buttons."></canvas>
+        <p class="hint">Click Magnetic or Non-magnetic on the canvas, then press Test with magnet on the right</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Activity 4.1: Let us explore</h2>
+          <ol class="steps" id="s-steps">
+            <li>Look at the object and click Magnetic or Non-magnetic on the canvas</li>
+            <li>Press Test with magnet to check</li>
+            <li>Press Next object to fill the table</li>
+          </ol>
+          <div class="btns" style="margin-top:12px">
+            <button id="s-test" class="primary">Test with magnet</button>
+            <button id="s-next">Next object</button>
+            <button id="s-reset" class="ghost">Start over</button>
+          </div>
+          <p class="status" id="s-status" style="margin-top:10px">Pick a prediction on the canvas, then press <b>Test with magnet</b>.</p>
+        </div>
+        <div class="card readout">
+          <h2>Observation table</h2>
+          <div class="row"><span>Current object</span><b id="s-cur">—</b></div>
+          <div class="row total"><span>Correct predictions</span><b id="s-score">0 / 0</b></div>
+          <div class="formula" id="s-table"><span class="sub">No objects tested yet.</span></div>
+        </div>
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="sort-explain"></p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="keys">
+    <span><i class="dot p"></i> Magnetic: iron, nickel, cobalt (and steel)</span>
+    <span><i class="dot e"></i> Non-magnetic: wood, plastic, rubber, copper, aluminium</span>
+    <span>NCERT Class 6 · Curiosity Ch 4 · Activity 4.1</span>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/sort.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

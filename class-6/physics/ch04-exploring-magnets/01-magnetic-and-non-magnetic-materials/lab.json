@@ -1,0 +1,24 @@
+{
+  "slug": "magnetic-and-non-magnetic-materials-c6",
+  "title": "Magnetic and Non-Magnetic Materials",
+  "description": "Activity 4.1 (Let us explore): predict whether everyday objects are magnetic or non-magnetic, test each one with a bar magnet, and record your observations in a classification table.",
+  "subject": "Physics",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 4,
+    "chapter": "Exploring Magnets",
+    "topicNo": 1,
+    "topic": "Magnetic and non-magnetic materials"
+  },
+  "simulation": { "folder": "simulation", "entry": "index.html" },
+  "badge": {
+    "name": "Magnet Detective",
+    "description": "Can identify magnetic materials (iron, nickel, cobalt) and non-magnetic materials by predicting and testing everyday objects with a magnet.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Activity 4.1: Let us explore — predict and test which everyday objects are attracted to a magnet"
+  ]
+}
