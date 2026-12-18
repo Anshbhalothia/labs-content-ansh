@@ -1,0 +1,24 @@
+{
+  "slug": "poles-of-a-magnet-c6",
+  "title": "Poles of a Magnet",
+  "description": "Activity 4.2 (Let us investigate): place and roll a bar or U-shaped magnet over iron filings spread on a sheet of paper, tap gently, and observe where the filings stick most strongly to locate the two poles.",
+  "subject": "Physics",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 4,
+    "chapter": "Exploring Magnets",
+    "topicNo": 2,
+    "topic": "Poles of a magnet"
+  },
+  "simulation": { "folder": "simulation", "entry": "index.html" },
+  "badge": {
+    "name": "Pole Finder",
+    "description": "Can locate the two poles of a magnet by showing that iron filings stick most strongly near its ends and very little in the middle.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Activity 4.2: Let us investigate — find the poles of a magnet using iron filings on a sheet of paper"
+  ]
+}
