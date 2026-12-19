@@ -1,0 +1,35 @@
+{
+  "slug": "reactivity-series-metals-non-metals-c10",
+  "title": "Reactivity Series of Metals",
+  "description": "Explore the reactivity series of metals through interactive 3D molecular simulations and displacement reactions. Understand how metals are arranged according to their chemical reactivity, compare their reactions with water, oxygen, and dilute acids, and investigate how a more reactive metal displaces a less reactive metal from its salt solution. Discover the relationship between metal reactivity, electron loss, and metal extraction.",
+  "subject": "Chemistry",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 3,
+    "chapter": "Metals and Non-metals",
+    "topicNo": 3,
+    "topic": "The Reactivity Series of Metals"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Reactivity Series Explorer",
+    "description": "Demonstrate your understanding of the reactivity series, displacement reactions, metal reactions with water and acids, and the relationship between metal reactivity and electron transfer.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore the reactivity series and arrange metals in decreasing order of chemical reactivity: potassium, sodium, calcium, magnesium, aluminium, zinc, iron, lead, hydrogen, copper, mercury, silver, and gold",
+    "Compare the chemical reactivity of different metals through interactive visual representations of their positions in the reactivity series",
+    "Investigate how metals react with water and understand the differences between their reactions with cold water, hot water, and steam",
+    "Observe reactions of metals with dilute hydrochloric acid and dilute sulphuric acid, comparing hydrogen gas production and reaction intensity",
+    "Understand displacement reactions through interactive 3D simulations where a more reactive metal displaces a less reactive metal from its salt solution",
+    "Compare representative displacement reactions such as zinc with copper sulphate, iron with copper sulphate, and copper with zinc sulphate",
+    "Identify which metals can displace other metals from their compounds using the reactivity series",
+    "Understand why highly reactive metals are extracted using electrolysis, while less reactive metals can be extracted through reduction",
+    "Practice predicting reaction outcomes, identifying displacement reactions, arranging metals by reactivity, and solving real-life chemistry questions with instant feedback"
+  ]
+}

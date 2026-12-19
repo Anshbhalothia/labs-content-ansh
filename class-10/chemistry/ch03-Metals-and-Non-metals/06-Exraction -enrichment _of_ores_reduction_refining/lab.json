@@ -1,0 +1,39 @@
+{
+  "slug": "extraction-of-metals-enrichment-reduction-refining-c10",
+  "title": "Extraction of Metals – Enrichment of Ores, Reduction and Refining",
+  "description": "Explore the extraction of metals from their ores through interactive 3D metallurgical simulations. Understand ore enrichment and concentration, conversion of ores into metal oxides through roasting and calcination, reduction of metal oxides, and refining of impure metals. Investigate how the reactivity series determines the extraction method used for different metals.",
+  "subject": "Chemistry",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 3,
+    "chapter": "Metals and Non-metals",
+    "topicNo": 6,
+    "topic": "Extraction of Metals – Enrichment of Ores, Reduction and Refining"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Metal Extraction Explorer",
+    "description": "Demonstrate your understanding of ore enrichment, roasting, calcination, reduction, electrolytic extraction, and refining of metals through interactive metallurgical experiments.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore the stages involved in extracting metals from naturally occurring ores",
+    "Understand ore enrichment and concentration through physical separation methods such as hydraulic washing, magnetic separation, and froth flotation",
+    "Investigate how impurities called gangue are removed from ores before extraction",
+    "Compare roasting and calcination through interactive furnace simulations",
+    "Observe the conversion of sulphide ores into metal oxides through roasting in excess air",
+    "Understand the conversion of carbonate ores into metal oxides through calcination in limited or no air",
+    "Explore the reduction of metal oxides using carbon and other suitable reducing agents",
+    "Investigate why highly reactive metals are extracted through electrolysis of their molten compounds",
+    "Understand the extraction of moderately reactive metals through reduction of their oxides",
+    "Explore electrolytic refining using anode, cathode, electrolyte, and anode mud",
+    "Observe the movement of metal ions during electrolytic refining and the deposition of pure metal",
+    "Compare the extraction processes of metals such as aluminium, zinc, iron, and copper",
+    "Practice identifying extraction methods, balancing chemical equations, and understanding metallurgical processes through interactive quizzes and feedback"
+  ]
+}

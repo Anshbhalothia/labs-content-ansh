@@ -1,0 +1,35 @@
+{
+  "slug": "homologous-series-carbon-compounds-c10",
+  "title": "Homologous Series",
+  "description": "Understand homologous series, their common functional groups, general molecular formulas, and how consecutive members differ by a CH2 unit.",
+  "subject": "Chemistry",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 4,
+    "chapter": "Carbon and Its Compounds",
+    "topicNo": 5,
+    "topic": "Homologous Series"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Homologous Series Explorer",
+    "description": "Explore families of organic compounds and understand the patterns in their molecular formulas and chemical properties.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand the meaning and characteristics of a homologous series.",
+    "Identify common functional groups in organic compounds.",
+    "Explore the alkane series: methane, ethane, propane and butane.",
+    "Understand the general formula of alkanes (CnH2n+2).",
+    "Identify the CH2 difference between two consecutive members.",
+    "Compare molecular masses of consecutive homologues.",
+    "Understand similarities in chemical properties within a homologous series.",
+    "Explore gradual changes in physical properties such as boiling and melting points.",
+    "Practise identifying homologous compounds through molecular formulas and interactive quizzes."
+  ]
+}

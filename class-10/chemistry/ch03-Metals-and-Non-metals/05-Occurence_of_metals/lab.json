@@ -1,0 +1,37 @@
+{
+  "slug": "occurrence-of-metals-c10",
+  "title": "Occurrence of Metals",
+  "description": "Explore how metals occur in nature, both in the free state and in the combined state. Understand minerals, ores, and the difference between them. Investigate how metals are extracted from their ores based on their position in the reactivity series, including concentration, conversion of ores into oxides, reduction, and refining through interactive 3D mining and metallurgical simulations.",
+  "subject": "Chemistry",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 3,
+    "chapter": "Metals and Non-metals",
+    "topicNo": 5,
+    "topic": "Occurrence of Metals"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Occurrence of Metals Explorer",
+    "description": "Demonstrate your understanding of minerals, ores, native metals, combined states, and the basic principles of metal extraction from ores.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore how metals occur in nature in the free state and combined state",
+    "Identify metals such as gold, silver, and platinum that can occur in the native state",
+    "Understand the difference between minerals and ores through interactive geological models",
+    "Explore common metal ores such as bauxite, haematite, magnetite, zinc blende, cinnabar, and copper pyrites",
+    "Investigate the occurrence of metals in the Earth's crust through interactive 3D geological layers",
+    "Understand how the reactivity series determines the methods used for extracting metals",
+    "Explore the extraction of highly reactive metals using electrolysis of their molten compounds",
+    "Understand the extraction of moderately reactive metals through conversion of sulphide and carbonate ores into oxides, followed by reduction",
+    "Investigate the extraction of less reactive metals and understand why some metals can occur in the native state",
+    "Explore the basic stages of metallurgy, including ore concentration, extraction, and refining",
+    "Practice identifying ores, classifying minerals, predicting extraction methods, and answering questions through interactive quizzes and feedback"
+  ]
+}
