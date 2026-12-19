@@ -1,0 +1,35 @@
+{
+  "slug": "functional-groups-carbon-compounds-c10",
+  "title": "Functional Groups",
+  "description": "Understand functional groups in carbon compounds, identify their structures and symbols, and explore how they influence the chemical properties of organic compounds.",
+  "subject": "Chemistry",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 4,
+    "chapter": "Carbon and Its Compounds",
+    "topicNo": 6,
+    "topic": "Functional Groups"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Functional Groups Explorer",
+    "description": "Explore important functional groups in organic compounds and understand their structures, symbols and chemical properties.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand the meaning and importance of functional groups in carbon compounds.",
+    "Identify halogen functional groups such as chloro, bromo and iodo.",
+    "Explore the hydroxyl group (-OH) found in alcohols.",
+    "Identify the aldehyde group (-CHO) and ketone group (>C=O).",
+    "Understand the carboxyl group (-COOH) found in carboxylic acids.",
+    "Explore the double-bond and triple-bond structures in unsaturated compounds.",
+    "Identify functional groups in common organic compounds such as ethanol, ethanal, propanone and ethanoic acid.",
+    "Understand how functional groups influence the chemical properties of carbon compounds.",
+    "Practise identifying functional groups from molecular structures, names and formulas through interactive quizzes."
+  ]
+}

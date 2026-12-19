@@ -1,0 +1,34 @@
+{
+  "slug": "chains-branches-and-rings-carbon-compounds-c10",
+  "title": "Chains, Branches and Rings",
+  "description": "Understand how carbon atoms form straight chains, branched chains and ring structures, and explore different ways of arranging carbon atoms in organic compounds.",
+  "subject": "Chemistry",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 4,
+    "chapter": "Carbon and Its Compounds",
+    "topicNo": 4,
+    "topic": "Chains, Branches and Rings"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Chains, Branches and Rings Explorer",
+    "description": "Explore straight-chain, branched-chain and cyclic carbon compounds through their molecular structures.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand how carbon atoms link together to form different molecular structures.",
+    "Explore straight-chain carbon compounds using examples such as propane and butane.",
+    "Identify branched-chain compounds using examples such as isobutane.",
+    "Understand cyclic or ring structures using examples such as cyclohexane.",
+    "Compare straight-chain, branched-chain and ring-shaped carbon arrangements.",
+    "Identify the number of carbon atoms and bonds in different structures.",
+    "Explore structural variations in organic compounds.",
+    "Practise identifying molecular structures through interactive exercises and quizzes."
+  ]
+}

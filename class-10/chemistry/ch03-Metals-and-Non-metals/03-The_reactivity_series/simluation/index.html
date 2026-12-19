@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#002147">
+  <title>The Reactivity Series · Class 10 Chemistry</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .hero{background:linear-gradient(125deg,#002147,#104578);color:#fff;padding:18px clamp(16px,4vw,38px);border-bottom:4px solid #ffc20e}.eyebrow{margin:0;color:#ffd957;font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.hero h1{font-size:clamp(1.35rem,3vw,2rem);line-height:1.18;margin:6px 0}.hero p:last-child{max-width:850px;margin:0;color:#dce7f4}.tabs{display:flex;gap:8px;padding:12px clamp(12px,3vw,30px);overflow:auto;background:#fff;border-bottom:1px solid #dce4ee}.tabs button{flex:1 0 max-content;min-height:46px;padding:9px 18px;background:#fff;border:1px solid #dce4ee;border-radius:12px;color:#002147;font:700 14px system-ui;cursor:pointer}.tabs button[aria-selected=true]{background:#002147;color:#fff}.lab{max-width:1240px;margin:auto;padding:clamp(12px,2.5vw,26px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr);gap:16px}.lab[hidden]{display:none}.visual,.card{background:#fff;border:1px solid #dce4ee;border-radius:16px;box-shadow:0 6px 24px #0021470b}.visual{min-height:360px;padding:14px;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 42%,#fff 5%,#eef3f9 100%)}canvas{width:100%;height:100%;min-height:330px}.panel{display:flex;flex-direction:column;gap:12px}.card{padding:16px}.card h2{margin:0 0 9px;color:#002147;font-size:1.05rem}.card p{margin:0;color:#63758b}.readings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}.reading{padding:10px;border:1px solid #e4ebf3;background:#f7f9fc;border-radius:11px}.reading span{display:block;color:#63758b;font-size:.76rem}.reading b{display:block;color:#002147;font-size:1rem;overflow-wrap:anywhere}.equation{margin-top:10px;background:#edf3fa;color:#002147;border-radius:10px;padding:11px;text-align:center;font-weight:800}.control{margin-top:10px}.control-head{display:flex;justify-content:space-between;font-weight:700}.control output{color:#dc143c}input[type=range],select{width:100%;min-height:38px;accent-color:#dc143c}.choices{display:grid;gap:7px;margin-top:10px}.choices label{padding:8px;border:1px solid #dce4ee;border-radius:9px}.btn{margin-top:10px;border:1px solid #dce4ee;border-radius:9px;padding:9px 14px;background:#002147;color:#fff;font-weight:700;cursor:pointer}.feedback{min-height:1.5em;margin-top:9px!important;color:#002147!important;font-weight:700}.insight{border-left:4px solid #ffc20e}.molecule-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.molecule-list button{border:1px solid #dce4ee;border-radius:9px;background:#fff;color:#002147;padding:8px 10px;font-weight:700;cursor:pointer}.molecule-list button[aria-pressed=true]{background:#002147;color:#fff}@media(max-width:780px){.lab{grid-template-columns:1fr}.panel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.panel .wide{grid-column:1/-1}}@media(max-width:520px){.panel{display:flex}.visual{min-height:310px;padding:8px}.tabs button{white-space:normal;padding:8px 10px}}
+  </style>
+</head>
+<body>
+<header class="hero"><p class="eyebrow">Class 10 · Chemistry · Chapter 3: Metals and Non-metals</p><h1>The Reactivity Series</h1><p>Watch twelve metals react, see which ones push others out of solution, and use the series to predict what happens next.</p></header>
+<nav class="tabs" role="tablist" aria-label="Lab activities"><button role="tab" aria-selected="true" aria-controls="series" data-page="series">1 · The series</button><button role="tab" aria-selected="false" aria-controls="displace" data-page="displace">2 · Displacement</button><button role="tab" aria-selected="false" aria-controls="predict" data-page="predict">3 · Predict</button></nav>
+<main>
+<section class="lab" id="series" role="tabpanel">
+<div class="visual"><canvas aria-label="3D test tube rack showing 12 metals reacting"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Test all 12 metals at once</h2><p>Watch the whole series react. Faster fizzing means a more reactive metal. Tap a test tube to inspect its metal.</p><div class="molecule-list"><button data-test="cold" aria-pressed="true">Cold water</button><button data-test="hot" aria-pressed="false">Hot water / steam</button><button data-test="acid" aria-pressed="false">Dilute acid</button><button data-test="air" aria-pressed="false">Heating in air</button></div><button class="btn" id="runS">↺ Run again</button> <button class="btn" id="autoS" aria-pressed="true">Autoplay: on</button></section>
+<section class="card"><h2>Selected metal</h2><div class="readings"><div class="reading"><span>Metal</span><b id="mName">—</b></div><div class="reading"><span>Position in series</span><b id="mPos">—</b></div><div class="reading"><span>Metals that react</span><b id="mCount">—</b></div><div class="reading"><span>Result</span><b id="mRes">—</b></div><div class="reading"><span>Intensity</span><b id="mRate">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>The most reactive metals are on the left. Metals above hydrogen can displace it from dilute acids. Gold and silver react with almost nothing.</p></section>
+</aside>
+</section>
+<section class="lab" id="displace" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D displacement reaction in a beaker"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Set up the test</h2><p>Pick a strip and a solution. The demo plays by itself, or drag the strip down into the beaker.</p><div class="molecule-list"><button data-metal="Zn" aria-pressed="true">Zinc</button><button data-metal="Mg" aria-pressed="false">Magnesium</button><button data-metal="Fe" aria-pressed="false">Iron</button><button data-metal="Cu" aria-pressed="false">Copper</button><button data-metal="Ag" aria-pressed="false">Silver</button></div><p style="margin-top:10px">Solution</p><div class="molecule-list"><button data-salt="CuSO4" aria-pressed="true">Copper sulphate</button><button data-salt="FeSO4" aria-pressed="false">Iron sulphate</button><button data-salt="ZnSO4" aria-pressed="false">Zinc sulphate</button><button data-salt="MgSO4" aria-pressed="false">Magnesium sulphate</button><button data-salt="AgNO3" aria-pressed="false">Silver nitrate</button></div></section>
+<section class="card"><h2>Controls</h2><button class="btn" id="play">▶ Play</button> <button class="btn" id="dReset">⟲ Restart</button> <button class="btn" id="ionBtn" aria-pressed="false">Particle view: off</button> <button class="btn" id="autoD" aria-pressed="true">Autoplay demo: on</button><div class="control"><div class="control-head"><label for="tt">Reaction time</label><output id="ttOut">0%</output></div><input id="tt" type="range" min="0" max="100" value="0"></div><div class="control"><label for="speed" style="font-weight:700">Speed</label><select id="speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></div></section>
+<section class="card"><h2>Results</h2><div class="readings"><div class="reading"><span>Prediction</span><b id="dPred">—</b></div><div class="reading"><span>Observation</span><b id="dObs">—</b></div></div><div class="equation" id="dEq">—</div></section>
+<section class="card insight wide"><h2>Displacement</h2><p>A more reactive metal pushes a less reactive metal out of its salt solution and takes its place. Switch on the particle view to see the ions swap.</p></section>
+</aside>
+</section>
+<section class="lab" id="predict" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D prediction challenge with the reactivity ladder"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Predict the reaction</h2><p id="pq"></p><button class="btn" id="yes">Yes, it displaces</button> <button class="btn" id="no">No reaction</button><br><button class="btn" id="hint" aria-pressed="false">Hint: off</button> <button class="btn" id="replay">↺ Replay</button> <button class="btn" id="pNext">Next question →</button><p class="feedback" id="pf" aria-live="polite"></p><div class="equation" id="pScore">Score 0 of 0 · streak 0</div></section>
+<section class="card insight wide"><h2>Strategy</h2><p>Find both metals on the ladder. If the strip is higher than the metal in the solution, it displaces it. Press Hint to highlight them.</p></section>
+</aside>
+</section>
+</main>
+<script src="js/common.js"></script><script src="js/main.js"></script><script src="js/sim.js"></script>
+</body>
+</html>

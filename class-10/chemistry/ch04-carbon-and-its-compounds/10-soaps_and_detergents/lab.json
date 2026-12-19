@@ -1,0 +1,37 @@
+{
+  "slug": "soaps-and-detergents-carbon-compounds-c10",
+  "title": "Soaps and Detergents",
+  "description": "Understand the structure, cleansing action and properties of soaps and detergents. Explore micelle formation, the role of hydrophilic and hydrophobic ends, and the differences between soaps and detergents in hard and soft water.",
+  "subject": "Chemistry",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 4,
+    "chapter": "Carbon and Its Compounds",
+    "topicNo": 10,
+    "topic": "Soaps and Detergents"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Soaps and Detergents Explorer",
+    "description": "Explore soap and detergent structures, micelle formation, cleansing action and their behaviour in hard and soft water.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand the meaning and chemical composition of soaps and detergents.",
+    "Explore how soaps are prepared through the saponification of fats and oils using sodium hydroxide or potassium hydroxide.",
+    "Identify the hydrophilic head and hydrophobic hydrocarbon tail of a soap molecule.",
+    "Understand how soap molecules arrange themselves into micelles around grease and oily dirt.",
+    "Explore the cleansing action of soaps and how dirt is removed during washing.",
+    "Understand the difference between hard water and soft water.",
+    "Study why soaps form scum with calcium and magnesium ions present in hard water.",
+    "Understand why detergents can clean effectively in hard water.",
+    "Compare the structures, properties and cleansing actions of soaps and detergents.",
+    "Explore the role of micelles in removing oily substances from surfaces.",
+    "Practise identifying soap molecules, detergent molecules and micelle structures through interactive activities and quizzes."
+  ]
+}

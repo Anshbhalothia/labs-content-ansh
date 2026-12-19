@@ -1,0 +1,36 @@
+{
+  "slug": "formation-and-properties-of-ionic-compounds-c10",
+  "title": "How Metals and Non-metals React – Formation and Properties of Ionic Compounds",
+  "description": "Explore how metals and non-metals react through electron transfer to form ionic compounds. Understand the formation of positive and negative ions, electrostatic attraction, ionic bonding, and the physical properties of ionic compounds. Investigate melting points, boiling points, solubility, electrical conductivity, and the effect of water on ionic compounds through interactive 3D molecular simulations.",
+  "subject": "Chemistry",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 3,
+    "chapter": "Metals and Non-metals",
+    "topicNo": 4,
+    "topic": "How Metals and Non-metals React – Formation and Properties of Ionic Compounds"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Ionic Bonding Explorer",
+    "description": "Demonstrate your understanding of electron transfer, ion formation, ionic bonding, electrostatic attraction, and the physical properties of ionic compounds.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore how metals lose electrons and form positively charged ions called cations",
+    "Investigate how non-metals gain electrons and form negatively charged ions called anions",
+    "Observe electron transfer between metals and non-metals through interactive 3D atomic models",
+    "Understand the formation of ionic bonds through electrostatic attraction between oppositely charged ions",
+    "Compare the formation of ionic compounds such as sodium chloride (NaCl), magnesium oxide (MgO), magnesium chloride (MgCl2), and calcium chloride (CaCl2)",
+    "Explore the arrangement of positive and negative ions in an ionic crystal lattice",
+    "Investigate the physical properties of ionic compounds, including their hardness, brittleness, high melting points, and high boiling points",
+    "Compare the solubility of ionic compounds in water and other solvents",
+    "Understand why ionic compounds conduct electricity in molten and aqueous states but generally do not conduct electricity in the solid state",
+    "Practice electron transfer, ionic formula formation, ion identification, and properties of ionic compounds through interactive questions and feedback"
+  ]
+}

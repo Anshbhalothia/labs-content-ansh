@@ -1,0 +1,38 @@
+{
+  "slug": "chemical-properties-of-carbon-compounds-c10",
+  "title": "Chemical Properties of Carbon Compounds",
+  "description": "Explore the important chemical reactions of carbon compounds, including combustion, oxidation, addition and substitution reactions, with examples and balanced chemical equations.",
+  "subject": "Chemistry",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 4,
+    "chapter": "Carbon and Its Compounds",
+    "topicNo": 8,
+    "topic": "Chemical Properties of Carbon Compounds – Combustion, Oxidation, Addition and Substitution"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Chemical Properties of Carbon Compounds Explorer",
+    "description": "Explore combustion, oxidation, addition and substitution reactions of carbon compounds through molecular structures and chemical equations.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand the chemical properties and reactions of carbon compounds.",
+    "Explore combustion reactions and understand how carbon compounds burn in oxygen to produce carbon dioxide, water and heat.",
+    "Compare complete and incomplete combustion of carbon compounds.",
+    "Study the combustion of methane using the equation CH4 + 2O2 → CO2 + 2H2O.",
+    "Understand oxidation reactions using oxidising agents such as alkaline potassium permanganate and acidified potassium dichromate.",
+    "Explore the oxidation of ethanol to ethanoic acid.",
+    "Understand addition reactions in unsaturated hydrocarbons.",
+    "Explore the hydrogenation of vegetable oils using a catalyst such as nickel.",
+    "Understand substitution reactions in saturated hydrocarbons.",
+    "Study the substitution of methane with chlorine in the presence of sunlight.",
+    "Identify reactants, products and reaction conditions in different chemical equations.",
+    "Practise identifying combustion, oxidation, addition and substitution reactions through interactive exercises and quizzes."
+  ]
+}

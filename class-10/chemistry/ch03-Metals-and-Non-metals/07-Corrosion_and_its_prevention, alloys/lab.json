@@ -1,0 +1,38 @@
+{
+  "slug": "corrosion-prevention-and-alloys-c10",
+  "title": "Corrosion and Its Prevention – Alloys",
+  "description": "Explore corrosion, its causes, effects, and prevention methods through interactive 3D chemistry simulations. Understand how metals react with oxygen, moisture, and environmental substances to form corrosion products. Investigate rusting of iron, methods such as painting, oiling, greasing, galvanisation and electroplating, and discover how alloying improves the properties of metals. Compare common alloys such as brass, bronze, solder, and stainless steel.",
+  "subject": "Chemistry",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 3,
+    "chapter": "Metals and Non-metals",
+    "topicNo": 7,
+    "topic": "Corrosion and Its Prevention – Alloys"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Corrosion and Alloys Explorer",
+    "description": "Demonstrate your understanding of corrosion, rusting, methods of corrosion prevention, alloy formation, and the improved properties and applications of common alloys.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore corrosion and understand how metals gradually deteriorate due to reactions with oxygen, moisture, and other environmental substances",
+    "Investigate rusting of iron and identify the role of both oxygen and water in the formation of rust",
+    "Compare the conditions required for rusting through interactive experiments involving dry air, water, and moist air",
+    "Observe corrosion on different metals and compare their corrosion products",
+    "Understand methods of preventing corrosion, including painting, oiling, greasing, galvanisation, and electroplating",
+    "Explore how galvanisation protects iron by coating it with a layer of zinc",
+    "Investigate how electroplating deposits a protective metal layer on another metal surface",
+    "Understand alloys and how mixing metals or metals with other elements changes their properties",
+    "Compare common alloys such as brass (copper and zinc), bronze (copper and tin), solder (lead and tin), and stainless steel (iron, chromium, and usually nickel)",
+    "Explore why alloys are often harder, stronger, or more corrosion-resistant than their constituent metals",
+    "Understand the composition and everyday applications of common alloys",
+    "Practice identifying corrosion processes, selecting suitable prevention methods, and comparing alloy compositions through interactive quizzes and feedback"
+  ]
+}

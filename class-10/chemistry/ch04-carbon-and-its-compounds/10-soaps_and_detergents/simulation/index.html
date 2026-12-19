@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#002147">
+  <title>Soaps and Detergents · Class 10 Chemistry</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .hero{background:linear-gradient(125deg,#002147,#104578);color:#fff;padding:18px clamp(16px,4vw,38px);border-bottom:4px solid #ffc20e}.eyebrow{margin:0;color:#ffd957;font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.hero h1{font-size:clamp(1.35rem,3vw,2rem);line-height:1.18;margin:6px 0}.hero p:last-child{max-width:850px;margin:0;color:#dce7f4}.tabs{display:flex;gap:8px;padding:12px clamp(12px,3vw,30px);overflow:auto;background:#fff;border-bottom:1px solid #dce4ee}.tabs button{flex:1 0 max-content;min-height:46px;padding:9px 18px;background:#fff;border:1px solid #dce4ee;border-radius:12px;color:#002147;font:700 14px system-ui;cursor:pointer}.tabs button[aria-selected=true]{background:#002147;color:#fff}.lab{max-width:1240px;margin:auto;padding:clamp(12px,2.5vw,26px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr);gap:16px}.lab[hidden]{display:none}.visual,.card{background:#fff;border:1px solid #dce4ee;border-radius:16px;box-shadow:0 6px 24px #0021470b}.visual{min-height:360px;padding:14px;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 42%,#fff 5%,#eef3f9 100%)}canvas{width:100%;height:100%;min-height:330px}.panel{display:flex;flex-direction:column;gap:12px}.card{padding:16px}.card h2{margin:0 0 9px;color:#002147;font-size:1.05rem}.card p{margin:0;color:#63758b}.readings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}.reading{padding:10px;border:1px solid #e4ebf3;background:#f7f9fc;border-radius:11px}.reading span{display:block;color:#63758b;font-size:.76rem}.reading b{display:block;color:#002147;font-size:1rem;overflow-wrap:anywhere}.equation{margin-top:10px;background:#edf3fa;color:#002147;border-radius:10px;padding:11px;text-align:center;font-weight:800}.control{margin-top:10px}.control-head{display:flex;justify-content:space-between;font-weight:700}.control output{color:#dc143c}input[type=range],select{width:100%;min-height:38px;accent-color:#dc143c}.choices{display:grid;gap:7px;margin-top:10px}.choices label{padding:8px;border:1px solid #dce4ee;border-radius:9px}.btn{margin-top:10px;border:1px solid #dce4ee;border-radius:9px;padding:9px 14px;background:#002147;color:#fff;font-weight:700;cursor:pointer}.feedback{min-height:1.5em;margin-top:9px!important;color:#002147!important;font-weight:700}.insight{border-left:4px solid #ffc20e}.molecule-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.molecule-list button{border:1px solid #dce4ee;border-radius:9px;background:#fff;color:#002147;padding:8px 10px;font-weight:700;cursor:pointer}.molecule-list button[aria-pressed=true]{background:#002147;color:#fff}@media(max-width:780px){.lab{grid-template-columns:1fr}.panel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.panel .wide{grid-column:1/-1}}@media(max-width:520px){.panel{display:flex}.visual{min-height:310px;padding:8px}.tabs button{white-space:normal;padding:8px 10px}}
+  </style>
+</head>
+<body>
+<header class="hero"><p class="eyebrow">Class 10 · Chemistry · Chapter 4: Carbon and its Compounds</p><h1>Soaps and Detergents</h1><p>See how a soap molecule is built, how it lifts grease from cloth in a micelle, and why detergents work in hard water.</p></header>
+<nav class="tabs" role="tablist" aria-label="Lab activities"><button role="tab" aria-selected="true" aria-controls="mol" data-page="mol">1 · Soap and detergent molecules</button><button role="tab" aria-selected="false" aria-controls="clean" data-page="clean">2 · Cleaning action</button><button role="tab" aria-selected="false" aria-controls="hard" data-page="hard">3 · Hard water</button><button role="tab" aria-selected="false" aria-controls="which" data-page="which">4 · Soap or detergent?</button></nav>
+<main>
+<section class="lab" id="mol" role="tabpanel">
+<div class="visual"><canvas aria-label="3D soap and detergent molecules"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>A molecule with two ends</h2><p>Soaps and detergents are long molecules. One end is a long hydrocarbon tail. The other end is an ionic head. Choose a type and change the length of the chain.</p><div class="molecule-list"><button data-mt="0" aria-pressed="true">Soap</button><button data-mt="1" aria-pressed="false">Detergent</button></div><div class="control"><div class="control-head"><label for="mN">Carbon atoms in the chain</label><output id="mNOut">10</output></div><input id="mN" type="range" min="6" max="12" value="10"></div><button class="btn" id="mAuto" aria-pressed="true">Autoplay: on</button></section>
+<section class="card"><h2>This molecule</h2><div class="readings"><div class="reading"><span>Type</span><b id="mName">—</b></div><div class="reading"><span>Head</span><b id="mHead">—</b></div><div class="reading"><span>Tail</span><b id="mTail">—</b></div><div class="reading"><span>Example</span><b id="mEx">—</b></div><div class="reading"><span>Used for</span><b id="mUse">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>The ionic head is attracted to water (hydrophilic). The hydrocarbon tail is attracted to oil and grease (hydrophobic). Soaps are sodium or potassium salts of long-chain carboxylic acids. Detergents are usually sodium salts of sulphonic acids or ammonium salts.</p></section>
+</aside>
+</section>
+<section class="lab" id="clean" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D cleaning action of soap"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>How soap removes grease</h2><p>Watch the soap molecules surround a drop of oil on a cloth. Their tails go into the oil and their heads stay in the water. The oil is pulled off in a ball called a micelle.</p></section>
+<section class="card"><h2>Controls</h2><button class="btn" id="clPlay">▶ Play</button> <button class="btn" id="clRe">⟲ Restart</button> <button class="btn" id="clAuto" aria-pressed="true">Autoplay: on</button><div class="control"><div class="control-head"><label for="clTt">Time</label><output id="clOut">0%</output></div><input id="clTt" type="range" min="0" max="100" value="0"></div><div class="control"><label for="clSpeed" style="font-weight:700">Speed</label><select id="clSpeed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></div></section>
+<section class="card"><h2>Key ideas</h2><div class="readings"><div class="reading"><span>Heads</span><b id="clA">—</b></div><div class="reading"><span>Tails</span><b id="clB">—</b></div><div class="reading"><span>Micelle</span><b id="clC">—</b></div><div class="reading"><span>Emulsion</span><b id="clD">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>A micelle is a spherical cluster of soap molecules with the tails pointing inward, holding the oil, and the heads pointing outward into the water. Because the heads carry charges, the micelles repel each other and stay in the water until they are rinsed away.</p></section>
+</aside>
+</section>
+<section class="lab" id="hard" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D soap and detergent in hard water"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Soft water and hard water</h2><p>Hard water contains calcium and magnesium salts. Choose a case and watch what happens to the soap or detergent ions.</p><div class="molecule-list"><button data-hq="0" aria-pressed="true">Soap, soft water</button><button data-hq="1" aria-pressed="false">Soap, hard water</button><button data-hq="2" aria-pressed="false">Detergent, hard water</button></div></section>
+<section class="card"><h2>Controls</h2><button class="btn" id="hwPlay">▶ Play</button> <button class="btn" id="hwRe">⟲ Restart</button> <button class="btn" id="hwAuto" aria-pressed="true">Autoplay: on</button><div class="control"><div class="control-head"><label for="hwTt">Time</label><output id="hwOut">0%</output></div><input id="hwTt" type="range" min="0" max="100" value="0"></div><div class="control"><label for="hwSpeed" style="font-weight:700">Speed</label><select id="hwSpeed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></div></section>
+<section class="card"><h2>This case</h2><div class="readings"><div class="reading"><span>Case</span><b id="hType">—</b></div><div class="reading"><span>Result</span><b id="hRes">—</b></div><div class="reading"><span>Equation</span><b id="hEq">—</b></div><div class="reading"><span>Why</span><b id="hWhy">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>Soap forms an insoluble scum with the calcium and magnesium ions of hard water, so more soap is needed. Detergents do not form scum and work in both soft and hard water.</p></section>
+</aside>
+</section>
+<section class="lab" id="which" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D molecules you choose from a statement"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Soap or detergent</h2><p>Read the statement, then tap a molecule or press a button. A wrong answer is fine: try again.</p><div class="molecule-list"><button data-wp="0" aria-pressed="false">Soap</button><button data-wp="1" aria-pressed="false">Detergent</button></div><div class="molecule-list"><button class="btn" id="wNext">Next statement</button><button class="btn" id="wShow">Show answer</button></div><button class="btn" id="wAuto" aria-pressed="true">Demo: on</button></section>
+<section class="card"><h2>Your result</h2><div class="readings"><div class="reading"><span>Statement</span><b id="wStat">—</b></div><div class="reading"><span>Result</span><b id="wRes">—</b></div><div class="reading"><span>Score</span><b id="wScore">—</b></div><div class="reading"><span>Why</span><b id="wWhy">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>Soap: carboxylate head, made from fats or oils, forms scum in hard water. Detergent: sulphate or sulphonate head, no scum in hard water.</p></section>
+</aside>
+</section>
+</main>
+<script src="js/common.js"></script><script src="js/main.js"></script><script src="js/sim.js"></script>
+</body>
+</html>
