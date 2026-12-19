@@ -1,0 +1,40 @@
+{
+  "slug": "ethanol-and-ethanoic-acid-c10",
+  "title": "Ethanol and Ethanoic Acid",
+  "description": "Learn about the properties, structures, uses and chemical reactions of ethanol and ethanoic acid. Explore their functional groups and understand important reactions such as oxidation, reaction with sodium and esterification.",
+  "subject": "Chemistry",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 4,
+    "chapter": "Carbon and Its Compounds",
+    "topicNo": 9,
+    "topic": "Ethanol and Ethanoic Acid"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Ethanol and Ethanoic Acid Explorer",
+    "description": "Explore the molecular structures, physical properties, chemical reactions and everyday applications of ethanol and ethanoic acid.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand the molecular structure and chemical formula of ethanol (C2H5OH).",
+    "Identify the hydroxyl functional group (-OH) present in ethanol.",
+    "Explore the physical properties and common uses of ethanol.",
+    "Study the reaction of ethanol with sodium and understand the release of hydrogen gas.",
+    "Understand the oxidation of ethanol into ethanoic acid using oxidising agents.",
+    "Explore the molecular structure and chemical formula of ethanoic acid (CH3COOH).",
+    "Identify the carboxyl functional group (-COOH) present in ethanoic acid.",
+    "Understand the physical properties of ethanoic acid, including its acidic nature and freezing behaviour.",
+    "Explore the reaction of ethanoic acid with sodium carbonate and sodium hydrogen carbonate.",
+    "Understand esterification through the reaction between ethanol and ethanoic acid.",
+    "Study the reaction of esters with sodium hydroxide, known as saponification.",
+    "Identify the differences between ethanol and ethanoic acid.",
+    "Explore the everyday applications of ethanol and ethanoic acid.",
+    "Practise identifying their structures, reactions and chemical properties through interactive exercises and quizzes."
+  ]
+}

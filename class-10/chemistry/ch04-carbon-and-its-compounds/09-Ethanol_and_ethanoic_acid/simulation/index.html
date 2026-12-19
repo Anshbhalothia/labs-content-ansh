@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#002147">
+  <title>Ethanol and Ethanoic Acid · Class 10 Chemistry</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .hero{background:linear-gradient(125deg,#002147,#104578);color:#fff;padding:18px clamp(16px,4vw,38px);border-bottom:4px solid #ffc20e}.eyebrow{margin:0;color:#ffd957;font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.hero h1{font-size:clamp(1.35rem,3vw,2rem);line-height:1.18;margin:6px 0}.hero p:last-child{max-width:850px;margin:0;color:#dce7f4}.tabs{display:flex;gap:8px;padding:12px clamp(12px,3vw,30px);overflow:auto;background:#fff;border-bottom:1px solid #dce4ee}.tabs button{flex:1 0 max-content;min-height:46px;padding:9px 18px;background:#fff;border:1px solid #dce4ee;border-radius:12px;color:#002147;font:700 14px system-ui;cursor:pointer}.tabs button[aria-selected=true]{background:#002147;color:#fff}.lab{max-width:1240px;margin:auto;padding:clamp(12px,2.5vw,26px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr);gap:16px}.lab[hidden]{display:none}.visual,.card{background:#fff;border:1px solid #dce4ee;border-radius:16px;box-shadow:0 6px 24px #0021470b}.visual{min-height:360px;padding:14px;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 42%,#fff 5%,#eef3f9 100%)}canvas{width:100%;height:100%;min-height:330px}.panel{display:flex;flex-direction:column;gap:12px}.card{padding:16px}.card h2{margin:0 0 9px;color:#002147;font-size:1.05rem}.card p{margin:0;color:#63758b}.readings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}.reading{padding:10px;border:1px solid #e4ebf3;background:#f7f9fc;border-radius:11px}.reading span{display:block;color:#63758b;font-size:.76rem}.reading b{display:block;color:#002147;font-size:1rem;overflow-wrap:anywhere}.equation{margin-top:10px;background:#edf3fa;color:#002147;border-radius:10px;padding:11px;text-align:center;font-weight:800}.control{margin-top:10px}.control-head{display:flex;justify-content:space-between;font-weight:700}.control output{color:#dc143c}input[type=range],select{width:100%;min-height:38px;accent-color:#dc143c}.choices{display:grid;gap:7px;margin-top:10px}.choices label{padding:8px;border:1px solid #dce4ee;border-radius:9px}.btn{margin-top:10px;border:1px solid #dce4ee;border-radius:9px;padding:9px 14px;background:#002147;color:#fff;font-weight:700;cursor:pointer}.feedback{min-height:1.5em;margin-top:9px!important;color:#002147!important;font-weight:700}.insight{border-left:4px solid #ffc20e}.molecule-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.molecule-list button{border:1px solid #dce4ee;border-radius:9px;background:#fff;color:#002147;padding:8px 10px;font-weight:700;cursor:pointer}.molecule-list button[aria-pressed=true]{background:#002147;color:#fff}@media(max-width:780px){.lab{grid-template-columns:1fr}.panel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.panel .wide{grid-column:1/-1}}@media(max-width:520px){.panel{display:flex}.visual{min-height:310px;padding:8px}.tabs button{white-space:normal;padding:8px 10px}}
+  </style>
+</head>
+<body>
+<header class="hero"><p class="eyebrow">Class 10 · Chemistry · Chapter 4: Carbon and its Compounds</p><h1>Ethanol and Ethanoic Acid</h1><p>Compare the structures of ethanol and ethanoic acid and watch their reactions at the level of atoms and bonds.</p></header>
+<nav class="tabs" role="tablist" aria-label="Lab activities"><button role="tab" aria-selected="true" aria-controls="struct" data-page="struct">1 · Structure</button><button role="tab" aria-selected="false" aria-controls="ethrx" data-page="ethrx">2 · Ethanol reacts</button><button role="tab" aria-selected="false" aria-controls="acidrx" data-page="acidrx">3 · Ethanoic acid reacts</button><button role="tab" aria-selected="false" aria-controls="spot" data-page="spot">4 · Which compound?</button></nav>
+<main>
+<section class="lab" id="struct" role="tabpanel">
+<div class="visual"><canvas aria-label="3D molecules of ethanol and ethanoic acid"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Ethanol and ethanoic acid</h2><p>Both compounds have two carbon atoms. They differ in the group at one end. Choose a compound and watch the group glow. The litmus paper shows whether the compound is an acid.</p><div class="molecule-list"><button data-sc="0" aria-pressed="true">Ethanol</button><button data-sc="1" aria-pressed="false">Ethanoic acid</button></div><button class="btn" id="sAuto" aria-pressed="true">Autoplay: on</button></section>
+<section class="card"><h2>This compound</h2><div class="readings"><div class="reading"><span>Name</span><b id="sName">—</b></div><div class="reading"><span>Formula</span><b id="sForm">—</b></div><div class="reading"><span>Functional group</span><b id="sGroup">—</b></div><div class="reading"><span>Boiling point</span><b id="sBp">—</b></div><div class="reading"><span>Melting point</span><b id="sMp">—</b></div><div class="reading"><span>Blue litmus</span><b id="sLit">—</b></div><div class="reading"><span>Acidity</span><b id="sPh">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>Ethanol, C₂H₅OH, is an alcohol with the –OH group. Ethanoic acid, CH₃COOH, is a carboxylic acid with the –COOH group. Both are liquids that mix with water in all proportions.</p></section>
+</aside>
+</section>
+<section class="lab" id="ethrx" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D reactions of ethanol"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Reactions of ethanol</h2><p>Ethanol reacts with sodium and is dehydrated by hot concentrated sulphuric acid. Choose a reaction and press play.</p><div class="molecule-list"><button data-er="0" aria-pressed="true">With sodium</button><button data-er="1" aria-pressed="false">Dehydration</button></div></section>
+<section class="card"><h2>Controls</h2><button class="btn" id="erPlay">▶ Play</button> <button class="btn" id="erRe">⟲ Restart</button> <button class="btn" id="erAuto" aria-pressed="true">Autoplay: on</button><div class="control"><div class="control-head"><label for="erTt">Time</label><output id="erOut">0%</output></div><input id="erTt" type="range" min="0" max="100" value="0"></div><div class="control"><label for="erSpeed" style="font-weight:700">Speed</label><select id="erSpeed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></div></section>
+<section class="card"><h2>This reaction</h2><div class="readings"><div class="reading"><span>Equation</span><b id="erEq">—</b></div><div class="reading"><span>Condition</span><b id="erCond">—</b></div><div class="reading"><span>What you see</span><b id="erObs">—</b></div><div class="reading"><span>What happens</span><b id="erWhy">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>Ethanol reacts with sodium to give hydrogen. Heated with excess concentrated sulphuric acid at 443 K, it loses water and gives ethene.</p></section>
+</aside>
+</section>
+<section class="lab" id="acidrx" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D reactions of ethanoic acid"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Reactions of ethanoic acid</h2><p>Ethanoic acid reacts with a hydrogencarbonate, with a base and with ethanol. Choose a reaction and press play.</p><div class="molecule-list"><button data-ar="0" aria-pressed="true">With NaHCO₃</button><button data-ar="1" aria-pressed="false">With NaOH</button><button data-ar="2" aria-pressed="false">With ethanol</button></div></section>
+<section class="card"><h2>Controls</h2><button class="btn" id="arPlay">▶ Play</button> <button class="btn" id="arRe">⟲ Restart</button> <button class="btn" id="arAuto" aria-pressed="true">Autoplay: on</button><div class="control"><div class="control-head"><label for="arTt">Time</label><output id="arOut">0%</output></div><input id="arTt" type="range" min="0" max="100" value="0"></div><div class="control"><label for="arSpeed" style="font-weight:700">Speed</label><select id="arSpeed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></div></section>
+<section class="card"><h2>This reaction</h2><div class="readings"><div class="reading"><span>Equation</span><b id="arEq">—</b></div><div class="reading"><span>Condition</span><b id="arCond">—</b></div><div class="reading"><span>What you see</span><b id="arObs">—</b></div><div class="reading"><span>What happens</span><b id="arWhy">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>Ethanoic acid gives carbon dioxide with carbonates and hydrogencarbonates. With an alcohol and concentrated sulphuric acid it forms a sweet-smelling ester.</p></section>
+</aside>
+</section>
+<section class="lab" id="spot" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D molecules you choose from a statement"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Which compound is it</h2><p>Read the statement, then tap a molecule or press a button. A wrong answer is fine: try again.</p><div class="molecule-list"><button data-sp="0" aria-pressed="false">Ethanol</button><button data-sp="1" aria-pressed="false">Ethanoic acid</button></div><div class="molecule-list"><button class="btn" id="pNext">Next statement</button><button class="btn" id="pShow">Show answer</button></div><button class="btn" id="pAuto" aria-pressed="true">Demo: on</button></section>
+<section class="card"><h2>Your result</h2><div class="readings"><div class="reading"><span>Statement</span><b id="pStat">—</b></div><div class="reading"><span>Result</span><b id="pRes">—</b></div><div class="reading"><span>Score</span><b id="pScore">—</b></div><div class="reading"><span>Why</span><b id="pWhy">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>Acid tests: turns blue litmus red, fizzes with hydrogencarbonates. Ethanol is neutral to litmus.</p></section>
+</aside>
+</section>
+</main>
+<script src="js/common.js"></script><script src="js/main.js"></script><script src="js/sim.js"></script>
+</body>
+</html>

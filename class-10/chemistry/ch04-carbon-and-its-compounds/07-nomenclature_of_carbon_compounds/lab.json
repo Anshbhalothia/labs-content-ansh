@@ -1,0 +1,36 @@
+{
+  "slug": "nomenclature-of-carbon-compounds-c10",
+  "title": "Nomenclature of Carbon Compounds",
+  "description": "Learn how to name carbon compounds using IUPAC nomenclature rules, identify the longest carbon chain, recognize functional groups, and understand prefixes and suffixes used in organic compound names.",
+  "subject": "Chemistry",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 4,
+    "chapter": "Carbon and Its Compounds",
+    "topicNo": 7,
+    "topic": "Nomenclature of Carbon Compounds"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Carbon Compound Nomenclature Explorer",
+    "description": "Explore IUPAC naming rules and learn to identify and name organic compounds using their carbon chains, bonds and functional groups.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand the meaning and importance of IUPAC nomenclature.",
+    "Identify the longest continuous carbon chain in an organic compound.",
+    "Learn carbon chain prefixes: meth, eth, prop, but, pent and hex.",
+    "Identify primary suffixes for single, double and triple carbon-carbon bonds.",
+    "Understand secondary suffixes used for functional groups such as alcohols, aldehydes, ketones and carboxylic acids.",
+    "Learn how to number carbon chains to give functional groups and multiple bonds appropriate positions.",
+    "Practise naming alkanes, alkenes and alkynes.",
+    "Identify and name simple compounds such as methane, ethane, ethanol, ethene and ethyne.",
+    "Understand how molecular structures are converted into IUPAC names.",
+    "Practise naming carbon compounds through interactive exercises and quizzes."
+  ]
+}
