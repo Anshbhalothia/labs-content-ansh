@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Poles of a Magnet | Class 6 Physics</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .stage-tools {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      z-index: 4;
+      pointer-events: none;
+    }
+    .stage-tools > * { pointer-events: auto; }
+    .stage-pill {
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--oxford);
+      color: var(--yellow);
+      font-size: 12px;
+      font-weight: 700;
+      box-shadow: 0 4px 12px rgba(0, 33, 71, 0.22);
+    }
+    .stage-pill[hidden] { display: none; }
+    .stage-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line-2);
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--oxford);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      backdrop-filter: blur(4px);
+      box-shadow: 0 2px 8px rgba(0, 33, 71, 0.1);
+      transition: background .15s, border-color .15s, transform .12s;
+    }
+    .stage-btn:hover { background: #fff; border-color: var(--oxford); }
+    .stage-btn:active { transform: scale(.96); }
+
+    .btns-poles {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .btns-poles button {
+      width: 100%;
+      padding: 10px 12px;
+      text-align: center;
+      justify-content: center;
+    }
+    .btns-poles button.primary {
+      grid-column: 1 / -1;
+    }
+    .btns-poles button.secondary {
+      background: #fff;
+      border: 1.5px solid var(--line-2);
+      color: var(--oxford);
+    }
+    .btns-poles button.secondary:hover {
+      border-color: var(--oxford);
+      background: var(--soft-2);
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="brand" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="26" height="26">
+        <rect x="4" y="11" width="12" height="10" rx="2" fill="#DC143C"/>
+        <rect x="16" y="11" width="12" height="10" rx="2" fill="#1f74d6"/>
+        <rect x="4" y="11" width="24" height="10" rx="2" fill="none" stroke="#fff" stroke-width="1.6"/>
+        <circle cx="4" cy="8" r="1.6" fill="#FFC20E"/><circle cx="7" cy="24" r="1.6" fill="#FFC20E"/>
+        <circle cx="28" cy="8" r="1.6" fill="#FFC20E"/><circle cx="25" cy="24" r="1.6" fill="#FFC20E"/>
+      </svg>
+    </div>
+    <div class="titles">
+      <p class="eyebrow">Class 6 · Physics · Ch 4 Exploring Magnets</p>
+      <h1>Poles of a Magnet</h1>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Activities">
+    <button role="tab" data-tab="poles" aria-selected="true"><span class="num">4.2</span>Let us investigate: Iron Filings &amp; Poles</button>
+  </nav>
+
+  <main>
+    <section class="act" id="act-poles" role="tabpanel">
+      <div class="stage">
+        <canvas id="c-poles" aria-label="Interactive 3D white sheet of paper sprinkled with iron filings and a draggable 3D magnet that attracts filings most strongly at its two poles."></canvas>
+        <div class="stage-tools">
+          <span id="p-lifted-pill" class="stage-pill" hidden>Magnet lifted — drag background to orbit 3D view</span>
+          <button type="button" id="p-reset-view" class="stage-btn" title="Reset 3D camera angle">Reset view</button>
+        </div>
+        <p class="hint">Drag magnet over the paper · Drag empty space to rotate 3D view · Scroll to zoom</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Activity 4.2: Let us investigate</h2>
+          <ol class="steps" id="p-steps">
+            <li><span>Drag the magnet over the iron filings (or press <b>Roll &amp; lift</b>)</span></li>
+            <li><span>Tap the paper gently to shake off loose filings</span></li>
+            <li><span>Observe where the filings cling most thickly (rotate the 3D view to inspect)</span></li>
+          </ol>
+          <div class="seg" id="p-shape" style="margin-top:12px">
+            <button data-v="bar" aria-pressed="true">Bar magnet</button>
+            <button data-v="u">U-shaped magnet</button>
+          </div>
+          <div class="btns btns-poles">
+            <button id="p-roll" class="primary">Roll &amp; lift magnet</button>
+            <button id="p-tap" class="secondary">Tap gently</button>
+            <button id="p-reset" class="secondary">Reset</button>
+          </div>
+          <label class="check"><input type="checkbox" id="p-zones"> Highlight pole regions</label>
+        </div>
+        <div class="card readout">
+          <h2>Where do the filings stick?</h2>
+          <div class="row"><span>North pole end (N)</span><b id="p-north" class="pos">0 filings</b></div>
+          <div class="row"><span>Middle of magnet</span><b id="p-mid">0 filings</b></div>
+          <div class="row"><span>South pole end (S)</span><b id="p-south" class="neg">0 filings</b></div>
+          <div class="row total"><span>Total clinging to magnet</span><b id="p-total">0 / 320</b></div>
+          <div class="formula" id="p-formula"></div>
+        </div>
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="poles-explain"></p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="keys">
+    <span><i class="dot p"></i> North pole (maximum attraction)</span>
+    <span><i class="dot e"></i> South pole (maximum attraction)</span>
+    <span>NCERT Class 6 · Curiosity Ch 4 · Activity 4.2</span>
+  </footer>
+
+  <script src="js/three.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/poles.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
