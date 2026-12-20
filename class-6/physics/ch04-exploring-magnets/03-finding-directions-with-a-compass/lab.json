@@ -1,0 +1,24 @@
+{
+  "slug": "finding-directions-with-a-compass-c6",
+  "title": "Finding Directions with a Compass",
+  "description": "Activity 4.3 (Let us experiment): observe a 3D bar magnet freely suspended by a white thread beneath a wooden table above a compass paper, give it gentle pushes, mark its resting lines on the paper, and discover that it always settles along the north–south direction.",
+  "subject": "Physics",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 4,
+    "chapter": "Exploring Magnets",
+    "topicNo": 3,
+    "topic": "Finding directions with a compass"
+  },
+  "simulation": { "folder": "simulation", "entry": "index.html" },
+  "badge": {
+    "name": "North-South Navigator",
+    "description": "Can explain why a freely suspended bar magnet always aligns along the north–south direction, unlike an ordinary iron bar.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Activity 4.3: Let us experiment — suspend a 3D bar magnet freely above a cardinal-direction paper to observe damped north–south alignment and mark resting lines"
+  ]
+}

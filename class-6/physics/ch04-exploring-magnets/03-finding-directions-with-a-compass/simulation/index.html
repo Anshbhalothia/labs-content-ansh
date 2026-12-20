@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Finding Directions with a Compass | Class 6 Physics</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .stage-tools {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      z-index: 4;
+      pointer-events: none;
+    }
+    .stage-tools > * { pointer-events: auto; }
+    .stage-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line-2);
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--oxford);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      backdrop-filter: blur(4px);
+      box-shadow: 0 2px 8px rgba(0, 33, 71, 0.1);
+      transition: background .15s, border-color .15s, transform .12s;
+    }
+    .stage-btn:hover { background: #fff; border-color: var(--oxford); }
+    .stage-btn:active { transform: scale(.96); }
+
+    .btns-suspend {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .btns-suspend button {
+      width: 100%;
+      padding: 10px 12px;
+      text-align: center;
+      justify-content: center;
+    }
+    .btns-suspend button.primary {
+      grid-column: 1 / -1;
+    }
+    .btns-suspend button.secondary {
+      background: #fff;
+      border: 1.5px solid var(--line-2);
+      color: var(--oxford);
+    }
+    .btns-suspend button.secondary:hover {
+      border-color: var(--oxford);
+      background: var(--soft-2);
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="brand" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="26" height="26">
+        <circle cx="16" cy="16" r="12" fill="none" stroke="#fff" stroke-width="1.8"/>
+        <polygon points="16,5 19.5,16 12.5,16" fill="#DC143C"/>
+        <polygon points="16,27 19.5,16 12.5,16" fill="#1f74d6"/>
+        <circle cx="16" cy="16" r="2.2" fill="#FFC20E"/>
+      </svg>
+    </div>
+    <div class="titles">
+      <p class="eyebrow">Class 6 · Physics · Ch 4 Exploring Magnets</p>
+      <h1>Finding Directions with a Compass</h1>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Activities">
+    <button role="tab" data-tab="suspend" aria-selected="true"><span class="num">4.3</span>Let us experiment: Freely Suspended Magnet</button>
+  </nav>
+
+  <main>
+    <section class="act" id="act-suspend" role="tabpanel">
+      <div class="stage">
+        <canvas id="c-suspend" aria-label="Interactive 3D view of a bar magnet hanging by a white thread beneath a square brown table just above a paper marked with North, South, East, and West directions."></canvas>
+        <div class="stage-tools">
+          <button type="button" id="d-reset-view" class="stage-btn" title="Reset 3D camera angle">Reset view</button>
+        </div>
+        <p class="hint">Drag anywhere to rotate the 3D view · Scroll to zoom</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Activity 4.3: Let us experiment</h2>
+          <ol class="steps" id="d-steps">
+            <li><span>Watch the suspended <b>bar magnet</b> swing and settle along North–South</span></li>
+            <li><span>Press <b>Mark resting line</b> to draw its resting direction on the paper below</span></li>
+            <li><span>Use <b>Give a gentle push</b> 2–3 times and verify it always settles facing <b>True North</b></span></li>
+          </ol>
+          <div class="btns btns-suspend">
+            <button id="d-nudge" class="primary">Give a gentle push</button>
+            <button id="d-rec" class="secondary">Mark resting line</button>
+            <button id="d-clear" class="secondary">Clear marks</button>
+          </div>
+        </div>
+        <div class="card readout">
+          <h2>Resting direction</h2>
+          <div class="row"><span>Suspended object</span><b id="d-name">Bar magnet</b></div>
+          <div class="row total"><span>Red-marked end points</span><b id="d-heading">112° (East)</b></div>
+          <div class="row"><span>Status</span><b id="d-state">Swinging back toward N–S…</b></div>
+          <div class="formula" id="d-table"><span class="sub">No trials marked yet.</span></div>
+        </div>
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="suspend-explain"></p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="keys">
+    <span><i class="dot p"></i> North-seeking pole (points North)</span>
+    <span><i class="dot e"></i> South-seeking pole (points South)</span>
+    <span>NCERT Class 6 · Curiosity Ch 4 · Activity 4.3</span>
+  </footer>
+
+  <script src="js/three.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/suspend.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
