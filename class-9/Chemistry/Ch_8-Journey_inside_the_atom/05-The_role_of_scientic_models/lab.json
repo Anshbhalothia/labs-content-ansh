@@ -1,0 +1,34 @@
+
+{
+  "slug": "the-role-of-scientific-models-c9",
+  "title": "The Role of Scientific Models",
+  "description": "Learn how scientific models help us understand complex structures and processes that cannot be observed directly. Explore how atomic models represent the structure of atoms, explain experimental observations, and change when new scientific evidence becomes available.",
+  "subject": "Chemistry",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 8,
+    "chapter": "Journey Inside the Atom",
+    "topicNo": 5,
+    "topic": "The Role of Scientific Models"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Scientific Models Explorer",
+    "description": "Demonstrate your understanding of how scientific models represent complex ideas, explain observations, and improve through new experimental evidence.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand the meaning and purpose of scientific models",
+    "Explore how models help explain structures that cannot be observed directly",
+    "Identify how atomic models represent the structure of an atom",
+    "Understand how experiments provide evidence for scientific models",
+    "Compare different atomic models and their explanations",
+    "Learn why scientific models are updated when new evidence becomes available",
+    "Recognise the importance of models in scientific learning and discovery"
+  ]
+}

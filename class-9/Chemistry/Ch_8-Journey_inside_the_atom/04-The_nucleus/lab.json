@@ -1,0 +1,34 @@
+
+{
+  "slug": "the-nucleus-c9",
+  "title": "The Nucleus",
+  "description": "Learn about the nucleus as the central part of an atom. Understand its structure, the arrangement of protons and neutrons, its positive charge, and its role in containing most of an atom's mass.",
+  "subject": "Chemistry",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 8,
+    "chapter": "Journey Inside the Atom",
+    "topicNo": 4,
+    "topic": "The Nucleus"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Nucleus Explorer",
+    "description": "Demonstrate your understanding of the nucleus, its structure, the roles of protons and neutrons, and its importance in determining the mass and identity of an atom.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Identify the nucleus at the centre of an atom",
+    "Understand how protons and neutrons form the nucleus",
+    "Explore the positive charge of the nucleus",
+    "Understand why most of an atom's mass is concentrated in the nucleus",
+    "Learn how the number of protons determines an element's atomic number",
+    "Understand the role of neutrons in contributing to atomic mass",
+    "Explore the relationship between the nucleus and the overall structure of an atom"
+  ]
+}

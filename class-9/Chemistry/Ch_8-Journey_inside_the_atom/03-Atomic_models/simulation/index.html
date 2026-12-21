@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#002147">
+  <title>Atomic Models: Thomson, Rutherford and Bohr · Class 9 Chemistry</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .hero{background:linear-gradient(125deg,#002147,#104578);color:#fff;padding:18px clamp(16px,4vw,38px);border-bottom:4px solid #ffc20e}.eyebrow{margin:0;color:#ffd957;font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.hero h1{font-size:clamp(1.35rem,3vw,2rem);line-height:1.18;margin:6px 0}.hero p:last-child{max-width:850px;margin:0;color:#dce7f4}.tabs{display:flex;gap:8px;padding:12px clamp(12px,3vw,30px);overflow:auto;background:#fff;border-bottom:1px solid #dce4ee}.tabs button{flex:1 0 max-content;min-height:46px;padding:9px 18px;background:#fff;border:1px solid #dce4ee;border-radius:12px;color:#002147;font:700 14px system-ui;cursor:pointer}.tabs button[aria-selected=true]{background:#002147;color:#fff}.lab{max-width:1240px;margin:auto;padding:clamp(12px,2.5vw,26px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr);gap:16px}.lab[hidden]{display:none}.visual,.card{background:#fff;border:1px solid #dce4ee;border-radius:16px;box-shadow:0 6px 24px #0021470b}.visual{min-height:360px;padding:14px;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 42%,#fff 5%,#eef3f9 100%)}canvas{width:100%;height:100%;min-height:330px}.panel{display:flex;flex-direction:column;gap:12px}.card{padding:16px}.card h2{margin:0 0 9px;color:#002147;font-size:1.05rem}.card p{margin:0;color:#63758b}.readings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}.reading{padding:10px;border:1px solid #e4ebf3;background:#f7f9fc;border-radius:11px}.reading span{display:block;color:#63758b;font-size:.76rem}.reading b{display:block;color:#002147;font-size:1rem;overflow-wrap:anywhere}.equation{margin-top:10px;background:#edf3fa;color:#002147;border-radius:10px;padding:11px;text-align:center;font-weight:800}.control{margin-top:10px}.control-head{display:flex;justify-content:space-between;font-weight:700}.control output{color:#dc143c}input[type=range],select{width:100%;min-height:38px;accent-color:#dc143c}.choices{display:grid;gap:7px;margin-top:10px}.choices label{padding:8px;border:1px solid #dce4ee;border-radius:9px}.btn{margin-top:10px;border:1px solid #dce4ee;border-radius:9px;padding:9px 14px;background:#002147;color:#fff;font-weight:700;cursor:pointer}.feedback{min-height:1.5em;margin-top:9px!important;color:#002147!important;font-weight:700}.insight{border-left:4px solid #ffc20e}.molecule-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.molecule-list button{border:1px solid #dce4ee;border-radius:9px;background:#fff;color:#002147;padding:8px 10px;font-weight:700;cursor:pointer}.molecule-list button[aria-pressed=true]{background:#002147;color:#fff}@media(max-width:780px){.lab{grid-template-columns:1fr}.panel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.panel .wide{grid-column:1/-1}}@media(max-width:520px){.panel{display:flex}.visual{min-height:310px;padding:8px}.tabs button{white-space:normal;padding:8px 10px}}
+  </style>
+</head>
+<body>
+<header class="hero"><p class="eyebrow">Class 9 · Chemistry · Chapter 8: Journey inside the Atom</p><h1>Atomic Models: Thomson, Rutherford and Bohr</h1><p>See how the picture of the atom changed as new experiments gave new evidence.</p></header>
+<nav class="tabs" role="tablist" aria-label="Lab activities"><button role="tab" aria-selected="true" aria-controls="th" data-page="th">1 · Thomson</button><button role="tab" aria-selected="false" aria-controls="ru" data-page="ru">2 · Rutherford</button><button role="tab" aria-selected="false" aria-controls="ns" data-page="ns">3 · One nucleus</button><button role="tab" aria-selected="false" aria-controls="bo" data-page="bo">4 · Bohr</button><button role="tab" aria-selected="false" aria-controls="ch" data-page="ch">5 · Choose</button></nav>
+<main>
+<section class="lab" id="th" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D Thomson model"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Thomson’s plum pudding model</h2><p>J. J. Thomson (1904) pictured the atom as a sphere of positive charge with negative electrons embedded in it. Add electrons and watch them settle. They push each other apart while the positive pudding pulls each one in.</p><div class="stepper">Electrons <button class="btn" id="thNm" aria-label="fewer">−</button><b id="thNc">3</b><button class="btn" id="thNp" aria-label="more">+</button></div><button class="btn" id="thKick">Shake the electrons</button> <button class="btn" id="thSee" aria-pressed="false">See through: off</button><button class="btn" id="thPos" aria-pressed="true">Show positive charge: on</button></section>
+<section class="card"><h2>What you see</h2><div class="readings"><div class="reading"><span>Charge</span><b id="thNet">—</b></div><div class="reading"><span>How they settle</span><b id="thSet">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>In Thomson’s model the atom is neutral because the positive charge of the pudding equals the negative charge of the electrons. There is no nucleus.</p></section>
+</aside>
+</section>
+<section class="lab" id="ru" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D Rutherford gold foil"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Rutherford’s gold foil experiment</h2><p>Alpha particles are fired at a very thin gold foil. A screen flashes where each one lands. Compare what Thomson’s model predicts with what was observed.</p><div class="molecule-list"><button data-ru="0" aria-pressed="false">Expected from Thomson</button><button data-ru="1" aria-pressed="true">Observed (real proportions)</button><button data-ru="2" aria-pressed="false">Observed (exaggerated)</button></div><div class="molecule-list"><button class="btn" id="ruBurst">Fire 5000 quickly</button><button class="btn" id="ruClear">Clear the screen</button></div></section>
+<section class="card"><h2>The counts</h2><div class="readings"><div class="reading"><span>Model</span><b id="ruMode">—</b></div><div class="reading"><span>Alpha particles</span><b id="ruTot">—</b></div><div class="reading"><span>Almost straight (less than 5°)</span><b id="ruSt">—</b></div><div class="reading"><span>Turned by 5° to 90°</span><b id="ruMid">—</b></div><div class="reading"><span>Turned back (more than 90°)</span><b id="ruBk">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>Most alpha particles passed straight through. A few were deflected. Very few bounced back. So the atom is mostly empty space, and its positive charge and mass are packed into a tiny nucleus.</p></section>
+</aside>
+</section>
+<section class="lab" id="ns" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D one nucleus"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Why do alpha particles turn?</h2><p>One gold nucleus pushes away every alpha particle, because both are positive. The closer an alpha particle passes, the more it turns. Change the distance b and the energy.</p><div class="control"><div class="control-head"><label for="nsB">Distance from the centre line, b</label><output id="nsBOut">1.2</output></div><input id="nsB" type="range" min="0" max="45" step="1" value="12"></div><div class="control"><div class="control-head"><label for="nsE">Energy of the alpha particle</label><output id="nsEOut">5.0 MeV</output></div><input id="nsE" type="range" min="20" max="100" step="1" value="50"></div><div class="molecule-list"><button data-nsb="h" aria-pressed="false">Head-on</button><button data-nsb="n" aria-pressed="false">Turns 90°</button><button data-nsb="f" aria-pressed="false">Far away</button></div><button class="btn" id="nsRe">Restart</button> <button class="btn" id="nsField" aria-pressed="true">Show electric push: on</button></section>
+<section class="card"><h2>The numbers</h2><div class="readings"><div class="reading"><span>Your distance</span><b id="nsBo">—</b></div><div class="reading"><span>Energy</span><b id="nsEo">—</b></div><div class="reading"><span>Size check</span><b id="nsD0">—</b></div><div class="reading"><span>Calculated</span><b id="nsPred">—</b></div><div class="reading"><span>Measured in the model</span><b id="nsMeas">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>A head-on alpha particle turns straight back. One passing far away hardly turns. The nucleus is tiny compared with the atom, so very few alpha particles pass close to it.</p></section>
+</aside>
+</section>
+<section class="lab" id="bo" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D Bohr model"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Bohr’s hydrogen atom</h2><p>The electron stays in an orbit with a fixed energy. Pick an orbit to see the electron jump. It absorbs a photon to go up and gives out a photon to go down.</p><div class="molecule-list"><button data-bo="1" aria-pressed="true">n = 1</button><button data-bo="2" aria-pressed="false">n = 2</button><button data-bo="3" aria-pressed="false">n = 3</button><button data-bo="4" aria-pressed="false">n = 4</button><button data-bo="5" aria-pressed="false">n = 5</button></div><div class="molecule-list"><button class="btn" id="boWrong">Send a photon that does not match</button></div><button class="btn" id="boAuto" aria-pressed="true">Auto jumps: on</button></section>
+<section class="card"><h2>The electron</h2><div class="readings"><div class="reading"><span>Orbit</span><b id="boN">—</b></div><div class="reading"><span>Energy</span><b id="boE">—</b></div><div class="reading"><span>Size</span><b id="boR">—</b></div><div class="reading"><span>Last jump</span><b id="boJ">—</b></div><div class="reading"><span>Series</span><b id="boSer">—</b></div><div class="reading"><span>What happened</span><b id="boMsg">—</b></div></div></section>
+<section class="card"><h2>Energy levels</h2><canvas id="boLad" style="width:100%;height:auto;display:block;border-radius:12px;background:#0d1530"></canvas></section>
+<section class="card"><h2>Light given out so far</h2><canvas id="boSp" style="width:100%;height:auto;display:block;border-radius:12px;background:#0d1530"></canvas></section>
+<section class="card insight wide"><h2>Remember</h2><p>An electron stays in a fixed orbit without losing energy. It changes orbit only when it takes in or gives out energy equal to the difference between the two orbits. This explains the lines in the spectrum of hydrogen.</p></section>
+</aside>
+</section>
+<section class="lab" id="ch" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D which model"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Your task</h2><p>Read the clue, look at the picture and decide which model it describes.</p><div class="molecule-list"><button data-ch="0" aria-pressed="false">Thomson</button><button data-ch="1" aria-pressed="false">Rutherford</button><button data-ch="2" aria-pressed="false">Bohr</button></div><div class="molecule-list"><button class="btn" id="chNext">Next clue</button><button class="btn" id="chShow">Show answer</button></div><button class="btn" id="chAuto" aria-pressed="true">Demo: on</button></section>
+<section class="card"><h2>Your result</h2><div class="readings"><div class="reading"><span>Clue</span><b id="chName">—</b></div><div class="reading"><span>Picture</span><b id="chComp">—</b></div><div class="reading"><span>Model</span><b id="chMethod">—</b></div><div class="reading"><span>Result</span><b id="chRes">—</b></div><div class="reading"><span>Score</span><b id="chScore">—</b></div><div class="reading"><span>Why</span><b id="chWhy">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>Thomson: positive pudding with electrons inside. Rutherford: a tiny, dense, positive nucleus with electrons outside. Bohr: electrons in fixed orbits with fixed energy.</p></section>
+</aside>
+</section>
+</main>
+<script src="js/common.js"></script><script src="js/main.js"></script><script src="js/sim.js"></script>
+</body>
+</html>

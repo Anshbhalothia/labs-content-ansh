@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#002147">
+  <title>Subatomic Particles: Electron, Proton and Neutron · Class 9 Chemistry</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .hero{background:linear-gradient(125deg,#002147,#104578);color:#fff;padding:18px clamp(16px,4vw,38px);border-bottom:4px solid #ffc20e}.eyebrow{margin:0;color:#ffd957;font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.hero h1{font-size:clamp(1.35rem,3vw,2rem);line-height:1.18;margin:6px 0}.hero p:last-child{max-width:850px;margin:0;color:#dce7f4}.tabs{display:flex;gap:8px;padding:12px clamp(12px,3vw,30px);overflow:auto;background:#fff;border-bottom:1px solid #dce4ee}.tabs button{flex:1 0 max-content;min-height:46px;padding:9px 18px;background:#fff;border:1px solid #dce4ee;border-radius:12px;color:#002147;font:700 14px system-ui;cursor:pointer}.tabs button[aria-selected=true]{background:#002147;color:#fff}.lab{max-width:1240px;margin:auto;padding:clamp(12px,2.5vw,26px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr);gap:16px}.lab[hidden]{display:none}.visual,.card{background:#fff;border:1px solid #dce4ee;border-radius:16px;box-shadow:0 6px 24px #0021470b}.visual{min-height:360px;padding:14px;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 42%,#fff 5%,#eef3f9 100%)}canvas{width:100%;height:100%;min-height:330px}.panel{display:flex;flex-direction:column;gap:12px}.card{padding:16px}.card h2{margin:0 0 9px;color:#002147;font-size:1.05rem}.card p{margin:0;color:#63758b}.readings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}.reading{padding:10px;border:1px solid #e4ebf3;background:#f7f9fc;border-radius:11px}.reading span{display:block;color:#63758b;font-size:.76rem}.reading b{display:block;color:#002147;font-size:1rem;overflow-wrap:anywhere}.equation{margin-top:10px;background:#edf3fa;color:#002147;border-radius:10px;padding:11px;text-align:center;font-weight:800}.control{margin-top:10px}.control-head{display:flex;justify-content:space-between;font-weight:700}.control output{color:#dc143c}input[type=range],select{width:100%;min-height:38px;accent-color:#dc143c}.choices{display:grid;gap:7px;margin-top:10px}.choices label{padding:8px;border:1px solid #dce4ee;border-radius:9px}.btn{margin-top:10px;border:1px solid #dce4ee;border-radius:9px;padding:9px 14px;background:#002147;color:#fff;font-weight:700;cursor:pointer}.feedback{min-height:1.5em;margin-top:9px!important;color:#002147!important;font-weight:700}.insight{border-left:4px solid #ffc20e}.molecule-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.molecule-list button{border:1px solid #dce4ee;border-radius:9px;background:#fff;color:#002147;padding:8px 10px;font-weight:700;cursor:pointer}.molecule-list button[aria-pressed=true]{background:#002147;color:#fff}@media(max-width:780px){.lab{grid-template-columns:1fr}.panel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.panel .wide{grid-column:1/-1}}@media(max-width:520px){.panel{display:flex}.visual{min-height:310px;padding:8px}.tabs button{white-space:normal;padding:8px 10px}}
+  </style>
+</head>
+<body>
+<header class="hero"><p class="eyebrow">Class 9 · Chemistry · Chapter 8: Journey inside the Atom</p><h1>Subatomic Particles: Electron, Proton and Neutron</h1><p>Discover the three particles inside an atom, build atoms, and see how charges and mass set them apart.</p></header>
+<nav class="tabs" role="tablist" aria-label="Lab activities"><button role="tab" aria-selected="true" aria-controls="ds" data-page="ds">1 · Discovery</button><button role="tab" aria-selected="false" aria-controls="at" data-page="at">2 · Inside the atom</button><button role="tab" aria-selected="false" aria-controls="fo" data-page="fo">3 · Charges and forces</button><button role="tab" aria-selected="false" aria-controls="ms" data-page="ms">4 · Mass balance</button><button role="tab" aria-selected="false" aria-controls="ch" data-page="ch">5 · Choose</button></nav>
+<main>
+<section class="lab" id="ds" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D discovery of the particles"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>How were the particles found?</h2><p>Choose an experiment. Each one shows how a scientist found a particle inside the atom. Change the plate voltage and swap the polarity to see how the beam reacts.</p><div class="molecule-list"><button data-ds="0" aria-pressed="true">Electron (Thomson)</button><button data-ds="1" aria-pressed="false">Proton (Goldstein)</button><button data-ds="2" aria-pressed="false">Neutron (Chadwick)</button></div></section>
+<section class="card"><h2>Controls</h2><div class="control"><div class="control-head"><label for="dsF">Plate voltage</label><output id="dsFOut">60 %</output></div><input id="dsF" type="range" min="0" max="100" step="5" value="60"></div><button class="btn" id="dsRev" aria-pressed="false">Swapped polarity: off</button></section>
+<section class="card"><h2>This particle</h2><div class="readings"><div class="reading"><span>Particle</span><b id="dsName">—</b></div><div class="reading"><span>Charge</span><b id="dsCharge">—</b></div><div class="reading"><span>Mass</span><b id="dsMass">—</b></div><div class="reading"><span>Discovered by</span><b id="dsWho">—</b></div><div class="reading"><span>What the experiment shows</span><b id="dsEv">—</b></div><div class="reading"><span>Beam</span><b id="dsLive">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>The electron is negative and very light, the proton is positive and about 1836 times heavier, and the neutron has no charge and about the same mass as the proton.</p></section>
+</aside>
+</section>
+<section class="lab" id="at" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D inside the atom"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Build an atom</h2><p>Choose an example or add particles yourself. The protons and neutrons stay together in the nucleus. The electrons move around it.</p><div class="molecule-list"><button data-at="0" aria-pressed="false">Hydrogen atom</button><button data-at="1" aria-pressed="true">Helium atom</button><button data-at="2" aria-pressed="false">Carbon atom</button><button data-at="3" aria-pressed="false">Oxygen atom</button></div><div class="stepper">Protons <button class="btn" id="atPm" aria-label="fewer">−</button><b id="atPc">2</b><button class="btn" id="atPp" aria-label="more">+</button></div><div class="stepper">Neutrons <button class="btn" id="atNm" aria-label="fewer">−</button><b id="atNc">2</b><button class="btn" id="atNp" aria-label="more">+</button></div><div class="stepper">Electrons <button class="btn" id="atEm" aria-label="fewer">−</button><b id="atEc">2</b><button class="btn" id="atEp" aria-label="more">+</button></div><button class="btn" id="atForce" aria-pressed="false">Pull on electrons: off</button></section>
+<section class="card"><h2>Your atom</h2><div class="readings"><div class="reading"><span>Net charge</span><b id="atNet">—</b></div><div class="reading"><span>Mass</span><b id="atMass">—</b></div><div class="reading"><span>Where they are</span><b id="atWhere">—</b></div><div class="reading"><span>Is it neutral?</span><b id="atState">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>An atom is neutral because it has equal numbers of protons and electrons. Nearly all of its mass is in the nucleus.</p></section>
+</aside>
+</section>
+<section class="lab" id="fo" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D charges and forces"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>How do charges act on each other?</h2><p>Pick two particles and watch what happens. Opposite charges attract. Like charges repel. A neutral particle feels no electric force.</p><div class="molecule-list"><button data-fa="e" aria-pressed="true">First: Electron</button><button data-fa="p" aria-pressed="false">First: Proton</button><button data-fa="n" aria-pressed="false">First: Neutron</button></div><div class="molecule-list"><button data-fb="e" aria-pressed="false">Second: Electron</button><button data-fb="p" aria-pressed="true">Second: Proton</button><button data-fb="n" aria-pressed="false">Second: Neutron</button></div></section>
+<section class="card"><h2>Controls</h2><div class="control"><div class="control-head"><label for="foD">Starting distance</label><output id="foDOut">4.0</output></div><input id="foD" type="range" min="20" max="60" step="1" value="40"></div><button class="btn" id="foRe">⟲ Restart</button> <button class="btn" id="foOrb" aria-pressed="true">Sideways push: on</button></section>
+<section class="card"><h2>What happens</h2><div class="readings"><div class="reading"><span>Pair</span><b id="foPair">—</b></div><div class="reading"><span>Charges</span><b id="foCharge">—</b></div><div class="reading"><span>Rule</span><b id="foRule">—</b></div><div class="reading"><span>Force now</span><b id="foForce">—</b></div><div class="reading"><span>Why it matters</span><b id="foWhy">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>Opposite charges attract and like charges repel. This is why the negative electrons stay near the positive nucleus.</p></section>
+</aside>
+</section>
+<section class="lab" id="ms" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D mass balance"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>How heavy is an electron?</h2><p>One proton or neutron sits in the left pan. Add electrons to the right pan with the slider and see how many are needed to balance it.</p><div class="molecule-list"><button data-ms="p" aria-pressed="true">Compare with a proton</button><button data-ms="n" aria-pressed="false">Compare with a neutron</button></div></section>
+<section class="card"><h2>Controls</h2><div class="control"><div class="control-head"><label for="msN">Electrons in the right pan</label><output id="msNOut">1836</output></div><input id="msN" type="range" min="0" max="2400" step="1" value="1836"></div><div class="molecule-list"><button data-msn="0">Clear</button><button data-msn="1">1</button><button data-msn="100">100</button><button data-msn="1000">1000</button><button data-msn="-1">Balance it</button></div></section>
+<section class="card"><h2>The weighing</h2><div class="readings"><div class="reading"><span>Left pan</span><b id="msLeft">—</b></div><div class="reading"><span>Right pan</span><b id="msRight">—</b></div><div class="reading"><span>Result</span><b id="msRes">—</b></div><div class="reading"><span>What this tells us</span><b id="msNote">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>The proton and neutron each have a mass of about 1 u. An electron is about 1/1836 of that. So the mass of an atom is almost all in the nucleus.</p></section>
+</aside>
+</section>
+<section class="lab" id="ch" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D which particle"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Your task</h2><p>Read the clue about the particle, look at the picture and decide which particle it is.</p><div class="molecule-list"><button data-ch="0" aria-pressed="false">Electron</button><button data-ch="1" aria-pressed="false">Proton</button><button data-ch="2" aria-pressed="false">Neutron</button></div><div class="molecule-list"><button class="btn" id="chNext">Next clue</button><button class="btn" id="chShow">Show answer</button></div><button class="btn" id="chAuto" aria-pressed="true">Demo: on</button></section>
+<section class="card"><h2>Your result</h2><div class="readings"><div class="reading"><span>Clue</span><b id="chName">—</b></div><div class="reading"><span>Picture</span><b id="chComp">—</b></div><div class="reading"><span>Particle</span><b id="chMethod">—</b></div><div class="reading"><span>Result</span><b id="chRes">—</b></div><div class="reading"><span>Score</span><b id="chScore">—</b></div><div class="reading"><span>Why</span><b id="chWhy">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>Electron: negative, very light, moves around the nucleus. Proton: positive, mass about 1 u, in the nucleus. Neutron: no charge, mass about 1 u, in the nucleus.</p></section>
+</aside>
+</section>
+</main>
+<script src="js/common.js"></script><script src="js/main.js"></script><script src="js/sim.js"></script>
+</body>
+</html>

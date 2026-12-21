@@ -1,0 +1,34 @@
+
+{
+  "slug": "atomic-models-c9",
+  "title": "Atomic Models",
+  "description": "Learn how scientists developed different models to explain the structure of an atom. Explore Dalton's atomic model, Thomson's plum pudding model, Rutherford's nuclear model and Bohr's atomic model. Understand the key features, experiments and limitations of each model.",
+  "subject": "Chemistry",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 8,
+    "chapter": "Journey Inside the Atom",
+    "topicNo": 3,
+    "topic": "Atomic Models"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Atomic Models Explorer",
+    "description": "Demonstrate your understanding of the development of atomic models and the contributions of Dalton, Thomson, Rutherford and Bohr to our understanding of atomic structure.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore Dalton's model of the atom as a solid indivisible sphere",
+    "Understand Thomson's plum pudding model and the arrangement of electrons",
+    "Learn about Rutherford's gold foil experiment and the nuclear model",
+    "Identify the nucleus as the small, positively charged centre of an atom",
+    "Understand Bohr's model and the arrangement of electrons in fixed energy levels",
+    "Compare the key features and limitations of different atomic models",
+    "Understand how experimental evidence helped scientists improve atomic models"
+  ]
+}
