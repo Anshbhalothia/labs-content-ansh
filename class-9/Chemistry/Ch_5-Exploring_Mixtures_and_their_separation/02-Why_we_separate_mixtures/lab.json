@@ -1,0 +1,32 @@
+
+{
+  "slug": "why-we-separate-mixtures-c9",
+  "title": "Why We Separate Mixtures",
+  "description": "Learn why mixtures are separated to remove unwanted substances, obtain useful components, and improve purity. Understand the importance of separation in everyday life and different applications.",
+  "subject": "Chemistry",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 5,
+    "chapter": "Exploring Mixtures and Their Separation",
+    "topicNo": 2,
+    "topic": "Why We Separate Mixtures"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Why We Separate Mixtures Explorer",
+    "description": "Demonstrate your understanding of the reasons for separating mixtures, including removing unwanted materials, obtaining useful components, and improving the purity of substances.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Identify why mixtures need to be separated in everyday situations",
+    "Explore how unwanted or harmful substances are removed from mixtures",
+    "Understand how useful components can be obtained from mixtures",
+    "Examine the importance of separating substances to improve their purity",
+    "Practice identifying the purpose of separation in examples such as cleaning grains, filtering water, and separating cream from milk"
+  ]
+}

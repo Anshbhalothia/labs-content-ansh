@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#002147">
+  <title>Why we Separate Mixtures · Class 9 Chemistry</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .hero{background:linear-gradient(125deg,#002147,#104578);color:#fff;padding:18px clamp(16px,4vw,38px);border-bottom:4px solid #ffc20e}.eyebrow{margin:0;color:#ffd957;font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.hero h1{font-size:clamp(1.35rem,3vw,2rem);line-height:1.18;margin:6px 0}.hero p:last-child{max-width:850px;margin:0;color:#dce7f4}.tabs{display:flex;gap:8px;padding:12px clamp(12px,3vw,30px);overflow:auto;background:#fff;border-bottom:1px solid #dce4ee}.tabs button{flex:1 0 max-content;min-height:46px;padding:9px 18px;background:#fff;border:1px solid #dce4ee;border-radius:12px;color:#002147;font:700 14px system-ui;cursor:pointer}.tabs button[aria-selected=true]{background:#002147;color:#fff}.lab{max-width:1240px;margin:auto;padding:clamp(12px,2.5vw,26px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr);gap:16px}.lab[hidden]{display:none}.visual,.card{background:#fff;border:1px solid #dce4ee;border-radius:16px;box-shadow:0 6px 24px #0021470b}.visual{min-height:360px;padding:14px;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 42%,#fff 5%,#eef3f9 100%)}canvas{width:100%;height:100%;min-height:330px}.panel{display:flex;flex-direction:column;gap:12px}.card{padding:16px}.card h2{margin:0 0 9px;color:#002147;font-size:1.05rem}.card p{margin:0;color:#63758b}.readings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}.reading{padding:10px;border:1px solid #e4ebf3;background:#f7f9fc;border-radius:11px}.reading span{display:block;color:#63758b;font-size:.76rem}.reading b{display:block;color:#002147;font-size:1rem;overflow-wrap:anywhere}.equation{margin-top:10px;background:#edf3fa;color:#002147;border-radius:10px;padding:11px;text-align:center;font-weight:800}.control{margin-top:10px}.control-head{display:flex;justify-content:space-between;font-weight:700}.control output{color:#dc143c}input[type=range],select{width:100%;min-height:38px;accent-color:#dc143c}.choices{display:grid;gap:7px;margin-top:10px}.choices label{padding:8px;border:1px solid #dce4ee;border-radius:9px}.btn{margin-top:10px;border:1px solid #dce4ee;border-radius:9px;padding:9px 14px;background:#002147;color:#fff;font-weight:700;cursor:pointer}.feedback{min-height:1.5em;margin-top:9px!important;color:#002147!important;font-weight:700}.insight{border-left:4px solid #ffc20e}.molecule-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.molecule-list button{border:1px solid #dce4ee;border-radius:9px;background:#fff;color:#002147;padding:8px 10px;font-weight:700;cursor:pointer}.molecule-list button[aria-pressed=true]{background:#002147;color:#fff}@media(max-width:780px){.lab{grid-template-columns:1fr}.panel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.panel .wide{grid-column:1/-1}}@media(max-width:520px){.panel{display:flex}.visual{min-height:310px;padding:8px}.tabs button{white-space:normal;padding:8px 10px}}
+  </style>
+</head>
+<body>
+<header class="hero"><p class="eyebrow">Class 9 · Chemistry · Chapter 5: Exploring Mixtures and their Separation</p><h1>Why we Separate Mixtures</h1><p>See why unwanted parts are removed, why useful parts are collected, and why some things must be pure.</p></header>
+<nav class="tabs" role="tablist" aria-label="Lab activities"><button role="tab" aria-selected="true" aria-controls="rm" data-page="rm">1 · Remove the unwanted</button><button role="tab" aria-selected="false" aria-controls="us" data-page="us">2 · Get useful substances</button><button role="tab" aria-selected="false" aria-controls="pr" data-page="pr">3 · Purity matters</button><button role="tab" aria-selected="false" aria-controls="wy" data-page="wy">4 · Why separate?</button></nav>
+<main>
+<section class="lab" id="rm" role="tabpanel">
+<div class="visual"><canvas aria-label="3D remove unwanted parts"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Remove the unwanted</h2><p>Some mixtures contain parts that we do not want. Choose a mixture, then tap each unwanted part in the 3D view to take it out. You can also let it play by itself.</p><div class="molecule-list"><button data-rm="0" aria-pressed="true">Rice with stones</button><button data-rm="1" aria-pressed="false">Muddy water</button><button data-rm="2" aria-pressed="false">Wheat with husk</button></div></section>
+<section class="card"><h2>Controls</h2><button class="btn" id="rmRe">⟲ Restart</button> <button class="btn" id="rmAuto" aria-pressed="true">Autoplay: on</button></section>
+<section class="card"><h2>This mixture</h2><div class="readings"><div class="reading"><span>Mixture</span><b id="rmName">—</b></div><div class="reading"><span>Unwanted parts</span><b id="rmLeft">—</b></div><div class="reading"><span>State</span><b id="rmState">—</b></div><div class="reading"><span>Why remove them</span><b id="rmWhy">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>Many mixtures contain components that are unwanted or harmful, such as stones in rice, husk in wheat and mud in water. These are separated and removed so that the useful part is clean and safe to use.</p></section>
+</aside>
+</section>
+<section class="lab" id="us" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D useful substances"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Get useful substances</h2><p>Some mixtures contain useful components. Choose a mixture, press play and watch the real process that separates it. Drag to look from any side.</p><div class="molecule-list"><button data-us="0" aria-pressed="true">Sea water</button><button data-us="1" aria-pressed="false">Milk</button><button data-us="2" aria-pressed="false">Crude oil</button><button data-us="3" aria-pressed="false">Gold ore</button></div></section>
+<section class="card"><h2>Controls</h2><button class="btn" id="usPlay">▶ Play</button> <button class="btn" id="usRe">⟲ Restart</button> <button class="btn" id="usAuto" aria-pressed="true">Autoplay: on</button><div class="control"><div class="control-head"><label for="usTt">Time</label><output id="usOut">0%</output></div><input id="usTt" type="range" min="0" max="100" value="0"></div><div class="control"><label for="usSpeed" style="font-weight:700">Speed</label><select id="usSpeed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></div></section>
+<section class="card"><h2>This mixture</h2><div class="readings"><div class="reading"><span>Mixture</span><b id="usName">—</b></div><div class="reading"><span>Method</span><b id="usMethod">—</b></div><div class="reading"><span>Why it works</span><b id="usWhy">—</b></div><div class="reading"><span>Components</span><b id="usParts">—</b></div><div class="reading"><span>Uses</span><b id="usUse">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>Many useful substances are found as parts of mixtures. Salt is obtained from sea water, cream from milk, fuels from crude oil and metals from ores. A mixture is separated so that its useful components can be collected.</p></section>
+</aside>
+</section>
+<section class="lab" id="pr" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D purity matters"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Purity matters</h2><p>Some things must be free from other substances. Choose a sample, then change the amount of impurity and see when it is no longer fit for use.</p><div class="molecule-list"><button data-pr="0" aria-pressed="true">Drinking water</button><button data-pr="1" aria-pressed="false">Petrol</button><button data-pr="2" aria-pressed="false">Medicine solution</button></div><div class="control"><div class="control-head"><label for="prAmt">Impurity particles</label><output id="prAmtOut">0</output></div><input id="prAmt" type="range" min="0" max="24" value="0"></div><button class="btn" id="prAuto" aria-pressed="true">Autoplay: on</button></section>
+<section class="card"><h2>This sample</h2><div class="readings"><div class="reading"><span>Sample</span><b id="prName">—</b></div><div class="reading"><span>Amount</span><b id="prCnt">—</b></div><div class="reading"><span>Share of impurity</span><b id="prPct">—</b></div><div class="reading"><span>State</span><b id="prState">—</b></div><div class="reading"><span>What it means</span><b id="prWhy">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>An impurity is an unwanted substance mixed with a substance. Drinking water, fuels and medicines must be pure or nearly pure, because impurities can cause illness or damage. Pure substances are also needed to study the properties of a substance correctly.</p></section>
+</aside>
+</section>
+<section class="lab" id="wy" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D why separate"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Your task</h2><p>Look at the mixture and think about why it is separated. Choose the reason.</p><div class="molecule-list"><button data-wy="0" aria-pressed="false">Remove an unwanted part</button><button data-wy="1" aria-pressed="false">Obtain a useful substance</button><button data-wy="2" aria-pressed="false">Get a pure substance</button></div><div class="molecule-list"><button class="btn" id="wyNext">Next sample</button><button class="btn" id="wyShow">Show answer</button></div><button class="btn" id="wyAuto" aria-pressed="true">Demo: on</button></section>
+<section class="card"><h2>Your result</h2><div class="readings"><div class="reading"><span>Mixture</span><b id="wyName">—</b></div><div class="reading"><span>It contains</span><b id="wyComp">—</b></div><div class="reading"><span>Reason to separate</span><b id="wyReason">—</b></div><div class="reading"><span>Result</span><b id="wyRes">—</b></div><div class="reading"><span>Score</span><b id="wyScore">—</b></div><div class="reading"><span>Why</span><b id="wyWhy">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>There are three main reasons to separate a mixture. To remove unwanted or harmful components, to obtain useful components, and to get a pure substance that is needed for a special use.</p></section>
+</aside>
+</section>
+</main>
+<script src="js/common.js"></script><script src="js/main.js"></script><script src="js/sim.js"></script>
+</body>
+</html>

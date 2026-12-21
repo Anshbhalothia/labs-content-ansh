@@ -1,0 +1,32 @@
+
+{
+  "slug": "filtration-evaporation-and-sedimentation-c9",
+  "title": "Filtration, Evaporation and Sedimentation",
+  "description": "Learn three important methods of separating mixtures: sedimentation, filtration, and evaporation. Understand how these methods work, the properties of substances involved, and their applications in everyday life.",
+  "subject": "Chemistry",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 5,
+    "chapter": "Exploring Mixtures and Their Separation",
+    "topicNo": 3,
+    "topic": "Filtration, Evaporation and Sedimentation"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Filtration, Evaporation and Sedimentation Explorer",
+    "description": "Demonstrate your understanding of sedimentation, filtration, and evaporation, and learn how these methods help separate different components of mixtures.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore sedimentation and understand how heavier insoluble particles settle at the bottom of a liquid",
+    "Understand filtration and identify the roles of filter paper, residue, and filtrate",
+    "Explore evaporation as a method of obtaining dissolved solids from solutions",
+    "Compare the three separation methods based on their working principles and applications",
+    "Practice selecting suitable separation methods using everyday examples such as muddy water and salt water"
+  ]
+}

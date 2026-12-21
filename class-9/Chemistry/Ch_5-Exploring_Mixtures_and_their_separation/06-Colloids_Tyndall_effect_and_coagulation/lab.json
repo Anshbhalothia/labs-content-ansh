@@ -1,0 +1,33 @@
+
+{
+  "slug": "colloids-tyndall-effect-and-coagulation-c9",
+  "title": "Colloids, Tyndall Effect and Coagulation",
+  "description": "Learn about colloids, their properties, and how they differ from true solutions and suspensions. Understand the Tyndall effect, the scattering of light by colloidal particles, and coagulation, the process of converting colloidal particles into larger particles that can settle or be separated.",
+  "subject": "Chemistry",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 5,
+    "chapter": "Exploring Mixtures and Their Separation",
+    "topicNo": 6,
+    "topic": "Colloids, Tyndall Effect and Coagulation"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Colloids, Tyndall Effect and Coagulation Explorer",
+    "description": "Demonstrate your understanding of colloids, their properties, the Tyndall effect, and coagulation through examples and scientific observations.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore colloids and identify their dispersed phase and dispersion medium",
+    "Compare true solutions, colloids, and suspensions based on particle size and properties",
+    "Observe the Tyndall effect and understand how colloidal particles scatter light",
+    "Explore coagulation and understand how colloidal particles combine to form larger particles",
+    "Identify everyday examples of colloids such as milk, fog, smoke, and butter",
+    "Practice classifying mixtures and predicting whether they show the Tyndall effect"
+  ]
+}

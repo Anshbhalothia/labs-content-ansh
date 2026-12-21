@@ -1,0 +1,32 @@
+
+{
+  "slug": "choosing-a-separation-method-c9",
+  "title": "Choosing a Method by Size, Solubility, Boiling Point or Magnetism",
+  "description": "Learn how to choose suitable methods for separating mixtures based on differences in particle size, solubility, boiling point, and magnetic properties. Explore how sieving, filtration, crystallisation, distillation, and magnetic separation are used in everyday life.",
+  "subject": "Chemistry",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 5,
+    "chapter": "Exploring Mixtures and Their Separation",
+    "topicNo": 5,
+    "topic": "Choosing a Method by Size, Solubility, Boiling Point or Magnetism"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Choosing Separation Methods Explorer",
+    "description": "Demonstrate your understanding of how differences in particle size, solubility, boiling point, and magnetic properties help select suitable methods for separating mixtures.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore sieving and filtration to separate substances based on differences in particle size",
+    "Understand how differences in solubility help separate soluble and insoluble substances",
+    "Explore distillation and evaporation based on differences in boiling points",
+    "Understand magnetic separation and identify mixtures containing magnetic materials",
+    "Compare different separation methods and select the most suitable technique for real-life mixtures"
+  ]
+}
