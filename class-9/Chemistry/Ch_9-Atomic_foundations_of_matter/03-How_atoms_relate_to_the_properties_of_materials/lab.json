@@ -1,0 +1,34 @@
+
+{
+  "slug": "how-atoms-relate-to-the-properties-of-materials-c9",
+  "title": "How Atoms Relate to the Properties of Materials",
+  "description": "Learn how the types of atoms, their arrangement and the bonds between them determine the properties of materials. Explore how atomic structure influences hardness, strength, conductivity, melting point and other physical properties.",
+  "subject": "Chemistry",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 9,
+    "chapter": "Atomic Foundations and Matter",
+    "topicNo": 3,
+    "topic": "How Atoms Relate to the Properties of Materials"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Atomic Properties Explorer",
+    "description": "Demonstrate your understanding of how atomic structure, particle arrangement and chemical bonding influence the properties of different materials.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand how atoms form different materials",
+    "Explore how atomic arrangement affects material properties",
+    "Learn how chemical bonds influence strength and hardness",
+    "Understand the relationship between atomic structure and electrical conductivity",
+    "Explore how particle arrangement affects melting and boiling points",
+    "Compare the properties of materials based on their atomic structure",
+    "Identify how differences in atomic composition produce materials with different properties"
+  ]
+}

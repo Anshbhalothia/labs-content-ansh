@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#002147">
+  <title>Elements and Compounds · Class 9 Chemistry</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .hero{background:linear-gradient(125deg,#002147,#104578);color:#fff;padding:18px clamp(16px,4vw,38px);border-bottom:4px solid #ffc20e}.eyebrow{margin:0;color:#ffd957;font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.hero h1{font-size:clamp(1.35rem,3vw,2rem);line-height:1.18;margin:6px 0}.hero p:last-child{max-width:850px;margin:0;color:#dce7f4}.tabs{display:flex;gap:8px;padding:12px clamp(12px,3vw,30px);overflow:auto;background:#fff;border-bottom:1px solid #dce4ee}.tabs button{flex:1 0 max-content;min-height:46px;padding:9px 18px;background:#fff;border:1px solid #dce4ee;border-radius:12px;color:#002147;font:700 14px system-ui;cursor:pointer}.tabs button[aria-selected=true]{background:#002147;color:#fff}.lab{max-width:1240px;margin:auto;padding:clamp(12px,2.5vw,26px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr);gap:16px}.lab[hidden]{display:none}.visual,.card{background:#fff;border:1px solid #dce4ee;border-radius:16px;box-shadow:0 6px 24px #0021470b}.visual{min-height:360px;padding:14px;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 42%,#fff 5%,#eef3f9 100%)}canvas{width:100%;height:100%;min-height:330px}.panel{display:flex;flex-direction:column;gap:12px}.card{padding:16px}.card h2{margin:0 0 9px;color:#002147;font-size:1.05rem}.card p{margin:0;color:#63758b}.readings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}.reading{padding:10px;border:1px solid #e4ebf3;background:#f7f9fc;border-radius:11px}.reading span{display:block;color:#63758b;font-size:.76rem}.reading b{display:block;color:#002147;font-size:1rem;overflow-wrap:anywhere}.equation{margin-top:10px;background:#edf3fa;color:#002147;border-radius:10px;padding:11px;text-align:center;font-weight:800}.control{margin-top:10px}.control-head{display:flex;justify-content:space-between;font-weight:700}.control output{color:#dc143c}input[type=range],select{width:100%;min-height:38px;accent-color:#dc143c}.choices{display:grid;gap:7px;margin-top:10px}.choices label{padding:8px;border:1px solid #dce4ee;border-radius:9px}.btn{margin-top:10px;border:1px solid #dce4ee;border-radius:9px;padding:9px 14px;background:#002147;color:#fff;font-weight:700;cursor:pointer}.feedback{min-height:1.5em;margin-top:9px!important;color:#002147!important;font-weight:700}.insight{border-left:4px solid #ffc20e}.molecule-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.molecule-list button{border:1px solid #dce4ee;border-radius:9px;background:#fff;color:#002147;padding:8px 10px;font-weight:700;cursor:pointer}.molecule-list button[aria-pressed=true]{background:#002147;color:#fff}@media(max-width:780px){.lab{grid-template-columns:1fr}.panel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.panel .wide{grid-column:1/-1}}@media(max-width:520px){.panel{display:flex}.visual{min-height:310px;padding:8px}.tabs button{white-space:normal;padding:8px 10px}}
+  </style>
+</head>
+<body>
+<header class="hero"><p class="eyebrow">Class 9 · Chemistry · Chapter 9: Atomic Foundations of Matter</p><h1>Elements and Compounds</h1><p>See how elements and compounds differ, how compounds form and how they can be broken down.</p></header>
+<nav class="tabs" role="tablist" aria-label="Lab activities"><button role="tab" aria-selected="true" aria-controls="el" data-page="el">1 · Elements</button><button role="tab" aria-selected="false" aria-controls="co" data-page="co">2 · Compounds</button><button role="tab" aria-selected="false" aria-controls="fs" data-page="fs">3 · Mix or compound</button><button role="tab" aria-selected="false" aria-controls="ed" data-page="ed">4 · Break it down</button><button role="tab" aria-selected="false" aria-controls="ch" data-page="ch">5 · Choose</button></nav>
+<main>
+<section class="lab" id="el" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D elements"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>What is an element?</h2><ol class="steps"><li>Choose an element. You see it as it looks in real life.</li><li>Move the zoom slider to look at its atoms.</li><li>Check the colours. Is there only one kind of atom?</li></ol><div class="molecule-list"><button data-el="0" aria-pressed="true">Copper</button><button data-el="1" aria-pressed="false">Iron</button><button data-el="2" aria-pressed="false">Gold</button><button data-el="3" aria-pressed="false">Carbon</button><button data-el="4" aria-pressed="false">Oxygen</button><button data-el="5" aria-pressed="false">Hydrogen</button></div><div class="control"><div class="control-head"><label for="elZ">Zoom into the atoms</label><output id="elZOut">0 %</output></div><input id="elZ" type="range" min="0" max="100" step="1" value="0"></div><button class="btn" id="elAuto" aria-pressed="true">Auto zoom: on</button></section>
+<section class="card"><h2>The element</h2><div class="readings"><div class="reading"><span>Element</span><b id="elName">—</b></div><div class="reading"><span>Made of</span><b id="elKind">—</b></div><div class="reading"><span>Numbers</span><b id="elNum">—</b></div><div class="reading"><span>About it</span><b id="elWhy">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>An element is a pure substance made of only one kind of atom. It cannot be broken down into simpler substances by chemical methods. Each element has a symbol, such as Cu for copper and O for oxygen.</p></section>
+</aside>
+</section>
+<section class="lab" id="co" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D compounds"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>How does a compound form?</h2><ol class="steps"><li>Choose a compound. The atoms of its elements drift about freely.</li><li>Press Combine. The atoms join into molecules.</li><li>Look at the ratio of atoms. Does it ever change?</li></ol><div class="molecule-list"><button data-co="0" aria-pressed="true">Water</button><button data-co="1" aria-pressed="false">Carbon dioxide</button><button data-co="2" aria-pressed="false">Ammonia</button><button data-co="3" aria-pressed="false">Methane</button></div><div class="molecule-list"><button class="btn" id="coGo">Combine</button><button class="btn" id="coSep">Separate</button></div><button class="btn" id="coAuto" aria-pressed="true">Auto demo: on</button></section>
+<section class="card"><h2>The compound</h2><div class="readings"><div class="reading"><span>Compound</span><b id="coName">—</b></div><div class="reading"><span>What is happening</span><b id="coState">—</b></div><div class="reading"><span>Ratio of atoms</span><b id="coRatio">—</b></div><div class="reading"><span>Ratio of masses</span><b id="coMass">—</b></div><div class="reading"><span>Properties</span><b id="coPr">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>A compound is a pure substance made of two or more elements chemically combined in a fixed ratio. The properties of a compound are different from the properties of the elements in it.</p></section>
+</aside>
+</section>
+<section class="lab" id="fs" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D mixture or compound"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Iron and sulfur</h2><ol class="steps"><li>Look at iron filings and sulfur powder, side by side.</li><li>Mix them, then test with a magnet.</li><li>Heat the mixture. Then test the new substance with the magnet again.</li></ol><div class="molecule-list"><button data-fs="0" aria-pressed="true">Elements</button><button data-fs="1" aria-pressed="false">Mix</button><button data-fs="2" aria-pressed="false">Magnet</button><button data-fs="3" aria-pressed="false">Heat</button><button data-fs="4" aria-pressed="false">Magnet again</button></div><div class="molecule-list"><button class="btn" id="fsNext">Next step</button></div><button class="btn" id="fsAuto" aria-pressed="true">Auto story: on</button></section>
+<section class="card"><h2>What we see</h2><div class="readings"><div class="reading"><span>Step</span><b id="fsStep">—</b></div><div class="reading"><span>Magnet test</span><b id="fsMag">—</b></div><div class="reading"><span>Properties</span><b id="fsProp">—</b></div><div class="reading"><span>What this tells us</span><b id="fsWhy">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>A mixture is made by mixing substances. Each substance keeps its properties and can be separated by a physical method. A compound is a new substance with different properties. It forms when elements combine in a fixed ratio by a chemical change.</p></section>
+</aside>
+</section>
+<section class="lab" id="ed" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D breaking a compound"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Split water with electricity</h2><ol class="steps"><li>Set the voltage. Below about 1.5 V nothing happens.</li><li>Watch bubbles form and gas collect in the two tubes.</li><li>Test each gas with a splint.</li></ol><div class="control"><div class="control-head"><label for="edV">Voltage</label><output id="edVOut">9 V</output></div><input id="edV" type="range" min="0" max="12" step="1" value="9"></div><div class="molecule-list"><button class="btn" id="edT1">Test hydrogen</button><button class="btn" id="edT2">Test oxygen</button><button class="btn" id="edRe">Reset</button></div><button class="btn" id="edAuto" aria-pressed="true">Auto demo: on</button></section>
+<section class="card"><h2>What we see</h2><div class="readings"><div class="reading"><span>Power</span><b id="edV">—</b></div><div class="reading"><span>Hydrogen</span><b id="edH">—</b></div><div class="reading"><span>Oxygen</span><b id="edO">—</b></div><div class="reading"><span>Ratio of volumes</span><b id="edRatio">—</b></div><div class="reading"><span>What this tells us</span><b id="edWhy">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>A compound can be broken down into its elements by a chemical method, such as passing electricity through it. Water gives hydrogen and oxygen. Hydrogen burns with a pop. Oxygen makes a glowing splint burn brightly.</p></section>
+</aside>
+</section>
+<section class="lab" id="ch" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D element or compound"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Your task</h2><p>Read the clue and look at the atoms in the picture. Is it an element or a compound?</p><div class="molecule-list"><button data-ch="0" aria-pressed="false">Element</button><button data-ch="1" aria-pressed="false">Compound</button></div><div class="molecule-list"><button class="btn" id="chNext">Next clue</button><button class="btn" id="chShow">Show answer</button></div><button class="btn" id="chAuto" aria-pressed="true">Demo: on</button></section>
+<section class="card"><h2>Your result</h2><div class="readings"><div class="reading"><span>Clue</span><b id="chName">—</b></div><div class="reading"><span>Picture</span><b id="chComp">—</b></div><div class="reading"><span>Answer</span><b id="chMethod">—</b></div><div class="reading"><span>Result</span><b id="chRes">—</b></div><div class="reading"><span>Score</span><b id="chScore">—</b></div><div class="reading"><span>Why</span><b id="chWhy">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>An element has only one kind of atom. A compound has atoms of two or more elements joined in a fixed ratio.</p></section>
+</aside>
+</section>
+</main>
+<script src="js/common.js"></script><script src="js/main.js"></script><script src="js/sim.js"></script>
+</body>
+</html>

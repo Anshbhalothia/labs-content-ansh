@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#002147">
+  <title>Particles That Make Up Matter · Class 9 Chemistry</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .hero{background:linear-gradient(125deg,#002147,#104578);color:#fff;padding:18px clamp(16px,4vw,38px);border-bottom:4px solid #ffc20e}.eyebrow{margin:0;color:#ffd957;font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.hero h1{font-size:clamp(1.35rem,3vw,2rem);line-height:1.18;margin:6px 0}.hero p:last-child{max-width:850px;margin:0;color:#dce7f4}.tabs{display:flex;gap:8px;padding:12px clamp(12px,3vw,30px);overflow:auto;background:#fff;border-bottom:1px solid #dce4ee}.tabs button{flex:1 0 max-content;min-height:46px;padding:9px 18px;background:#fff;border:1px solid #dce4ee;border-radius:12px;color:#002147;font:700 14px system-ui;cursor:pointer}.tabs button[aria-selected=true]{background:#002147;color:#fff}.lab{max-width:1240px;margin:auto;padding:clamp(12px,2.5vw,26px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr);gap:16px}.lab[hidden]{display:none}.visual,.card{background:#fff;border:1px solid #dce4ee;border-radius:16px;box-shadow:0 6px 24px #0021470b}.visual{min-height:360px;padding:14px;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 42%,#fff 5%,#eef3f9 100%)}canvas{width:100%;height:100%;min-height:330px}.panel{display:flex;flex-direction:column;gap:12px}.card{padding:16px}.card h2{margin:0 0 9px;color:#002147;font-size:1.05rem}.card p{margin:0;color:#63758b}.readings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}.reading{padding:10px;border:1px solid #e4ebf3;background:#f7f9fc;border-radius:11px}.reading span{display:block;color:#63758b;font-size:.76rem}.reading b{display:block;color:#002147;font-size:1rem;overflow-wrap:anywhere}.equation{margin-top:10px;background:#edf3fa;color:#002147;border-radius:10px;padding:11px;text-align:center;font-weight:800}.control{margin-top:10px}.control-head{display:flex;justify-content:space-between;font-weight:700}.control output{color:#dc143c}input[type=range],select{width:100%;min-height:38px;accent-color:#dc143c}.choices{display:grid;gap:7px;margin-top:10px}.choices label{padding:8px;border:1px solid #dce4ee;border-radius:9px}.btn{margin-top:10px;border:1px solid #dce4ee;border-radius:9px;padding:9px 14px;background:#002147;color:#fff;font-weight:700;cursor:pointer}.feedback{min-height:1.5em;margin-top:9px!important;color:#002147!important;font-weight:700}.insight{border-left:4px solid #ffc20e}.molecule-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.molecule-list button{border:1px solid #dce4ee;border-radius:9px;background:#fff;color:#002147;padding:8px 10px;font-weight:700;cursor:pointer}.molecule-list button[aria-pressed=true]{background:#002147;color:#fff}@media(max-width:780px){.lab{grid-template-columns:1fr}.panel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.panel .wide{grid-column:1/-1}}@media(max-width:520px){.panel{display:flex}.visual{min-height:310px;padding:8px}.tabs button{white-space:normal;padding:8px 10px}}
+  </style>
+</head>
+<body>
+<header class="hero"><p class="eyebrow">Class 9 · Chemistry · Chapter 9: Atomic Foundations of Matter</p><h1>Particles That Make Up Matter</h1><p>See what matter is made of, how small the particles are, and how they behave.</p></header>
+<nav class="tabs" role="tablist" aria-label="Lab activities"><button role="tab" aria-selected="true" aria-controls="pk" data-page="pk">1 · Particles</button><button role="tab" aria-selected="false" aria-controls="ti" data-page="ti">2 · How small</button><button role="tab" aria-selected="false" aria-controls="sp" data-page="sp">3 · Spaces</button><button role="tab" aria-selected="false" aria-controls="mo" data-page="mo">4 · Motion</button><button role="tab" aria-selected="false" aria-controls="st" data-page="st">5 · States</button><button role="tab" aria-selected="false" aria-controls="ch" data-page="ch">6 · Choose</button></nav>
+<main>
+<section class="lab" id="pk" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D particles of matter"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>What is matter made of?</h2><ol class="steps"><li>Choose a substance.</li><li>Move the zoom slider to look closer and closer.</li><li>Tap a particle to read about it.</li></ol><div class="molecule-list"><button data-pk="0" aria-pressed="true">Copper</button><button data-pk="1" aria-pressed="false">Water</button><button data-pk="2" aria-pressed="false">Oxygen gas</button><button data-pk="3" aria-pressed="false">Table salt</button></div><div class="control"><div class="control-head"><label for="pkZ">Zoom in</label><output id="pkZOut">0 %</output></div><input id="pkZ" type="range" min="0" max="100" step="1" value="0"></div><button class="btn" id="pkAuto" aria-pressed="true">Auto zoom: on</button></section>
+<section class="card"><h2>The particles</h2><div class="readings"><div class="reading"><span>Made of</span><b id="pkKind">—</b></div><div class="reading"><span>Formula</span><b id="pkF">—</b></div><div class="reading"><span>What it means</span><b id="pkWhat">—</b></div><div class="reading"><span>How many</span><b id="pkNum">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>All matter is made of tiny particles. The particles can be atoms, molecules or ions. A molecule is a group of atoms joined together. An ion is an atom (or group of atoms) with an electric charge.</p></section>
+</aside>
+</section>
+<section class="lab" id="ti" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D how small are particles"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>How small is a particle?</h2><ol class="steps"><li>Beaker 0 holds a deep purple solution. The other beakers hold 90 mL of clear water.</li><li>Tap a beaker. It lifts, tilts and pours 10 mL into the next beaker. The solution becomes 10 times weaker.</li><li>Keep pouring. How many times can you dilute before the colour is gone?</li></ol><div class="molecule-list"><button class="btn" id="tiGo">Pour next</button><button class="btn" id="tiRe">Reset</button></div><button class="btn" id="tiAuto" aria-pressed="true">Auto pour: on</button></section>
+<section class="card"><h2>The dilution</h2><div class="readings"><div class="reading"><span>What is happening</span><b id="tiStep">—</b></div><div class="reading"><span>Strength</span><b id="tiConc">—</b></div><div class="reading"><span>Particles</span><b id="tiN">—</b></div><div class="reading"><span>What this tells us</span><b id="tiWhy">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>A few crystals can colour a lot of water, even after many dilutions. So the particles of matter are extremely small.</p></section>
+</aside>
+</section>
+<section class="lab" id="sp" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D spaces between particles"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Is there space between particles?</h2><p>Mix two liquids, or pour tiny balls onto big balls, and watch the volume.</p><div class="molecule-list"><button data-sp="0" aria-pressed="true">Water + ethanol</button><button data-sp="1" aria-pressed="false">Big balls + tiny balls</button></div><div class="molecule-list"><button class="btn" id="spMix">Mix</button><button class="btn" id="spRe">Restart</button></div><button class="btn" id="spAuto" aria-pressed="true">Auto demo: on</button></section>
+<section class="card"><h2>What happens</h2><div class="readings"><div class="reading"><span>First</span><b id="spL">—</b></div><div class="reading"><span>Second</span><b id="spR">—</b></div><div class="reading"><span>Result</span><b id="spRes">—</b></div><div class="reading"><span>What this tells us</span><b id="spWhy">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>There are spaces between the particles of matter. Particles of one substance can fit into the spaces between the particles of another.</p></section>
+</aside>
+</section>
+<section class="lab" id="mo" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D particles move"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Do particles move?</h2><p>A dye crystal is dropped into two tanks of water, one cold and one hot. Time is sped up. Watch how the dye spreads.</p><div class="molecule-list"><button data-mo="0" aria-pressed="true">Dye in water</button><button data-mo="1" aria-pressed="false">Perfume in air</button></div><div class="control"><div class="control-head"><label for="moC">Cold tank</label><output id="moCOut">10 °C</output></div><input id="moC" type="range" min="5" max="40" step="1" value="10"></div><div class="control"><div class="control-head"><label for="moH">Hot tank</label><output id="moHOut">80 °C</output></div><input id="moH" type="range" min="40" max="90" step="1" value="80"></div><button class="btn" id="moRe">Restart</button> <button class="btn" id="moAuto" aria-pressed="true">Auto repeat: on</button></section>
+<section class="card"><h2>What happens</h2><div class="readings"><div class="reading"><span>Cold</span><b id="moRc">—</b></div><div class="reading"><span>Hot</span><b id="moRh">—</b></div><div class="reading"><span>Comparison</span><b id="moRatio">—</b></div><div class="reading"><span>Why</span><b id="moWhy">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>The particles of matter are always moving. They spread out by themselves. This is called diffusion. Particles move faster when the temperature is higher.</p></section>
+</aside>
+</section>
+<section class="lab" id="st" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D solid, liquid and gas"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>How are the particles arranged?</h2><p>The particles in this box push and pull on each other with real forces. Heat or cool the box and watch the particles change state.</p><div class="molecule-list"><button data-st="0" aria-pressed="false">Solid</button><button data-st="1" aria-pressed="false">Liquid</button><button data-st="2" aria-pressed="false">Gas</button></div><div class="control"><div class="control-head"><label for="stT">Temperature</label><output id="stTOut">1.0</output></div><input id="stT" type="range" min="10" max="200" step="1" value="30"></div><button class="btn" id="stAuto" aria-pressed="true">Auto heating: on</button></section>
+<section class="card"><h2>The state</h2><div class="readings"><div class="reading"><span>State</span><b id="stSt">—</b></div><div class="reading"><span>Movement</span><b id="stMove">—</b></div><div class="reading"><span>Space</span><b id="stGap">—</b></div><div class="reading"><span>Numbers</span><b id="stT">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>In a solid the particles are close together and vibrate in fixed places. In a liquid they are close but can slide past each other. In a gas they are far apart and move freely.</p></section>
+</aside>
+</section>
+<section class="lab" id="ch" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D which particle"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Your task</h2><p>Read the clue and look at the picture. Decide which kind of particle it is.</p><div class="molecule-list"><button data-ch="0" aria-pressed="false">Atoms</button><button data-ch="1" aria-pressed="false">Molecules</button><button data-ch="2" aria-pressed="false">Ions</button></div><div class="molecule-list"><button class="btn" id="chNext">Next clue</button><button class="btn" id="chShow">Show answer</button></div><button class="btn" id="chAuto" aria-pressed="true">Demo: on</button></section>
+<section class="card"><h2>Your result</h2><div class="readings"><div class="reading"><span>Clue</span><b id="chName">—</b></div><div class="reading"><span>Picture</span><b id="chComp">—</b></div><div class="reading"><span>Particle</span><b id="chMethod">—</b></div><div class="reading"><span>Result</span><b id="chRes">—</b></div><div class="reading"><span>Score</span><b id="chScore">—</b></div><div class="reading"><span>Why</span><b id="chWhy">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>Atoms: single particles, like in copper and neon. Molecules: atoms joined together, like water and oxygen. Ions: charged particles, like in salt.</p></section>
+</aside>
+</section>
+</main>
+<script src="js/common.js"></script><script src="js/main.js"></script><script src="js/sim.js"></script>
+</body>
+</html>
