@@ -1,0 +1,48 @@
+{
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Which tissue carries absorbed water and minerals upward from the roots to the leaves?",
+      "options": [
+        { "label": "A", "text": "Phloem" },
+        { "label": "B", "text": "Xylem" },
+        { "label": "C", "text": "Stomata" },
+        { "label": "D", "text": "Guard cells" }
+      ],
+      "correct_answer": ["B"]
+    },
+    {
+      "type": "single_choice",
+      "question": "What happens to the stomatal pore when a plant suffers from severe lack of water?",
+      "options": [
+        { "label": "A", "text": "Guard cells swell and open the pore wider" },
+        { "label": "B", "text": "Guard cells lose water and close the pore" },
+        { "label": "C", "text": "Stomata turn into roots" },
+        { "label": "D", "text": "Chlorophyll increases rapidly" }
+      ],
+      "correct_answer": ["B"]
+    },
+    {
+      "type": "single_choice",
+      "question": "Which gas is taken in through stomata during photosynthesis and which gas is released?",
+      "options": [
+        { "label": "A", "text": "Oxygen is taken in; carbon dioxide is released" },
+        { "label": "B", "text": "Nitrogen is taken in; oxygen is released" },
+        { "label": "C", "text": "Carbon dioxide is taken in; oxygen is released" },
+        { "label": "D", "text": "Hydrogen is taken in; carbon dioxide is released" }
+      ],
+      "correct_answer": ["C"]
+    },
+    {
+      "type": "single_choice",
+      "question": "What happens to a young plant kept in complete darkness even if it receives water and minerals?",
+      "options": [
+        { "label": "A", "text": "It grows thick, dark green leaves and blooms early" },
+        { "label": "B", "text": "It grows tall, thin, and pale yellow because photosynthesis cannot occur" },
+        { "label": "C", "text": "Its roots turn green and perform photosynthesis" },
+        { "label": "D", "text": "It produces extra glucose and oxygen" }
+      ],
+      "correct_answer": ["B"]
+    }
+  ]
+}
