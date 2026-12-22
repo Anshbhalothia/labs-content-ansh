@@ -3,11 +3,18 @@
 select{width:100%;min-height:40px;margin-top:6px;border:1px solid var(--line);border-radius:10px;padding:6px 8px;font:600 14px system-ui;color:var(--navy);background:#fff}select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}.choices{display:flex;flex-direction:column;gap:6px;margin-top:10px}.choices label{display:flex;gap:8px;align-items:center;cursor:pointer}.toggle{display:flex;gap:8px;align-items:center;margin-top:11px;font-weight:700;cursor:pointer}@media(min-width:821px){.lab .visual{align-self:start;position:sticky;top:10px;height:clamp(400px,72vh,720px)}}@media(max-width:820px){.lab .visual{height:clamp(340px,60vh,560px)}}#model,#investigation{position:absolute;inset:0;width:100%;height:100%;min-height:0}.hud{position:absolute;top:12px;left:14px;max-width:calc(100% - 28px);pointer-events:none;z-index:2}.hud b{display:block;color:var(--navy);font-size:1rem;line-height:1.25}.hud span{color:var(--muted);font-size:12px}.hud i{display:inline-block;width:10px;height:10px;margin-right:5px;border-radius:2px;vertical-align:-1px}.viewbar{position:absolute;left:12px;bottom:12px;display:flex;gap:6px;flex-wrap:wrap;z-index:2}.viewbar .btn{min-height:38px;padding:6px 12px;font-size:13px;background:#fffffff2}.hint{position:absolute;right:12px;bottom:16px;margin:0;font-size:11px;color:var(--muted);pointer-events:none;z-index:2}canvas:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}@media(max-width:520px){.hint{display:none}.hud b{font-size:.92rem}}
 </style></head><body><header class="hero"><p class="eyebrow">Class 10 · Biology · Chapter 6: Control and Coordination</p><h1>Reflex action and reflex arc</h1><p>Touch a hot object and follow the nerve impulse along the reflex arc: receptor → sensory neuron → relay neuron in the spinal cord → motor neuron → muscle. The hand pulls away before the message even reaches the brain.</p></header><nav class="tabs" role="tablist" aria-label="Lab activities"><button role="tab" aria-selected="true" aria-controls="explore" data-page="explore"><span class="step">1</span>Explore the model</button><button role="tab" aria-selected="false" aria-controls="investigate" data-page="investigate"><span class="step">2</span>Run an investigation</button></nav><main><section class="lab" id="explore" role="tabpanel"><div class="visual"><canvas id="model" role="img" aria-label="Interactive 3D model. Animated reflex arc: hand on a hot plate, sensory neuron to spinal cord, relay neuron, motor neuron to arm muscle, and a branch to the brain"></canvas><div class="hud"><b>3D reflex arc: withdrawing the hand from heat</b><span id="clock"></span></div><p class="visual-caption" id="caption" aria-live="polite"></p><div class="viewbar"><button class="btn" data-view="reset">Reset view</button><button class="btn" data-view="hand">Zoom: hand</button><button class="btn" data-view="cord">Zoom: spinal cord</button></div><p class="hint">Drag to rotate · scroll to zoom · arrow keys work too</p></div><aside class="panel"><section class="card"><h2>Change the conditions</h2><div class="control"><div class="control-head"><label for="temp">Hot plate temperature</label><output id="tempout" for="temp"></output></div><input id="temp" type="range" min="25" max="90" step="1" value="70"></div><div class="control"><div class="control-head"><label for="x">Nerve impulse speed</label><output id="xout" for="x"></output></div><input id="x" type="range" min="10" max="120" step="1" value="60"></div><div class="control"><div class="control-head"><label for="y">Distance hand → spinal cord</label><output id="yout" for="y"></output></div><input id="y" type="range" min="0.3" max="1.2" step="0.05" value="0.8"></div><div class="control"><label for="route" style="font-weight:700">Highlight a pathway</label><select id="route"><option value="arc">Reflex arc (via spinal cord)</option><option value="brain">Message to the brain (feeling pain)</option><option value="both">Both pathways</option></select></div><label class="toggle"><input type="checkbox" id="cut"> Damage the spinal cord relay (synapse blocked)</label><div class="equation" id="equation"></div></section><section class="card"><h2>Live readings</h2><div class="readings"><div class="reading"><span>Reflex time (hand withdrawn)</span><b id="r1"></b></div><div class="reading"><span>Pain felt in brain at</span><b id="r2"></b></div><div class="reading"><span>Voluntary (thinking) response</span><b id="r3"></b></div><div class="reading"><span>Time saved by reflex</span><b id="r4"></b></div><div class="reading"><span>Impulse now at</span><b id="phase"></b></div><div class="reading"><span>Response</span><b id="state"></b></div></div></section><section class="card insight wide"><h2>What to notice</h2><p id="insight"></p></section></aside></section>
 <section class="lab" id="investigate" role="tabpanel" hidden><div class="visual"><canvas id="investigation" role="img" aria-label="Interactive 3D bar chart comparing reflex time and voluntary response time for recorded trials"></canvas><div class="hud"><b>Reflex time vs voluntary response time</b><span><i style="background:#c8102e"></i>Reflex (spinal cord) &nbsp; <i style="background:#d9a400"></i>Voluntary (via brain) &nbsp; · bar height = time after touch (ms)</span></div><div class="viewbar"><button class="btn" data-view="inv">Reset view</button></div><p class="hint">Drag to rotate · scroll to zoom</p></div><aside class="panel"><section class="card"><h2>Test conditions</h2><div class="control"><div class="control-head"><label for="ix">Nerve impulse speed</label><output id="ixout" for="ix"></output></div><input id="ix" type="range" min="10" max="120" step="1" value="60"></div><div class="control"><div class="control-head"><label for="iy">Distance hand → spinal cord</label><output id="iyout" for="iy"></output></div><input id="iy" type="range" min="0.3" max="1.2" step="0.05" value="0.8"></div></section><section class="card"><h2>Make a prediction</h2><p>Keep the distance fixed. If the nerve impulse speed is halved from <b>60</b> to <b>30 m/s</b>, what happens to the reflex time?</p><div class="choices" role="radiogroup" aria-label="Prediction"><label><input type="radio" name="pred" value="same"> It stays the same</label><label><input type="radio" name="pred" value="double"> It exactly doubles</label><label><input type="radio" name="pred" value="less"> It increases, but by less than double</label></div><div class="action"><button class="btn primary" id="record">Record this trial</button><button class="btn" id="clear">Clear readings</button></div><p class="feedback" id="feedback" aria-live="polite">Choose a prediction, then record trials at 60 and 30 m/s.</p></section><section class="card"><h2>Your observations</h2><div class="table-wrap"><table><thead><tr><th>Trial</th><th>Speed (m/s)</th><th>Distance (m)</th><th>Reflex time (ms)</th><th>Voluntary time (ms)</th><th>Time saved (ms)</th></tr></thead><tbody id="trials"><tr><td colspan="6">No readings yet</td></tr></tbody></table></div></section><section class="card insight wide"><h2>Investigation prompt</h2><p>Record at least three speeds and two distances. The reflex arc is fast because the signal goes only to the <strong>spinal cord</strong> and back, with no thinking step in the brain. Explain why the reflex time does not change in exact proportion to speed, and why reflexes protect us better than thinking.</p></section></aside></section></main>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script><script>(function () {
+<script src="js/three.min.js"></script><script>(function () {
   'use strict';
   var T = window.THREE, api = { ok: !!T };
   window.Scene3D = api;
   if (!T) return;
+  // This lab was drawn for three.js r128. These settings keep its colours and lighting the same on r159.
+  T.ColorManagement.enabled = false;
+  function renderer(canvas) {
+    var r = new T.WebGLRenderer({ canvas: canvas, antialias: true, alpha: true });
+    r.outputColorSpace = T.LinearSRGBColorSpace; r.useLegacyLights = true; r.setClearColor(0x000000, 0);
+    return r;
+  }
 
   var C = { sens: 0x1f74d6, motor: 0xc8102e, relay: 0x7a3fb0, brain: 0xd9a400 };
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -138,8 +145,7 @@ select{width:100%;min-height:40px;margin-top:6px;border:1px solid var(--line);bo
 
   api.init = function (canvas) {
     try {
-      var r = new T.WebGLRenderer({ canvas: canvas, antialias: true, alpha: true });
-      r.setClearColor(0x000000, 0);
+      var r = renderer(canvas);
       var scene = new T.Scene(), cam = new T.PerspectiveCamera(40, 1.6, 0.1, 100);
       S = { canvas: canvas, r: r, scene: scene, cam: cam, w: 0, h: 0, d: 0, last: null };
       S.orbit = new Orbit(canvas, { az: 0.28, pol: 1.08, target: V(0.6, 1.95, 0), halfW: 5.7, halfH: 3.75 }, function () { draw(S); });
@@ -217,6 +223,7 @@ select{width:100%;min-height:40px;margin-top:6px;border:1px solid var(--line);bo
     S.brain = new T.Mesh(bg, S.brainMat); S.brain.scale.set(1.35, 0.92, 1.05); S.brain.position.copy(BR); scene.add(S.brain);
     S.cereb = new T.Mesh(new T.SphereGeometry(0.42, 18, 14), M(0xcf93a8, { r: 0.8, t: true })); S.cereb.position.set(4.35, 3.2, -0.5); S.cereb.scale.set(1.2, 0.8, 1); scene.add(S.cereb);
     S.tract = new T.Mesh(new T.CylinderGeometry(0.22, 0.22, 1.65, 20, 1, true), M(0xe9e2d0, { t: true, o: 0.45, side: T.DoubleSide })); S.tract.position.set(3.6, 2.22, 0); scene.add(S.tract);
+    S.tract.material.forceSinglePass = true; // single pass, as in r128
 
     // ---- neurons ----
     S.sensMat = M(C.sens, { t: true, e: C.sens, ei: 0.15 });
@@ -230,7 +237,7 @@ select{width:100%;min-height:40px;margin-top:6px;border:1px solid var(--line);bo
     var mc = curve([R.clone(), V(3.3, 1.46, -0.25), V(2.6, 1.55, -0.42), V(1.6, 1.7, -0.4), V(0.7, 1.7, -0.3), V(0, 1.3, -0.25), V(-0.3, 1.12, -0.24)]);
     scene.add(tube(mc, 0.045, S.motorMat)); S.motorPath = new Path(); S.motorPath.add(mc, null);
     S.bc = curve([R.clone(), V(3.65, 2.0, 0), V(3.58, 2.5, 0), V(3.6, 3.05, 0)]);
-    scene.add(tube(S.bc, 0.05, S.brainPathMat));
+    var bt = tube(S.bc, 0.05, S.brainPathMat); bt.renderOrder = -1; scene.add(bt); // first, so it shows through the see-through tract around it
 
     // ---- relay neuron + block mark ----
     S.relayMat = M(C.relay, { e: C.relay, ei: 0.3 });
@@ -331,7 +338,7 @@ select{width:100%;min-height:40px;margin-top:6px;border:1px solid var(--line);bo
   var I = null;
   api.initInv = function (canvas) {
     try {
-      var r = new T.WebGLRenderer({ canvas: canvas, antialias: true, alpha: true }); r.setClearColor(0x000000, 0);
+      var r = renderer(canvas);
       var scene = new T.Scene(), cam = new T.PerspectiveCamera(38, 1.6, 0.1, 100);
       I = { canvas: canvas, r: r, scene: scene, cam: cam, w: 0, h: 0, d: 0 };
       I.orbit = new Orbit(canvas, { az: 0.38, pol: 1.15, target: V(0, 1.9, 0), halfW: 5, halfH: 3.4 }, function () { draw(I); });
