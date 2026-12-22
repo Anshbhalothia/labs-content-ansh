@@ -1,0 +1,33 @@
+{
+  "slug": "energy-c9",
+  "title": "Energy",
+  "description": "Understand energy as the ability to do work, explore different forms of energy, and learn how energy is transferred and transformed in everyday situations.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 7,
+    "chapter": "Work, Energy, and Simple Machines",
+    "topicNo": 2,
+    "topic": "Energy"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Energy Explorer",
+    "description": "Demonstrate your understanding of energy, its different forms, energy transfer, and energy transformations in everyday life.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand energy as the ability to do work",
+    "Identify different forms of energy",
+    "Explore kinetic and potential energy",
+    "Understand how energy changes from one form to another",
+    "Identify energy transformations in everyday situations",
+    "Understand the SI unit of energy (joule)",
+    "Explore the principle of conservation of energy"
+  ]
+}
