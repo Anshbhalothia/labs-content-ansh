@@ -1,0 +1,32 @@
+{
+  "slug": "balanced-and-unbalanced-force-c9",
+  "title": "Balanced and Unbalanced Force",
+  "description": "Understand balanced and unbalanced forces, explore how opposing forces affect objects, and learn how net force determines whether an object's state of motion changes.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 6,
+    "chapter": "How Forces Affect Motion",
+    "topicNo": 3,
+    "topic": "Balanced and Unbalanced Force"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Balanced and Unbalanced Force Explorer",
+    "description": "Demonstrate your understanding of balanced forces, unbalanced forces, net force, and their effects on the motion of objects.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand balanced forces as equal and opposite forces acting on an object",
+    "Understand unbalanced forces and how they change an object's motion",
+    "Explore how balanced forces result in zero net force",
+    "Calculate net force when forces act in the same or opposite directions",
+    "Identify balanced and unbalanced forces in everyday situations",
+    "Explore how unbalanced forces can cause acceleration"
+  ]
+}

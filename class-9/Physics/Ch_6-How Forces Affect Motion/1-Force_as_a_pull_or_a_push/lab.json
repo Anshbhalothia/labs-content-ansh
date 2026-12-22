@@ -1,0 +1,32 @@
+{
+  "slug": "force-as-a-push-or-a-pull-c9",
+  "title": "Force as a Push or a Pull",
+  "description": "Understand force as a push or pull acting on an object. Explore how forces can change an object's state of motion, speed, direction, or shape through everyday examples.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 6,
+    "chapter": "How Forces Affect Motion",
+    "topicNo": 1,
+    "topic": "Force as a Push or a Pull"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Force Explorer",
+    "description": "Demonstrate your understanding of force as a push or pull and its effects on the motion, direction, speed, and shape of objects.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand force as a push or a pull acting on an object",
+    "Identify pushing and pulling forces in everyday situations",
+    "Explore how force can start or stop the motion of an object",
+    "Understand how force can change the speed or direction of motion",
+    "Explore how applying force can change the shape of an object",
+    "Identify contact and non-contact forces through simple examples"
+  ]
+}

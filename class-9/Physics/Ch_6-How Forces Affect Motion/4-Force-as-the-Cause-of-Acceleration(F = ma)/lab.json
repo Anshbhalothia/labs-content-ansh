@@ -1,0 +1,33 @@
+{
+  "slug": "force-as-cause-of-acceleration-c9",
+  "title": "Force as the Cause of Acceleration",
+  "description": "Understand how force causes acceleration, explore Newton's second law of motion, and learn how force, mass, and acceleration are related through the formula F = ma.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 6,
+    "chapter": "How Forces Affect Motion",
+    "topicNo": 4,
+    "topic": "Force as the Cause of Acceleration (F = ma)"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Force and Acceleration Explorer",
+    "description": "Demonstrate your understanding of Newton's second law, applied force, mass, acceleration, and the relationship F = ma.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand how an applied force causes an object to accelerate",
+    "Explore Newton's second law of motion",
+    "Understand the relationship between force, mass, and acceleration",
+    "Calculate force using the formula F = ma",
+    "Calculate acceleration when force and mass are given",
+    "Explore how increasing force affects acceleration",
+    "Understand how mass affects the acceleration of an object"
+  ]
+}
