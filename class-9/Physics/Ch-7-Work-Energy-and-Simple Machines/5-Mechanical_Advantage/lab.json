@@ -1,0 +1,34 @@
+{
+  "slug": "mechanical-advantage-c9",
+  "title": "Mechanical Advantage",
+  "description": "Understand mechanical advantage, explore how simple machines multiply force, and learn how to calculate the relationship between load and effort using MA = Load / Effort.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 7,
+    "chapter": "Work, Energy, and Simple Machines",
+    "topicNo": 5,
+    "topic": "Mechanical Advantage"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Mechanical Advantage Explorer",
+    "description": "Demonstrate your understanding of mechanical advantage, load, effort, and how simple machines help multiply force.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand the meaning of mechanical advantage",
+    "Explore the relationship between load and effort",
+    "Understand the formula MA = Load / Effort",
+    "Calculate mechanical advantage using load and effort",
+    "Explore how levers provide mechanical advantage",
+    "Compare the mechanical advantage of different simple machines",
+    "Understand how machines reduce the effort needed to move a load",
+    "Identify practical applications of mechanical advantage in everyday life"
+  ]
+}

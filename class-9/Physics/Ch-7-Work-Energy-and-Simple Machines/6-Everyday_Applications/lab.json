@@ -1,0 +1,34 @@
+{
+  "slug": "everyday-applications-c9",
+  "title": "Everyday Applications",
+  "description": "Explore how work, energy, power, and simple machines are used in everyday life, and understand how these physics concepts explain common activities and devices.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 7,
+    "chapter": "Work, Energy, and Simple Machines",
+    "topicNo": 6,
+    "topic": "Everyday Applications"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Everyday Physics Explorer",
+    "description": "Demonstrate your understanding of how work, energy, power, and simple machines are applied in everyday situations.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Identify examples of work in everyday activities",
+    "Explore energy transformations in household appliances",
+    "Understand power ratings of electrical devices",
+    "Identify simple machines used in daily life",
+    "Explore how levers, pulleys, and inclined planes make tasks easier",
+    "Understand the role of mechanical advantage in practical situations",
+    "Connect physics concepts with real-world machines and tools",
+    "Apply work, energy, and power concepts to everyday problems"
+  ]
+}
