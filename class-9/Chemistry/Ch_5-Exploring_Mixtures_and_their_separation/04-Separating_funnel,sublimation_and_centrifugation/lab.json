@@ -1,0 +1,32 @@
+
+{
+  "slug": "separating-funnel-sublimation-and-centrifugation-c9",
+  "title": "Separating Funnel, Sublimation and Centrifugation",
+  "description": "Learn three important methods of separating mixtures: separating funnel, sublimation, and centrifugation. Understand the principles behind each method, how differences in density and sublimation properties help separate substances, and their applications in everyday life.",
+  "subject": "Chemistry",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 5,
+    "chapter": "Exploring Mixtures and Their Separation",
+    "topicNo": 4,
+    "topic": "Separating Funnel, Sublimation and Centrifugation"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Separating Funnel, Sublimation and Centrifugation Explorer",
+    "description": "Demonstrate your understanding of separating funnel, sublimation, and centrifugation, and explore how these techniques separate different components of mixtures.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore how a separating funnel separates immiscible liquids based on differences in density",
+    "Understand sublimation and identify substances that change directly from solid to gas",
+    "Explore how centrifugation separates components using rapid spinning and differences in density",
+    "Compare the working principles and applications of all three separation methods",
+    "Practice selecting suitable separation techniques using examples such as oil and water, ammonium chloride and salt, and cream from milk"
+  ]
+}

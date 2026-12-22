@@ -1,0 +1,31 @@
+{
+  "slug": "rest-motion-and-frame-of-reference-c9",
+  "title": "Rest, Motion and Frame of Reference",
+  "description": "Understand the meaning of rest and motion, learn how motion depends on the observer's frame of reference, and explore why an object can appear at rest to one observer but moving to another.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 4,
+    "chapter": "Describing Motion Around Us",
+    "topicNo": 1,
+    "topic": "Rest, Motion and Frame of Reference"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Rest, Motion and Frame of Reference Explorer",
+    "description": "Demonstrate your understanding of rest, motion, reference points, and how the motion of an object depends on the observer.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Identify objects that are at rest or in motion relative to their surroundings",
+    "Understand the importance of reference points when describing motion",
+    "Explore how the same object can appear at rest to one observer and moving to another",
+    "Compare the motion of passengers inside a moving vehicle with an observer standing outside",
+    "Practice identifying different frames of reference in everyday situations"
+  ]
+}

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#002147">
+  <title>The Nucleus · Class 9 Chemistry</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .hero{background:linear-gradient(125deg,#002147,#104578);color:#fff;padding:18px clamp(16px,4vw,38px);border-bottom:4px solid #ffc20e}.eyebrow{margin:0;color:#ffd957;font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.hero h1{font-size:clamp(1.35rem,3vw,2rem);line-height:1.18;margin:6px 0}.hero p:last-child{max-width:850px;margin:0;color:#dce7f4}.tabs{display:flex;gap:8px;padding:12px clamp(12px,3vw,30px);overflow:auto;background:#fff;border-bottom:1px solid #dce4ee}.tabs button{flex:1 0 max-content;min-height:46px;padding:9px 18px;background:#fff;border:1px solid #dce4ee;border-radius:12px;color:#002147;font:700 14px system-ui;cursor:pointer}.tabs button[aria-selected=true]{background:#002147;color:#fff}.lab{max-width:1240px;margin:auto;padding:clamp(12px,2.5vw,26px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr);gap:16px}.lab[hidden]{display:none}.visual,.card{background:#fff;border:1px solid #dce4ee;border-radius:16px;box-shadow:0 6px 24px #0021470b}.visual{min-height:360px;padding:14px;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 42%,#fff 5%,#eef3f9 100%)}canvas{width:100%;height:100%;min-height:330px}.panel{display:flex;flex-direction:column;gap:12px}.card{padding:16px}.card h2{margin:0 0 9px;color:#002147;font-size:1.05rem}.card p{margin:0;color:#63758b}.readings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}.reading{padding:10px;border:1px solid #e4ebf3;background:#f7f9fc;border-radius:11px}.reading span{display:block;color:#63758b;font-size:.76rem}.reading b{display:block;color:#002147;font-size:1rem;overflow-wrap:anywhere}.equation{margin-top:10px;background:#edf3fa;color:#002147;border-radius:10px;padding:11px;text-align:center;font-weight:800}.control{margin-top:10px}.control-head{display:flex;justify-content:space-between;font-weight:700}.control output{color:#dc143c}input[type=range],select{width:100%;min-height:38px;accent-color:#dc143c}.choices{display:grid;gap:7px;margin-top:10px}.choices label{padding:8px;border:1px solid #dce4ee;border-radius:9px}.btn{margin-top:10px;border:1px solid #dce4ee;border-radius:9px;padding:9px 14px;background:#002147;color:#fff;font-weight:700;cursor:pointer}.feedback{min-height:1.5em;margin-top:9px!important;color:#002147!important;font-weight:700}.insight{border-left:4px solid #ffc20e}.molecule-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.molecule-list button{border:1px solid #dce4ee;border-radius:9px;background:#fff;color:#002147;padding:8px 10px;font-weight:700;cursor:pointer}.molecule-list button[aria-pressed=true]{background:#002147;color:#fff}@media(max-width:780px){.lab{grid-template-columns:1fr}.panel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.panel .wide{grid-column:1/-1}}@media(max-width:520px){.panel{display:flex}.visual{min-height:310px;padding:8px}.tabs button{white-space:normal;padding:8px 10px}}
+  </style>
+</head>
+<body>
+<header class="hero"><p class="eyebrow">Class 9 · Chemistry · Chapter 8: Journey inside the Atom</p><h1>The Nucleus</h1><p>Explore what is inside the nucleus, how small it is and what holds it together.</p></header>
+<nav class="tabs" role="tablist" aria-label="Lab activities"><button role="tab" aria-selected="true" aria-controls="nu" data-page="nu">1 · Inside the nucleus</button><button role="tab" aria-selected="false" aria-controls="sz" data-page="sz">2 · Size</button><button role="tab" aria-selected="false" aria-controls="fr" data-page="fr">3 · Forces</button><button role="tab" aria-selected="false" aria-controls="dn" data-page="dn">4 · Density</button><button role="tab" aria-selected="false" aria-controls="ch" data-page="ch">5 · Choose</button></nav>
+<main>
+<section class="lab" id="nu" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D inside the nucleus"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>What is in the nucleus?</h2><p>The nucleus is at the centre of the atom. It contains protons and neutrons, which are called nucleons. Pick an example or add particles yourself.</p><div class="molecule-list"><button data-nu="0" aria-pressed="false">Hydrogen</button><button data-nu="1" aria-pressed="false">Helium</button><button data-nu="2" aria-pressed="true">Carbon</button><button data-nu="3" aria-pressed="false">Oxygen</button><button data-nu="4" aria-pressed="false">Sodium</button><button data-nu="5" aria-pressed="false">Calcium</button></div><div class="stepper">Protons <button class="btn" id="nuPm" aria-label="fewer">−</button><b id="nuPc">6</b><button class="btn" id="nuPp" aria-label="more">+</button></div><div class="stepper">Neutrons <button class="btn" id="nuNm" aria-label="fewer">−</button><b id="nuNc">6</b><button class="btn" id="nuNp" aria-label="more">+</button></div></section>
+<section class="card"><h2>Your nucleus</h2><div class="readings"><div class="reading"><span>Element</span><b id="nuEl">—</b></div><div class="reading"><span>Atomic number</span><b id="nuZ">—</b></div><div class="reading"><span>Mass number</span><b id="nuA">—</b></div><div class="reading"><span>Symbol</span><b id="nuSym">—</b></div><div class="reading"><span>Charge</span><b id="nuQ">—</b></div><div class="reading"><span>Mass</span><b id="nuMass">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>The nucleus is positive because of its protons. The number of protons is the atomic number. Protons plus neutrons make the mass number.</p></section>
+</aside>
+</section>
+<section class="lab" id="sz" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D size of the nucleus"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>How small is the nucleus?</h2><p>Zoom from the whole atom down to its nucleus. Both are drawn on the same true scale, so the nucleus is a tiny dot at first.</p><div class="control"><div class="control-head"><label for="szZ">Zoom in</label><output id="szZOut">0 %</output></div><input id="szZ" type="range" min="0" max="100" step="1" value="0"></div><div class="molecule-list"><button data-sz="0" aria-pressed="true">The atom</button><button data-sz="60" aria-pressed="false">Zoom in a lot</button><button data-sz="100" aria-pressed="false">The nucleus</button></div><button class="btn" id="szAuto" aria-pressed="true">Auto zoom: on</button></section>
+<section class="card"><h2>The scale</h2><div class="readings"><div class="reading"><span>View</span><b id="szW">—</b></div><div class="reading"><span>Atom</span><b id="szA">—</b></div><div class="reading"><span>Nucleus</span><b id="szN">—</b></div><div class="reading"><span>Compare</span><b id="szR">—</b></div><div class="reading"><span>Mass</span><b id="szM">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>The nucleus is about 100 000 times smaller than the atom, yet it holds almost all of the mass. Most of the atom is empty space.</p></section>
+</aside>
+</section>
+<section class="lab" id="fr" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D forces in the nucleus"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Why does the nucleus stay together?</h2><p>Protons are all positive, so they push each other apart. A different force, the strong nuclear force, pulls the nucleons together. It is very strong but works only over a very short distance.</p><div class="control"><div class="control-head"><label for="frDs">Distance between the protons</label><output id="frDsOut">1.5 fm</output></div><input id="frDs" type="range" min="5" max="80" step="1" value="15"></div><div class="molecule-list"><button class="btn" id="frRel">Let go</button><button class="btn" id="frRe">Restart</button></div><button class="btn" id="frStr" aria-pressed="true">Strong force: on</button></section>
+<section class="card"><h2>The forces</h2><div class="readings"><div class="reading"><span>Distance</span><b id="frD">—</b></div><div class="reading"><span>Electric force</span><b id="frC">—</b></div><div class="reading"><span>Strong force</span><b id="frS">—</b></div><div class="reading"><span>What happens</span><b id="frN">—</b></div></div></section>
+<section class="card"><h2>Force against distance</h2><canvas id="frG" style="width:100%;height:auto;display:block;border-radius:12px;background:#0d1530"></canvas></section>
+<section class="card insight wide"><h2>Remember</h2><p>The strong nuclear force is much stronger than the electric repulsion at very short distances. At larger distances it fades away, and the repulsion wins.</p></section>
+</aside>
+</section>
+<section class="lab" id="dn" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D density of the nucleus"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>How dense is the nucleus?</h2><p>Compare the density of some materials. The bars use a scale where each step up means 10 times more. Then see what a small cube of each would weigh.</p><div class="molecule-list"><button data-dn="0" aria-pressed="false">Air</button><button data-dn="1" aria-pressed="false">Water</button><button data-dn="2" aria-pressed="false">Iron</button><button data-dn="3" aria-pressed="true">Gold</button><button data-dn="4" aria-pressed="false">Nuclear matter</button></div><div class="control"><div class="control-head"><label for="dnSd">Side of the cube</label><output id="dnSdOut">10 mm</output></div><input id="dnSd" type="range" min="1" max="20" step="1" value="10"></div></section>
+<section class="card"><h2>The cube</h2><div class="readings"><div class="reading"><span>Density</span><b id="dnS">—</b></div><div class="reading"><span>Size</span><b id="dnC">—</b></div><div class="reading"><span>Mass</span><b id="dnM">—</b></div><div class="reading"><span>What this tells us</span><b id="dnN">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>Nearly all the mass of an atom is in its tiny nucleus. So the material in the nucleus is extremely dense.</p></section>
+</aside>
+</section>
+<section class="lab" id="ch" role="tabpanel" hidden>
+<div class="visual"><canvas aria-label="3D which element"></canvas></div>
+<aside class="panel">
+<section class="card"><h2>Your task</h2><p>Read the clue, look at the nucleus and decide which element it is.</p><div class="molecule-list"><button data-ch="0" aria-pressed="false">Hydrogen</button><button data-ch="1" aria-pressed="false">Carbon</button><button data-ch="2" aria-pressed="false">Oxygen</button></div><div class="molecule-list"><button class="btn" id="chNext">Next clue</button><button class="btn" id="chShow">Show answer</button></div><button class="btn" id="chAuto" aria-pressed="true">Demo: on</button></section>
+<section class="card"><h2>Your result</h2><div class="readings"><div class="reading"><span>Clue</span><b id="chName">—</b></div><div class="reading"><span>Picture</span><b id="chComp">—</b></div><div class="reading"><span>Element</span><b id="chMethod">—</b></div><div class="reading"><span>Result</span><b id="chRes">—</b></div><div class="reading"><span>Score</span><b id="chScore">—</b></div><div class="reading"><span>Why</span><b id="chWhy">—</b></div></div></section>
+<section class="card insight wide"><h2>Remember</h2><p>Atomic number = number of protons = charge of the nucleus. Mass number = protons + neutrons.</p></section>
+</aside>
+</section>
+</main>
+<script src="js/common.js"></script><script src="js/main.js"></script><script src="js/sim.js"></script>
+</body>
+</html>

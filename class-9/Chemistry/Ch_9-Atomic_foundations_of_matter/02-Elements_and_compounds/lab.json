@@ -1,0 +1,34 @@
+
+{
+  "slug": "elements-and-compounds-c9",
+  "title": "Elements and Compounds",
+  "description": "Learn the difference between elements and compounds. Understand how elements contain one type of atom, while compounds are formed when atoms of different elements chemically combine in fixed proportions. Explore their properties and common examples.",
+  "subject": "Chemistry",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 9,
+    "chapter": "Atomic Foundations and Matter",
+    "topicNo": 2,
+    "topic": "Elements and Compounds"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Elements and Compounds Explorer",
+    "description": "Demonstrate your understanding of elements and compounds, their composition, differences, properties and examples.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand the meaning and characteristics of elements",
+    "Learn how compounds are formed by chemical combination of different elements",
+    "Identify examples of elements such as hydrogen, oxygen and iron",
+    "Explore common compounds such as water and carbon dioxide",
+    "Understand that compounds contain elements in fixed proportions",
+    "Differentiate between elements and compounds",
+    "Identify elements and compounds using their chemical symbols and formulas"
+  ]
+}

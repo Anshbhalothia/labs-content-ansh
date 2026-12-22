@@ -1,0 +1,33 @@
+
+{
+  "slug": "subatomic-particles-electron-proton-neutron-c9",
+  "title": "Subatomic Particles: Electron, Proton and Neutron",
+  "description": "Learn about the three main subatomic particles of an atom: electrons, protons and neutrons. Understand their charges, relative masses and positions inside the atom, and how they contribute to its structure.",
+  "subject": "Chemistry",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 8,
+    "chapter": "Journey Inside the Atom",
+    "topicNo": 2,
+    "topic": "Subatomic Particles: Electron, Proton and Neutron"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Subatomic Particles Explorer",
+    "description": "Demonstrate your understanding of electrons, protons and neutrons, including their charges, relative masses and positions within an atom.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Identify electrons, protons and neutrons",
+    "Understand the positive, negative and neutral charges of subatomic particles",
+    "Compare the relative masses of the three particles",
+    "Identify the location of protons and neutrons in the nucleus",
+    "Understand how electrons occupy regions around the nucleus",
+    "Explore how subatomic particles contribute to atomic structure"
+  ]
+}

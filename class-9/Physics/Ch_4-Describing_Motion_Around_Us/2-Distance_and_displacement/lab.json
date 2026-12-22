@@ -1,0 +1,31 @@
+{
+  "slug": "distance-and-displacement-c9",
+  "title": "Distance and Displacement",
+  "description": "Understand the difference between distance and displacement, explore the total path travelled and the shortest straight-line change in position, and learn how direction affects displacement.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 4,
+    "chapter": "Describing Motion Around Us",
+    "topicNo": 2,
+    "topic": "Distance and Displacement"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Distance and Displacement Explorer",
+    "description": "Demonstrate your understanding of distance, displacement, travelled paths, shortest paths, and changes in position.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand distance as the total length of the path travelled by an object",
+    "Understand displacement as the shortest straight-line change from initial to final position with direction",
+    "Compare distance and displacement using different paths of motion",
+    "Explore situations where displacement is zero but distance is not zero",
+    "Solve simple numerical problems involving distance and displacement"
+  ]
+}

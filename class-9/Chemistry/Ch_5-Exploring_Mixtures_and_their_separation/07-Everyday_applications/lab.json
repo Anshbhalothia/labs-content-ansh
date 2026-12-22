@@ -1,0 +1,33 @@
+
+{
+  "slug": "everyday-applications-of-mixture-separation-c9",
+  "title": "Everyday Applications",
+  "description": "Learn how different mixture separation techniques are used in everyday life. Explore practical applications of filtration, sedimentation, evaporation, centrifugation, magnetic separation, distillation, and other methods in homes, industries, agriculture, and water treatment.",
+  "subject": "Chemistry",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 5,
+    "chapter": "Exploring Mixtures and Their Separation",
+    "topicNo": 7,
+    "topic": "Everyday Applications"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Everyday Applications Explorer",
+    "description": "Demonstrate your understanding of how mixture separation techniques are applied in daily life, households, agriculture, industries, and water purification.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore how filtration and sedimentation are used in household water purification",
+    "Understand how centrifugation is used to separate cream from milk and in washing machines",
+    "Identify how evaporation and crystallisation help obtain salt from seawater",
+    "Explore magnetic separation in recycling and mineral processing",
+    "Understand how sieving and handpicking are used in food preparation and agriculture",
+    "Connect different separation techniques with their practical applications in everyday life"
+  ]
+}

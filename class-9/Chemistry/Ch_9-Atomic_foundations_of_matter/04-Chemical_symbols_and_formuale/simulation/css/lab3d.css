@@ -1,0 +1,64 @@
+/* lab3d.css — additions for the 3D viewer only.
+   Uses new class names so that the kit styles (style.css and the page's inline styles) are not changed. */
+
+/* 3D viewport inside the frame's .visual box */
+.v3d { position: relative; width: 100%; height: clamp(340px, 64vh, 640px); border-radius: 12px; overflow: hidden; touch-action: none; align-self: start;
+  background: radial-gradient(900px 520px at 50% 30%, #1b2a40 0%, #0c1320 55%, #05080d 100%); box-shadow: inset 0 0 70px rgba(0, 0, 0, .55); }
+/* keep the 3D view in sight while the lesson cards scroll beside it (two-column layout) */
+@media (min-width: 781px) { .v3d { position: sticky; top: 12px; } }
+.v3d canvas.gl { position: absolute; inset: 0; display: block; min-height: 0; cursor: grab; }
+.v3d.grabbing canvas.gl { cursor: grabbing; }
+.v3d .labels-layer { position: absolute; inset: 0; pointer-events: none; }
+.lab-no-labels .labels-layer { display: none; }
+@media (max-width: 520px) { .v3d { height: clamp(300px, 58vh, 460px); } }
+
+/* status chip and scale note over the 3D view */
+.lab-status, .lab-note {
+  position: absolute; z-index: 3; pointer-events: none; padding: 5px 11px; border-radius: 999px;
+  font: 700 12px/1.2 system-ui, sans-serif; letter-spacing: .03em; box-shadow: 0 6px 16px -8px rgba(0, 33, 71, .7);
+}
+.lab-status { right: 12px; top: 12px; background: rgba(0, 33, 71, .9); color: #fff; }
+.lab-status::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #3ddc84; margin-right: 6px; }
+.lab-status[data-running="false"]::before { background: #ffc20e; }
+.lab-status[data-mode="auto"] { box-shadow: 0 0 0 2px #ffc20e, 0 6px 16px -8px rgba(0, 33, 71, .7); }
+.lab-note { left: 12px; bottom: 12px; background: rgba(8, 14, 24, .8); color: #c9d6e8; border: 1px solid #2a3850; font-weight: 600; }
+@media (max-width: 520px) { .lab-note { font-size: 10.5px; } .lab-status { font-size: 10.5px; } }
+
+/* labels attached to 3D objects */
+.lbl { font: 600 12px/1.2 system-ui, sans-serif; color: #fff; background: rgba(0, 33, 71, .88); border: 1px solid rgba(140, 180, 235, .45); padding: 3px 7px; border-radius: 6px; white-space: nowrap; transform: translateY(-14px); }
+.lbl.big { font-size: 13px; padding: 4px 9px; }
+.lbl.plain { background: transparent; border: 0; font-size: 15px; font-weight: 800; transform: none; padding: 0; color: #fff; text-shadow: 0 1px 3px #000, 0 0 2px #000; }
+.lbl.plain.pos { color: #ff8fa6; }
+.lbl.plain.neg { color: #8fc2ff; }
+.lbl.pos { color: #ffd0d8; }
+.lbl.neg { color: #cfe3ff; }
+.lbl.warn { border-color: #DC143C; background: rgba(120, 8, 30, .9); }
+.lbl.ok { border-color: #FFC20E; }
+@media (max-width: 520px) { .lbl { font-size: 10.5px; padding: 2px 5px; } }
+
+/* particle-view inset (conductivity tab) */
+.inset-cap { position: absolute; left: 12px; top: 12px; width: var(--inset-w, 300px); pointer-events: none; z-index: 3; font: 12px/1.3 system-ui, sans-serif; color: #fff; }
+.inset-title { background: rgba(0, 33, 71, .95); padding: 4px 8px; border-radius: 8px 8px 0 0; font-weight: 700; }
+.inset-ends { display: flex; justify-content: space-between; align-items: flex-end; padding: 2px 8px; height: var(--inset-h, 190px); font-weight: 700; border: 2px solid #002147; border-top: 0; border-radius: 0 0 8px 8px; }
+.inset-ends .neg { color: #9dcbff; }
+.inset-ends .pos { color: #ff9fb0; }
+.inset-legend { margin-top: 4px; background: rgba(0, 33, 71, .9); border-radius: 8px; padding: 4px 8px; display: flex; flex-wrap: wrap; gap: 3px 10px; }
+.inset-legend i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 4px; vertical-align: -1px; }
+@media (max-width: 520px) { .inset-cap { font-size: 10px; left: 8px; top: 8px; } }
+
+/* small charts inside cards */
+canvas.chart-canvas { display: block; width: 100%; height: 150px; min-height: 0; margin-top: 10px; background: #f7f9fc; border: 1px solid #e4ebf3; border-radius: 11px; }
+.chart-cap { margin-top: 6px !important; font-size: .8rem; }
+
+/* result words and answer states */
+.yes { color: #117a4f; font-weight: 800; }
+.no { color: #DC143C; font-weight: 800; }
+.dim { color: #a86b00; font-weight: 800; }
+.molecule-list button.ans-right { background: #dff3ea; border-color: #117a4f; color: #0b5236; }
+.molecule-list button.ans-wrong { background: #fde7ec; border-color: #DC143C; color: #a00f2d; }
+.btn[disabled], .molecule-list button[disabled] { opacity: .45; cursor: not-allowed; }
+.task-head { display: flex; justify-content: space-between; font-size: .78rem; font-weight: 700; color: #5a6b84; text-transform: uppercase; letter-spacing: .05em; margin-top: 10px; }
+.task-text { margin-top: 4px !important; color: #002147 !important; font-weight: 700; font-size: 1.02rem; }
+.cam-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.cam-row .btn { padding: 8px 12px; }
+.empty-row td { color: #5a6b84; font-style: italic; }

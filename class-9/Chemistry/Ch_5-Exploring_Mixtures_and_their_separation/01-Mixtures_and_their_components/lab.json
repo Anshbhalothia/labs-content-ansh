@@ -1,0 +1,32 @@
+
+{
+  "slug": "mixtures-and-their-components-c9",
+  "title": "Mixtures and Their Components",
+  "description": "Learn what mixtures are, identify their components, distinguish between homogeneous and heterogeneous mixtures, and understand the different methods used to separate mixtures based on the physical properties of their components.",
+  "subject": "Chemistry",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 5,
+    "chapter": "Exploring Mixtures and Their Separation",
+    "topicNo": 1,
+    "topic": "Mixtures and Their Components"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Mixtures and Their Components Explorer",
+    "description": "Demonstrate your understanding of mixtures, their components, types of mixtures, and the physical properties used to separate different substances.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Identify mixtures and their components using everyday examples such as air, soil, and salt water",
+    "Distinguish between homogeneous and heterogeneous mixtures based on their composition and appearance",
+    "Explore how different components are combined without forming new substances",
+    "Identify the physical properties of components that help in separating mixtures",
+    "Practice classifying mixtures and identifying suitable separation methods for different examples"
+  ]
+}

@@ -1,0 +1,33 @@
+
+{
+  "slug": "the-atom-as-the-basic-unit-of-matter-c9",
+  "title": "The Atom as the Basic Unit of Matter",
+  "description": "Learn about atoms as the basic building blocks of matter. Understand the concept of atoms, their role in forming elements and compounds, and how all matter is made up of tiny particles called atoms. Explore the basic structure of atoms and their importance in understanding the composition of matter.",
+  "subject": "Chemistry",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 8,
+    "chapter": "Journey Inside the Atom",
+    "topicNo": 1,
+    "topic": "The Atom as the Basic Unit of Matter"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "The Atom as the Basic Unit of Matter Explorer",
+    "description": "Demonstrate your understanding of atoms, their role as the basic units of matter, and how atoms combine to form elements, molecules, and compounds.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore atoms as the smallest units of elements that retain their chemical properties",
+    "Understand how atoms make up all matter around us",
+    "Identify the differences between atoms, molecules, elements, and compounds",
+    "Explore how atoms combine to form different substances",
+    "Understand the importance of atomic theory in explaining the composition of matter",
+    "Practice identifying atoms and molecules using common examples"
+  ]
+}
