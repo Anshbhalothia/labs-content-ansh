@@ -1,0 +1,24 @@
+{
+  "slug": "attraction-and-repulsion-c6",
+  "title": "Attraction and Repulsion",
+  "description": "Activity 4.4 (Let us experiment): bring a bar magnet close to another bar magnet resting on round pencils to observe unlike poles attracting and like poles repelling, then swap in an iron bar to see why repulsion is the sure test of a magnet.",
+  "subject": "Physics",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 4,
+    "chapter": "Exploring Magnets",
+    "topicNo": 4,
+    "topic": "Attraction and repulsion"
+  },
+  "simulation": { "folder": "simulation", "entry": "index.html" },
+  "badge": {
+    "name": "Pole Matcher",
+    "description": "Can demonstrate that like poles repel and unlike poles attract, and explain why repulsion distinguishes a magnet from an ordinary iron bar.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Activity 4.4: Let us experiment — test attraction between unlike poles, repulsion between like poles, and compare with an iron bar"
+  ]
+}
