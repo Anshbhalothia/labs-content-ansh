@@ -1,0 +1,24 @@
+{
+  "slug": "making-your-own-magnet-c6",
+  "title": "Making Your Own Magnet",
+  "description": "Activity 4.5 (Let us construct): magnetise an iron sewing needle by stroking it 30 times in one direction with a bar magnet, mount it through a cork, and float it in a bowl of water to build a working magnetic compass.",
+  "subject": "Physics",
+  "class": 6,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 4,
+    "chapter": "Exploring Magnets",
+    "topicNo": 5,
+    "topic": "Making your own magnet"
+  },
+  "simulation": { "folder": "simulation", "entry": "index.html" },
+  "badge": {
+    "name": "Compass Maker",
+    "description": "Can magnetise an iron sewing needle by stroking it repeatedly in one direction with a bar magnet and float it on a cork in water to make a working compass.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Activity 4.5: Let us construct — magnetise an iron sewing needle and float it on a cork in water to make a compass"
+  ]
+}
