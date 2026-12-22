@@ -1,0 +1,34 @@
+{
+  "slug": "sound-produced-by-vibrating-objects-c9",
+  "title": "Sound Is Produced by Vibrating Objects",
+  "description": "Understand how vibrating objects produce sound, explore examples of vibrating sound sources, and learn how vibrations create sound waves that travel through a medium.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 10,
+    "chapter": "Sound Waves: Characteristics and Applications",
+    "topicNo": 1,
+    "topic": "Sound Is Produced by Vibrating Objects"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Sound and Vibrations Explorer",
+    "description": "Demonstrate your understanding of sound production, vibrating objects, sound sources, and the relationship between vibrations and sound waves.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand how vibrating objects produce sound",
+    "Identify vibrating objects that produce sound",
+    "Explore how a tuning fork produces sound",
+    "Understand how vibrating strings produce sound",
+    "Explore how vocal cords produce sound",
+    "Understand how vibrations create sound waves",
+    "Explore how sound travels through a medium",
+    "Identify everyday examples of sound production"
+  ]
+}

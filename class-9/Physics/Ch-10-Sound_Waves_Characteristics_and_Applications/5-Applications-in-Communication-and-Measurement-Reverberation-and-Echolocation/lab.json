@@ -1,0 +1,34 @@
+{
+  "slug": "reverberation-and-echolocation-c9",
+  "title": "Applications in Communication and Measurement: Reverberation and Echolocation",
+  "description": "Explore how reflected sound is used in communication and measurement. Understand reverberation, echolocation, and how sound reflections help detect objects and measure distances.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 10,
+    "chapter": "Sound Waves: Characteristics and Applications",
+    "topicNo": 5,
+    "topic": "Applications in Communication and Measurement: Reverberation and Echolocation"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Sound Reflection Explorer",
+    "description": "Demonstrate your understanding of reverberation, echolocation, sound reflection and their applications in communication and distance measurement.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand the meaning of sound reflection",
+    "Learn how reverberation occurs when sound reflections continue in an enclosed space",
+    "Explore how reverberation affects sound clarity",
+    "Understand echolocation and how reflected sound helps locate objects",
+    "Explore how bats and dolphins use echolocation",
+    "Understand how SONAR uses sound waves to detect underwater objects",
+    "Explore how reflected sound can be used to measure distance",
+    "Identify everyday and scientific applications of sound reflection"
+  ]
+}

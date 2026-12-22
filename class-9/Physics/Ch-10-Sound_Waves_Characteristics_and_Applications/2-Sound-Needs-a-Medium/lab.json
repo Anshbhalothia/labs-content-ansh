@@ -1,0 +1,34 @@
+{
+  "slug": "sound-needs-a-medium-c9",
+  "title": "Sound Needs a Medium",
+  "description": "Understand why sound needs a medium to travel, explore how particles transfer sound energy through solids, liquids and gases, and learn why sound cannot travel through a vacuum.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 10,
+    "chapter": "Sound Waves: Characteristics and Applications",
+    "topicNo": 2,
+    "topic": "Sound Needs a Medium"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Sound Transmission Explorer",
+    "description": "Demonstrate your understanding of sound transmission, the role of particles in a medium, and why sound cannot travel through a vacuum.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand why sound needs a medium to travel",
+    "Explore how particles transfer sound energy",
+    "Compare sound transmission through solids, liquids and gases",
+    "Understand why sound cannot travel through a vacuum",
+    "Explore how sound travels through air",
+    "Investigate sound transmission through water",
+    "Understand sound transmission through solid objects",
+    "Identify everyday examples of sound travelling through different media"
+  ]
+}
