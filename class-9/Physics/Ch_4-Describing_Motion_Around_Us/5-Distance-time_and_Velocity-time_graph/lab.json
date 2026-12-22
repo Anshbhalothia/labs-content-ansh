@@ -1,0 +1,33 @@
+{
+  "slug": "distance-time-and-velocity-time-graphs-c9",
+  "title": "Distance-Time and Velocity-Time Graphs",
+  "description": "Learn how distance-time and velocity-time graphs represent the motion of objects. Understand how to read graph slopes, identify uniform and non-uniform motion, and interpret changes in velocity over time.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 4,
+    "chapter": "Describing Motion Around Us",
+    "topicNo": 5,
+    "topic": "Distance-Time and Velocity-Time Graphs"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Motion Graphs Explorer",
+    "description": "Demonstrate your understanding of distance-time and velocity-time graphs, graph slopes, uniform motion, and changes in velocity.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand how distance-time graphs represent the motion of an object",
+    "Interpret the slope of a distance-time graph as speed",
+    "Identify uniform and non-uniform motion using distance-time graphs",
+    "Understand how velocity-time graphs represent changes in velocity over time",
+    "Interpret the slope of a velocity-time graph as acceleration",
+    "Understand how the area under a velocity-time graph represents displacement",
+    "Practice reading and interpreting simple motion graphs"
+  ]
+}
