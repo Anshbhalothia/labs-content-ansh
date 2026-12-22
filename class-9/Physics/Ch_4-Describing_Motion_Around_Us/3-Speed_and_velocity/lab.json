@@ -1,0 +1,31 @@
+{
+  "slug": "speed-and-velocity-c9",
+  "title": "Speed and Velocity",
+  "description": "Understand speed and velocity, learn how they describe the rate of motion, distinguish between scalar and vector quantities, and explore how direction affects velocity.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 4,
+    "chapter": "Describing Motion Around Us",
+    "topicNo": 3,
+    "topic": "Speed and Velocity"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Speed and Velocity Explorer",
+    "description": "Demonstrate your understanding of speed, velocity, distance, displacement, time, and the role of direction in describing motion.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand speed as the distance travelled per unit time",
+    "Understand velocity as displacement per unit time in a specific direction",
+    "Differentiate between scalar and vector quantities",
+    "Calculate speed and velocity using simple numerical examples",
+    "Compare situations where speed remains constant but velocity changes due to a change in direction"
+  ]
+}
