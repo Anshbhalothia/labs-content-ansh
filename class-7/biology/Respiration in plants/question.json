@@ -1,0 +1,44 @@
+{
+"questions": [
+{
+"type": "single_choice",
+"question": "In the NCERT germinating-seeds flask experiment, why does the hanging test tube of limewater turn milky white?",
+"options": [
+{ "label": "A", "text": "Because germinating seeds release oxygen during photosynthesis" },
+{ "label": "B", "text": "Because respiring germinating seeds release carbon dioxide gas" },
+{ "label": "C", "text": "Because boiled seeds absorb nitrogen from the air" },
+{ "label": "D", "text": "Because water vapor cools down inside the tube" }
+],
+"correct_answer": ["B"]
+},
+{
+"type": "single_choice",
+"question": "Fill in the blanks: During respiration in plants, ______ combines with ______ inside living cells to release energy, carbon dioxide, and water.",
+"options": [
+{ "label": "A", "text": "glucose, oxygen" },
+{ "label": "B", "text": "starch, nitrogen" },
+{ "label": "C", "text": "carbon dioxide, chlorophyll" },
+{ "label": "D", "text": "water, sunlight" }
+],
+"correct_answer": ["A"]
+},
+{
+"type": "single_choice",
+"question": "True or False: Plants perform respiration only at night and stop respiring during the daytime.",
+"options": [
+{ "label": "A", "text": "True" },
+{ "label": "B", "text": "False" }
+],
+"correct_answer": ["B"]
+},
+{
+"type": "single_choice",
+"question": "True or False: Mature stems exchange gases for respiration through tiny pores called lenticels, while roots absorb oxygen from air spaces in the soil.",
+"options": [
+{ "label": "A", "text": "True" },
+{ "label": "B", "text": "False" }
+],
+"correct_answer": ["A"]
+}
+]
+}
