@@ -1,0 +1,44 @@
+{
+"questions": [
+{
+"type": "single_choice",
+"question": "Where are most stomata located in typical land plants, and why?",
+"options": [
+{ "label": "A", "text": "On the upper surface to absorb maximum sunlight" },
+{ "label": "B", "text": "On the shaded lower surface (underside) to prevent excess water loss through evaporation" },
+{ "label": "C", "text": "Inside the root hairs to absorb minerals" },
+{ "label": "D", "text": "Only inside the flower petals" }
+],
+"correct_answer": ["B"]
+},
+{
+"type": "single_choice",
+"question": "Fill in the blanks: Each stomatal pore is surrounded by two kidney-shaped ______ cells, which swell up with ______ to open the pore during the day.",
+"options": [
+{ "label": "A", "text": "guard, water" },
+{ "label": "B", "text": "xylem, starch" },
+{ "label": "C", "text": "phloem, carbon dioxide" },
+{ "label": "D", "text": "root, nitrogen" }
+],
+"correct_answer": ["A"]
+},
+{
+"type": "single_choice",
+"question": "True or False: During dry soil conditions (drought), guard cells lose water and close the stomatal pore to prevent the plant from wilting.",
+"options": [
+{ "label": "A", "text": "True" },
+{ "label": "B", "text": "False" }
+],
+"correct_answer": ["A"]
+},
+{
+"type": "single_choice",
+"question": "True or False: At night, leaves take in carbon dioxide and release net oxygen through their stomata.",
+"options": [
+{ "label": "A", "text": "True" },
+{ "label": "B", "text": "False" }
+],
+"correct_answer": ["B"]
+}
+]
+}
