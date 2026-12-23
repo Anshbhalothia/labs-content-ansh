@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Making Your Own Magnet | Class 6 Physics</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .stage-tools {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      z-index: 4;
+      pointer-events: none;
+    }
+    .stage-tools > * { pointer-events: auto; }
+    .stage-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line-2);
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--oxford);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      backdrop-filter: blur(4px);
+      box-shadow: 0 2px 8px rgba(0, 33, 71, 0.1);
+      transition: background .15s, border-color .15s, transform .12s;
+    }
+    .stage-btn:hover { background: #fff; border-color: var(--oxford); }
+    .stage-btn:active { transform: scale(.96); }
+
+    .btns-compass {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .btns-compass button {
+      width: 100%;
+      padding: 10px 12px;
+      text-align: center;
+      justify-content: center;
+    }
+    .btns-compass button.secondary {
+      background: #fff;
+      border: 1.5px solid var(--line-2);
+      color: var(--oxford);
+    }
+    .btns-compass button.secondary:hover {
+      border-color: var(--oxford);
+      background: var(--soft-2);
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="brand" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="26" height="26">
+        <circle cx="16" cy="16" r="12" fill="none" stroke="#8cc2ff" stroke-width="2"/>
+        <circle cx="16" cy="16" r="6" fill="#FFC20E" opacity="0.9"/>
+        <line x1="7" y1="16" x2="25" y2="16" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+        <circle cx="25" cy="16" r="2" fill="#DC143C"/>
+      </svg>
+    </div>
+    <div class="titles">
+      <p class="eyebrow">Class 6 · Physics · Ch 4 Exploring Magnets</p>
+      <h1>Making Your Own Magnet</h1>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Activities">
+    <button role="tab" data-tab="compass" aria-selected="true"><span class="num">4.5</span>Let us construct: Homemade Compass</button>
+  </nav>
+
+  <main>
+    <section class="act" id="act-compass" role="tabpanel">
+      <div class="stage">
+        <canvas id="c-compass" aria-label="Interactive 3D workbench to stroke an iron sewing needle with a 3D bar magnet and float it on a cork inside a 3D water bowl marked with N, S, E, and W."></canvas>
+        <div class="stage-tools">
+          <button type="button" id="m-reset-view" class="stage-btn" title="Reset 3D camera angle">Reset view</button>
+        </div>
+        <p class="hint" id="c-hint">Drag the magnet left-to-right along the needle · Drag empty space to rotate 3D view</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Activity 4.5: Let us construct</h2>
+          <ol class="steps" id="m-steps">
+            <li><span>Stroke the bar magnet along the sewing needle <b>30 times</b> in the <b>same direction</b></span></li>
+            <li><span>Switch to <b>2. Float in water</b> to place the needle on the cork in the water bowl</span></li>
+            <li><span>Spin the floating cork and watch the needle settle along <b>North–South</b></span></li>
+          </ol>
+          <div class="seg" id="m-stage" style="margin-top:12px">
+            <button data-v="rub" aria-pressed="true">1. Magnetise needle</button>
+            <button data-v="float">2. Float in water</button>
+          </div>
+          <div class="btns btns-compass" id="m-rub-btns">
+            <button id="m-stroke" class="primary">Stroke +5 times</button>
+            <button id="m-reset" class="secondary">Reset</button>
+          </div>
+          <div class="btns btns-compass" id="m-float-btns" hidden>
+            <button id="m-spin" class="primary">Spin floating cork</button>
+            <button id="m-reset2" class="secondary">Reset</button>
+          </div>
+        </div>
+        <div class="card readout">
+          <h2>Needle &amp; compass status</h2>
+          <div class="row"><span>One-way strokes</span><b id="m-strokes">0 / 30</b></div>
+          <div class="row total"><span>Magnetisation</span><b id="m-strength">0% (Not magnetised)</b></div>
+          <div class="row"><span>Compass heading</span><b id="m-heading">Switch to step 2 to test</b></div>
+          <div class="formula" id="m-bar"></div>
+        </div>
+        <div class="card note">
+          <h3>What's happening?</h3>
+          <p id="compass-explain"></p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="keys">
+    <span><i class="dot p"></i> Always lift and stroke in the same direction</span>
+    <span><i class="dot e"></i> Floating cork lets the magnetised needle turn freely</span>
+    <span>NCERT Class 6 · Curiosity Ch 4 · Activity 4.5</span>
+  </footer>
+
+  <script src="js/three.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/compass.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
