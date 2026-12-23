@@ -1,0 +1,32 @@
+{
+  "slug": "uniform-circular-motion-c9",
+  "title": "Uniform Circular Motion",
+  "description": "Understand uniform circular motion as the movement of an object along a circular path at constant speed. Explore how direction changes continuously, understand centripetal acceleration, and identify circular motion in everyday examples.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 4,
+    "chapter": "Describing Motion Around Us",
+    "topicNo": 6,
+    "topic": "Uniform Circular Motion"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Uniform Circular Motion Explorer",
+    "description": "Demonstrate your understanding of circular motion, constant speed, changing direction, and centripetal acceleration.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand uniform circular motion and identify its main characteristics",
+    "Explore how an object moves along a circular path at constant speed",
+    "Understand why velocity changes even when speed remains constant",
+    "Identify the role of centripetal acceleration in circular motion",
+    "Explore everyday examples such as rotating fans, clock hands, and satellites",
+    "Understand the relationship between circular path, radius, and speed"
+  ]
+}

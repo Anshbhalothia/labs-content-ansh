@@ -1,0 +1,34 @@
+{
+  "slug": "frequency-amplitude-and-wavelength-c9",
+  "title": "Frequency, Amplitude and Wavelength",
+  "description": "Learn the main characteristics of sound waves, including frequency, amplitude and wavelength, and understand how they affect pitch, loudness and sound transmission.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 10,
+    "chapter": "Sound Waves: Characteristics and Applications",
+    "topicNo": 3,
+    "topic": "Frequency, Amplitude and Wavelength"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Sound Wave Characteristics Explorer",
+    "description": "Demonstrate your understanding of frequency, amplitude, wavelength, pitch and loudness in sound waves.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand the meaning of frequency in sound waves",
+    "Explore how frequency affects the pitch of sound",
+    "Understand amplitude and its relationship with loudness",
+    "Identify wavelength as the distance between two consecutive crests or compressions",
+    "Compare waves with different frequencies",
+    "Compare waves with different amplitudes",
+    "Explore the relationship between wave speed, frequency and wavelength",
+    "Identify frequency, amplitude and wavelength in wave diagrams"
+  ]
+}

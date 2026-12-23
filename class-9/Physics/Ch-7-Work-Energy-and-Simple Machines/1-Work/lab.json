@@ -1,0 +1,33 @@
+{
+  "slug": "work-c9",
+  "title": "Work",
+  "description": "Understand the scientific meaning of work, explore how force and displacement produce work, and learn the formula W = F × d with examples from everyday life.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 7,
+    "chapter": "Work, Energy, and Simple Machines",
+    "topicNo": 1,
+    "topic": "Work"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Work Explorer",
+    "description": "Demonstrate your understanding of work, applied force, displacement, and the relationship between force and displacement.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand the scientific meaning of work",
+    "Identify the role of force and displacement in doing work",
+    "Understand the formula W = F × d",
+    "Calculate work using force and displacement",
+    "Identify situations where work is done or not done",
+    "Explore positive, negative, and zero work through examples",
+    "Understand the SI unit of work (joule)"
+  ]
+}

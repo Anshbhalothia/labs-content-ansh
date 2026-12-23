@@ -1,0 +1,34 @@
+{
+  "slug": "human-hearing-c9",
+  "title": "Human Hearing",
+  "description": "Understand how the human ear detects sound, explore the main parts of the ear, and learn how sound vibrations are converted into signals that the brain interprets as sound.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 10,
+    "chapter": "Sound Waves: Characteristics and Applications",
+    "topicNo": 6,
+    "topic": "Human Hearing"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Human Hearing Explorer",
+    "description": "Demonstrate your understanding of the human ear, its main parts and how sound travels through the ear to produce hearing.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Identify the main parts of the human ear",
+    "Understand how the outer ear collects sound waves",
+    "Explore how the eardrum vibrates when sound reaches it",
+    "Understand the role of the three tiny ear bones",
+    "Learn how vibrations reach the cochlea",
+    "Understand how the auditory nerve carries signals to the brain",
+    "Explore how the brain interprets sound signals",
+    "Identify ways to protect hearing from loud sounds"
+  ]
+}

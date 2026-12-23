@@ -1,0 +1,34 @@
+{
+  "slug": "the-wave-relation-c9",
+  "title": "The Wave Relation (v = fλ)",
+  "description": "Understand the relationship between wave speed, frequency and wavelength. Learn how to use the wave equation to calculate the speed of sound and solve basic numerical problems.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 10,
+    "chapter": "Sound Waves: Characteristics and Applications",
+    "topicNo": 4,
+    "topic": "The Wave Relation (v = fλ)"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Wave Relation Explorer",
+    "description": "Demonstrate your understanding of the relationship between wave speed, frequency and wavelength, and apply the wave equation to solve problems.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand the wave relation v = fλ",
+    "Identify the meaning and units of wave speed, frequency and wavelength",
+    "Explore how frequency and wavelength affect wave speed",
+    "Calculate wave speed using frequency and wavelength",
+    "Calculate frequency using wave speed and wavelength",
+    "Calculate wavelength using wave speed and frequency",
+    "Solve numerical problems based on the wave equation",
+    "Apply the wave relation to sound waves in everyday situations"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "effects-of-force-change-in-speed-direction-or-shape-c9",
+  "title": "Effects of Force: Change in Speed, Direction or Shape",
+  "description": "Explore how applying force can change an object's speed, direction of motion, or shape. Understand the effects of balanced and unbalanced forces through simple everyday examples.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 6,
+    "chapter": "How Forces Affect Motion",
+    "topicNo": 2,
+    "topic": "Effects of Force: Change in Speed, Direction or Shape"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Effects of Force Explorer",
+    "description": "Demonstrate your understanding of how forces change the speed, direction, and shape of objects through everyday examples.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand how force can increase or decrease the speed of an object",
+    "Explore how force can change the direction of a moving object",
+    "Understand how applying force can change the shape of an object",
+    "Identify everyday examples of force changing speed, direction, and shape",
+    "Differentiate between balanced and unbalanced forces",
+    "Explore how different forces affect objects at rest and in motion"
+  ]
+}

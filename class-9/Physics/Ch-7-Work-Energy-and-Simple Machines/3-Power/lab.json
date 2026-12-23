@@ -1,0 +1,34 @@
+{
+  "slug": "power-c9",
+  "title": "Power",
+  "description": "Understand power as the rate of doing work, explore the relationship between work and time, and learn how to calculate power using P = W/t with everyday examples.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 7,
+    "chapter": "Work, Energy, and Simple Machines",
+    "topicNo": 3,
+    "topic": "Power"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Power Explorer",
+    "description": "Demonstrate your understanding of power, work, time, and the relationship between the rate of doing work and energy transfer.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand power as the rate of doing work",
+    "Explore the relationship between work and time",
+    "Understand the formula P = W/t",
+    "Calculate power using work and time",
+    "Understand the SI unit of power (watt)",
+    "Convert watts into kilowatts",
+    "Compare the power of different machines and devices",
+    "Identify examples of power in everyday life"
+  ]
+}

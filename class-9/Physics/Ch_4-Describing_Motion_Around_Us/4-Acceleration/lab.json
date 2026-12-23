@@ -1,0 +1,32 @@
+{
+  "slug": "acceleration-c9",
+  "title": "Acceleration",
+  "description": "Understand acceleration as the rate of change of velocity with time. Explore how an object's velocity changes, learn about positive and negative acceleration, and solve basic numerical problems involving acceleration.",
+  "subject": "Physics",
+  "class": 9,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 4,
+    "chapter": "Describing Motion Around Us",
+    "topicNo": 4,
+    "topic": "Acceleration"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Acceleration Explorer",
+    "description": "Demonstrate your understanding of acceleration, change in velocity, time, and positive and negative acceleration.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Understand acceleration as the rate of change of velocity with time",
+    "Calculate acceleration using initial velocity, final velocity, and time",
+    "Differentiate between positive and negative acceleration",
+    "Explore how an object's velocity changes during speeding up and slowing down",
+    "Understand uniform and non-uniform acceleration",
+    "Solve simple numerical problems involving acceleration and its SI unit"
+  ]
+}
