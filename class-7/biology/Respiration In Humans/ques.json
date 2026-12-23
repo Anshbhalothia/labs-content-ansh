@@ -1,0 +1,44 @@
+{
+"questions": [
+{
+"type": "single_choice",
+"question": "What happens to the diaphragm and ribcage during inhalation (breathing in)?",
+"options": [
+{ "label": "A", "text": "Diaphragm relaxes upward and ribs move down and inward" },
+{ "label": "B", "text": "Diaphragm contracts downward and ribs move up and outward" },
+{ "label": "C", "text": "Both diaphragm and ribs stay completely still" },
+{ "label": "D", "text": "Diaphragm moves upward while ribs move outward" }
+],
+"correct_answer": ["B"]
+},
+{
+"type": "single_choice",
+"question": "Fill in the blanks: Inside the lungs, tiny air sacs called ______ are surrounded by thin blood capillaries where ______ binds to hemoglobin in red blood cells.",
+"options": [
+{ "label": "A", "text": "alveoli, oxygen" },
+{ "label": "B", "text": "stomata, carbon dioxide" },
+{ "label": "C", "text": "bronchi, nitrogen" },
+{ "label": "D", "text": "lenticels, glucose" }
+],
+"correct_answer": ["A"]
+},
+{
+"type": "single_choice",
+"question": "True or False: C-shaped cartilage rings surround the trachea (windpipe) to prevent it from collapsing when air pressure drops.",
+"options": [
+{ "label": "A", "text": "True" },
+{ "label": "B", "text": "False" }
+],
+"correct_answer": ["A"]
+},
+{
+"type": "single_choice",
+"question": "True or False: During vigorous running, a person's breathing rate slows down because the muscles need less oxygen.",
+"options": [
+{ "label": "A", "text": "True" },
+{ "label": "B", "text": "False" }
+],
+"correct_answer": ["B"]
+}
+]
+}
